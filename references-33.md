@@ -756,9 +756,12 @@
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-policy-ai-and-lms-updates-93-1/">web tech content roundup crypto policy ai and lms updates 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-privacy-and-trust-signals-93-1/">web tech content roundup crypto privacy and trust signals 93</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-crypto-security-and-signals-93-1/">web tech content roundup crypto security and signals 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-signals-trading-and-ai-93-1/">web tech content roundup crypto signals trading and ai 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-trading-and-climate-tech-93-1/">web tech content roundup crypto trading and climate tech 93 </a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-money-privacy-ai-and-play-93-1/">web tech content roundup money privacy ai and play 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-xrp-casinos-and-smart-guides-93-1/">web tech content roundup xrp casinos and smart guides 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-the-underground-music-authority-93-1/">web tech content the underground music authority 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-what-readers-can-learn-from-tbnexpress-93-1/">web tech content what readers can learn from tbnexpress 93 1</a> 
 <a href="https://ezoterizm.com/what-a-seed-phrase-is-and-why-it-matters-for-self-custody/">what a seed phrase is and why it matters for self custody</a> 
 <a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui-2/">what makes an explainer article genuinely useful a quick gui</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 

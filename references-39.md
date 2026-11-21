@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://getolive.org/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://getolive.org/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://getolive.org/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://getolive.org/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://getolive.org/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://getolive.org/a-simple-framework-for-researching-any-topic-online-explaine-2/">a simple framework for researching any topic online explaine</a> 
+<a href="https://getolive.org/a-simple-framework-for-researching-any-topic-online-explaine/">a simple framework for researching any topic online explaine</a> 
+<a href="https://getolive.org/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
+<a href="https://getolive.org/aavot-app-the-honest-current-status/">aavot app the honest current status</a> 
 <a href="https://getolive.org/air-quality-in-pune-what-affects-the-air-you-breathe/">air quality in pune what affects the air you breathe</a> 
 <a href="https://getolive.org/arcenturf-co-resource-1/">arcenturf co resource 1</a> 
 <a href="https://getolive.org/arcenturf-quoi-sert-un-site-d-information-sur-le-turf/">arcenturf quoi sert un site d information sur le turf</a> 
@@ -278,14 +287,17 @@
 <a href="https://getolive.org/marketing-seo-growth-a-practical-guide-to-better-decisions-97-4/">marketing seo growth a practical guide to better decisions 9</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-practical-janibd-playbook-for-teams-97-4/">marketing seo growth a practical janibd playbook for teams 9</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-practical-phone-speaker-fix-guide-97-4/">marketing seo growth a practical phone speaker fix guide 97 </a> 
+<a href="https://getolive.org/marketing-seo-growth-a-practical-roadmap-for-results-97-4/">marketing seo growth a practical roadmap for results 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-practical-roadmap-for-tashbazzi-97-4/">marketing seo growth a practical roadmap for tashbazzi 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-practical-roundup-for-content-sites-97-4/">marketing seo growth a practical roundup for content sites 9</a> 
+<a href="https://getolive.org/marketing-seo-growth-a-practical-roundup-for-modern-teams-97-4/">marketing seo growth a practical roundup for modern teams 97</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-practical-roundup-for-results-97-4/">marketing seo growth a practical roundup for results 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-responsible-satta-matka-guide-97-4/">marketing seo growth a responsible satta matka guide 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-smarter-content-roundup-97-4/">marketing seo growth a smarter content roundup 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-smarter-keyword-strategy-for-brands-97-4/">marketing seo growth a smarter keyword strategy for brands 9</a> 
 <a href="https://getolive.org/marketing-seo-growth-a-statscrop-crypto-source-roundup-97-9/">marketing seo growth a statscrop crypto source roundup 97 9</a> 
 <a href="https://getolive.org/marketing-seo-growth-build-a-high-trust-content-system-97-4/">marketing seo growth build a high trust content system 97 4</a> 
+<a href="https://getolive.org/marketing-seo-growth-practical-strategies-for-getgabay-97-4/">marketing seo growth practical strategies for getgabay 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-strategies-a-practical-teckjb-guide-97-4/">marketing seo growth strategies a practical teckjb guide 97 </a> 
 <a href="https://getolive.org/marketing-seo-growth-the-custom-ai-art-roundup-97-4/">marketing seo growth the custom ai art roundup 97 4</a> 
 <a href="https://getolive.org/marketing-seo-growth-turn-search-themes-into-real-growth-97-4/">marketing seo growth turn search themes into real growth 97 </a> 
@@ -790,15 +802,3 @@
 <a href="https://globespro.it.com/essential-guides-reviews-how-tos-for-app-users-and-developer-29-6/">essential guides reviews how tos for app users and developer</a> 
 <a href="https://globespro.it.com/essential-guides-reviews-how-tos-for-crypto-and-blockchain-e-29-6/">essential guides reviews how tos for crypto and blockchain e</a> 
 <a href="https://globespro.it.com/essential-guides-reviews-how-tos-for-crypto-tech-everyday-li-29-6/">essential guides reviews how tos for crypto tech everyday li</a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-for-cryptocurrency-bitcoin-29-6/">essential guides reviews how tos for cryptocurrency bitcoin </a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-navigating-crypto-etfs-and-29-6/">essential guides reviews how tos navigating crypto etfs and </a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-navigating-top-online-resou-29-6/">essential guides reviews how tos navigating top online resou</a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-trusted-resources-and-reads-29-6-2/">essential guides reviews how tos trusted resources and reads</a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-trusted-resources-and-reads-29-6/">essential guides reviews how tos trusted resources and reads</a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-your-ultimate-resource-roun-29-6-2/">essential guides reviews how tos your ultimate resource roun</a> 
-<a href="https://globespro.it.com/essential-guides-reviews-how-tos-your-ultimate-resource-roun-29-6/">essential guides reviews how tos your ultimate resource roun</a> 
-<a href="https://globespro.it.com/everyday-consumer-technology-explained-simply/">everyday consumer technology explained simply</a> 
-<a href="https://globespro.it.com/expert-guides-and-how-tos-tackling-home-issues-from-pests-to-29-6/">expert guides and how tos tackling home issues from pests to</a> 
-<a href="https://globespro.it.com/expert-guides-reviews-and-how-tos-to-transform-your-life-and-29-6/">expert guides reviews and how tos to transform your life and</a> 
-<a href="https://globespro.it.com/expert-guides-reviews-and-how-tos-transform-your-life-with-i-29-6/">expert guides reviews and how tos transform your life with i</a> 
-<a href="https://globespro.it.com/expert-roundup-top-font-pairings-guides-reviews-how-tos-for-29-6/">expert roundup top font pairings guides reviews how tos for </a> 
