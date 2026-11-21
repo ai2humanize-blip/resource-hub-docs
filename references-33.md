@@ -741,9 +741,11 @@
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-5/">web tech content 50 resources worth bookmarking 93 1 5</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-6/">web tech content 50 resources worth bookmarking 93 1 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-7/">web tech content 50 resources worth bookmarking 93 1 7</a> 
+<a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-8/">web tech content 50 resources worth bookmarking 93 1 8</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1/">web tech content 50 resources worth bookmarking 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-digital-life-93-6/">web tech content a practical guide to digital life 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-essential-topics-93-1/">web tech content a practical guide to essential topics 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-privacy-and-learning-93-1/">web tech content a practical guide to privacy and learning 9</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-newsgiga-roundup-93-6/">web tech content a practical newsgiga roundup 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-6/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
@@ -754,6 +756,7 @@
 <a href="https://ezoterizm.com/web-tech-content-crypto-markets-and-digital-trends-93-1/">web tech content crypto markets and digital trends 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-ethics-news-and-smarter-publishing-93-1/">web tech content ethics news and smarter publishing 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-a-guide-to-better-decisions-93-1/">web tech content roundup a guide to better decisions 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-policy-ai-and-lms-updates-93-1/">web tech content roundup crypto policy ai and lms updates 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-privacy-and-trust-signals-93-1/">web tech content roundup crypto privacy and trust signals 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-security-and-signals-93-1/">web tech content roundup crypto security and signals 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
-<a href="https://fabbusinesssolutions.com/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
