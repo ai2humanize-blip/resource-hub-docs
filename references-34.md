@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
+<a href="https://fabbusinesssolutions.com/5-essential-strategies-for-building-a-fulfilling-and-success/">5 essential strategies for building a fulfilling and success</a> 
+<a href="https://fabbusinesssolutions.com/a-beginner-s-guide-to-understanding-ai-image-generation/">a beginner s guide to understanding ai image generation</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resources/">a closer look at how to bookmark and revisit useful resource</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-62/">marketing seo growth 50 resources worth bookmarking 27 4 62</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-63/">marketing seo growth 50 resources worth bookmarking 27 4 63</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-64/">marketing seo growth 50 resources worth bookmarking 27 4 64</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-65/">marketing seo growth 50 resources worth bookmarking 27 4 65</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-66/">marketing seo growth 50 resources worth bookmarking 27 4 66</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-67/">marketing seo growth 50 resources worth bookmarking 27 4 67</a> 
