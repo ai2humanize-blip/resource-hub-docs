@@ -2,6 +2,10 @@
 
 [index](README.md) · [next ›](references-11.md) · [‹ prev](references-09.md)
 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-and-why-it-matters-401615d6bd428130a1e9e90f5f753b37">How to Tell Explainer Journalism from Opinion and why it mat</a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-explained-simply-3d1615d6bd42817ea398d1783783b1d9">How to Tell Explainer Journalism from Opinion explained simp</a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Transform-Your-Living-Space-with-Minimalist-Interior-Design-3bb615d6bd42811aa8f9e767790e94e4">How to Transform Your Living Space with Minimalist Interior </a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-compare-sources-on-the-same-story-3d1615d6bd4281f1adb9d154267ff028">How to compare sources on the same story 3d1615d6bd4281f1adb</a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-compare-sources-on-the-same-story-a-quick-guide-3d1615d6bd428100a400d5f811cdbf03">How to compare sources on the same story a quick guide 3d161</a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-fact-check-something-in-five-minutes-a-quick-guide-3d1615d6bd4281e38b83d214214674fa">How to fact check something in five minutes a quick guide 3d</a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-fact-check-something-in-five-minutes-the-basics-3d1615d6bd42813f890ee8552c4907fe">How to fact check something in five minutes the basics 3d161</a> 
@@ -191,6 +195,7 @@
 <a href="https://autumnfallsinterview.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://autumnfallsinterview.com/building-your-personal-web-toolkit-guides-reviews-how-tos-80-10/">building your personal web toolkit guides reviews how tos 80</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-a-comprehensive-guide-to-under-80-2/">business finance productivity a comprehensive guide to under</a> 
+<a href="https://autumnfallsinterview.com/business-finance-productivity-a-practical-growth-guide-80-7/">business finance productivity a practical growth guide 80 7</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-a-practical-playbook-80-7/">business finance productivity a practical playbook 80 7</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-essential-independent-websites-80-2/">business finance productivity essential independent websites</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-navigating-online-casinos-and-80-2/">business finance productivity navigating online casinos and </a> 
@@ -797,8 +802,3 @@
 <a href="https://autumnfallsinterview.com/navigating-the-world-of-business-finance-and-productivity-in-80-2/">navigating the world of business finance and productivity in</a> 
 <a href="https://autumnfallsinterview.com/navigating-the-world-of-cryptocurrency-a-fresh-perspective-o/">navigating the world of cryptocurrency a fresh perspective o</a> 
 <a href="https://autumnfallsinterview.com/navigating-the-world-of-cryptocurrency-bitcoin-and-blockchai/">navigating the world of cryptocurrency bitcoin and blockchai</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-world-of-cryptocurrency-bitcoin-blockchain-an/">navigating the world of cryptocurrency bitcoin blockchain an</a> 
-<a href="https://autumnfallsinterview.com/navigating-web-tech-content-a-comprehensive-guide-80-9/">navigating web tech content a comprehensive guide 80 9</a> 
-<a href="https://autumnfallsinterview.com/navigating-web-tech-content-a-comprehensive-guide-to-coretax-80-9/">navigating web tech content a comprehensive guide to coretax</a> 
-<a href="https://autumnfallsinterview.com/navigating-zakat-a-comprehensive-guide-to-obligations-calcul-80-9/">navigating zakat a comprehensive guide to obligations calcul</a> 
-<a href="https://autumnfallsinterview.com/oxpoll-cc-resource-1/">oxpoll cc resource 1</a> 

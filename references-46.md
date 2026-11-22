@@ -2,6 +2,29 @@
 
 [index](README.md) · [next ›](references-47.md) · [‹ prev](references-45.md)
 
+<a href="https://illicitlabel.com/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
+<a href="https://illicitlabel.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
+<a href="https://illicitlabel.com/what-to-look-for-in-a-good-news-website-and-why-it-matters-2/">what to look for in a good news website and why it matters 2</a> 
+<a href="https://illicitlabel.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
+<a href="https://illicitlabel.com/why-a-toilet-keeps-running-and-the-simple-parts-behind-it/">why a toilet keeps running and the simple parts behind it</a> 
+<a href="https://illicitlabel.com/why-context-matters-when-reading-online-a-practical-guide/">why context matters when reading online a practical guide</a> 
+<a href="https://illicitlabel.com/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
+<a href="https://illicitlabel.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
+<a href="https://illicitlabel.com/why-niche-blogs-still-matter-a-practical-guide/">why niche blogs still matter a practical guide</a> 
+<a href="https://illicitlabel.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
+<a href="https://illustrious-cannoli-a3f143.netlify.app/bitcoincasinosnews.html">bitcoincasinosnews</a> 
+<a href="https://illustrious-sable-9e27c2.netlify.app/why-primary-sources-matter-and-how-to-find-them-a-practical-.html">why primary sources matter and how to find them a practical</a> 
+<a href="https://imaginative-cuchufli-3ae12e.netlify.app/how-manuscript-revision-works.html">how manuscript revision works</a> 
+<a href="https://imaginative-mandazi-6652b3.netlify.app/aavotcom.html">aavotcom</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides-2/">a closer look at how to get the most out of online guides 2</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides/">a closer look at how to get the most out of online guides</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
 <a href="https://influencersgonewild.eu.com/a-closer-look-at-how-to-use-the-web-to-learn-a-new-skill/">a closer look at how to use the web to learn a new skill</a> 
 <a href="https://influencersgonewild.eu.com/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
 <a href="https://influencersgonewild.eu.com/a-closer-look-at-making-sense-of-complex-topics-online-3/">a closer look at making sense of complex topics online 3</a> 
@@ -779,26 +802,3 @@
 <a href="https://ipfs.filebase.io/ipfs/QmaSN2JxDLct4BmMMGEYNoqBpCvY1RusKjZgxTewuC3rmW">QmaSN2JxDLct4BmMMGEYNoqBpCvY1RusKjZgxTewuC3rmW</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmaSxWw3G2H4TrUdbTyeV37efFLwHSkkvuKhbd6Hd6h4Q2">QmaSxWw3G2H4TrUdbTyeV37efFLwHSkkvuKhbd6Hd6h4Q2</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmaVAJK3QpTKKpNZ2T47deFY2wKVsskwneQTezAK5bN5d7">QmaVAJK3QpTKKpNZ2T47deFY2wKVsskwneQTezAK5bN5d7</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmapR825Ec8xQRLmSWaBMQ66XihWvQnqvPrzvp98GEhqw7">QmapR825Ec8xQRLmSWaBMQ66XihWvQnqvPrzvp98GEhqw7</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb">QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmarD8U4j4wfEP8GhosHaeab95UJxEVVykdfWF5RaH4Ju4">QmarD8U4j4wfEP8GhosHaeab95UJxEVVykdfWF5RaH4Ju4</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaskL7AMS7UKx66SJbfenKT9jcZMFegNJUTAUB2MiZ3EG">QmaskL7AMS7UKx66SJbfenKT9jcZMFegNJUTAUB2MiZ3EG</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmau7KrSAmso4LznwTDo1jpSxZ9PZe1huAbruSUz9Pohzd">Qmau7KrSAmso4LznwTDo1jpSxZ9PZe1huAbruSUz9Pohzd</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmb8osKgCEQqKm78W3s3CHv8SKXLURdkoXinuM73VjZJmt">Qmb8osKgCEQqKm78W3s3CHv8SKXLURdkoXinuM73VjZJmt</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbDLkW5w4wGW7aqVhiPscHAa7ME4JxXZkHE78wFrYktSn">QmbDLkW5w4wGW7aqVhiPscHAa7ME4JxXZkHE78wFrYktSn</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbK11yFxC9oH4QiY5nFG4EhhKobMgyW9tyt4dMFdRRuiW">QmbK11yFxC9oH4QiY5nFG4EhhKobMgyW9tyt4dMFdRRuiW</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbPDWu9oUKGrdqZSyogH7GXsg4J8kRQ8u1T8PaBjDNw3n">QmbPDWu9oUKGrdqZSyogH7GXsg4J8kRQ8u1T8PaBjDNw3n</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbXZ5JUJBZnNHaioh6axCfhaKLWcqDhfhhXDLmUYraYt2">QmbXZ5JUJBZnNHaioh6axCfhaKLWcqDhfhhXDLmUYraYt2</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbXoMvni9RjQXJ2DARU2TDw5cHtWD5VpaAEMiFR4YTYKi">QmbXoMvni9RjQXJ2DARU2TDw5cHtWD5VpaAEMiFR4YTYKi</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbiB4mrCbSCL4RCfgQbrCctBJi93GP4hpNKVCxwB5GA8X">QmbiB4mrCbSCL4RCfgQbrCctBJi93GP4hpNKVCxwB5GA8X</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbnU2e8F5BBLoycg7LdDJK1Z4VzXaPvJsrRrNiRWFvUFf">QmbnU2e8F5BBLoycg7LdDJK1Z4VzXaPvJsrRrNiRWFvUFf</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmbuzjXUJsQiBvacz5XgTebZc9aJCj5GyoLWUCXmFgauy6">QmbuzjXUJsQiBvacz5XgTebZc9aJCj5GyoLWUCXmFgauy6</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmbz9TJ8UfvCNBtVVz1dKQ7Gdz5UvtDGofP3LCZDz1f496">Qmbz9TJ8UfvCNBtVVz1dKQ7Gdz5UvtDGofP3LCZDz1f496</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmc7Tj7NpXDohUWAKMaR36TYSQrvzmkzR6GTL7CDEDxFYW">Qmc7Tj7NpXDohUWAKMaR36TYSQrvzmkzR6GTL7CDEDxFYW</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcBf4ZBsovyRtUMq153bJT97aPmc1dN1cBPZeyGExJ3Bk">QmcBf4ZBsovyRtUMq153bJT97aPmc1dN1cBPZeyGExJ3Bk</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcHc38af2rD4RhpGejYKMBrrL3bmUrQs4GELHK2UAzzsk">QmcHc38af2rD4RhpGejYKMBrrL3bmUrQs4GELHK2UAzzsk</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcHvB1iqYxsc3qaSCxMgYrmgHgMxwn9V9hrkujtXszsCT">QmcHvB1iqYxsc3qaSCxMgYrmgHgMxwn9V9hrkujtXszsCT</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcNFdauygJV4uv18EaJ724vZi9z92B7tpwLEigqffNyki">QmcNFdauygJV4uv18EaJ724vZi9z92B7tpwLEigqffNyki</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcPPciwp8rJ1tQTR6PV2q4sYDhM2cD52VNpiF26HN638F">QmcPPciwp8rJ1tQTR6PV2q4sYDhM2cD52VNpiF26HN638F</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcPRCm9tkR4qVb5wDqSbB66E3eRtGnjJ6TFtMLznZ9m4H">QmcPRCm9tkR4qVb5wDqSbB66E3eRtGnjJ6TFtMLznZ9m4H</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmcUC7SKY3gKUUxk92PmKqcVC59bWHUtG1zvHuqY1K4nLE">QmcUC7SKY3gKUUxk92PmKqcVC59bWHUtG1zvHuqY1K4nLE</a> 

@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-06.md) · [‹ prev](references-04.md)
 
+<a href="https://ai2humanize-blip.github.io/linkstack-pages/indian-achievers-stories.html">indian achievers stories</a> 
+<a href="https://ai2humanize-blip.github.io/linkstack-pages/innovative-event-planning-creative-ideas-and-tips-for-memora.html">innovative event planning creative ideas and tips for memora</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/instagram-carousel-dimensions-stop-the-crop.html">instagram carousel dimensions stop the crop</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/instagram-free-followers-1k-10k.html">instagram free followers 1k 10k</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/internetchicks.html">internetchicks</a> 
@@ -800,5 +802,3 @@
 <a href="https://alcobar85.xyz/update-your-philhealth-member-data/">update your philhealth member data</a> 
 <a href="https://alcobar85.xyz/web3-and-blockchain-policy-what-everyday-investors-should-kn/">web3 and blockchain policy what everyday investors should kn</a> 
 <a href="https://alcobar85.xyz/what-is-a-panchang-tithi-nakshatra-yoga-and-karana-explained/">what is a panchang tithi nakshatra yoga and karana explained</a> 
-<a href="https://alcobar85.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined-2/">what is zakat and how the nisab threshold is determined 2</a> 
-<a href="https://alcobar85.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined-3/">what is zakat and how the nisab threshold is determined 3</a> 

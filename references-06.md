@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-07.md) · [‹ prev](references-05.md)
 
+<a href="https://alcobar85.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined-2/">what is zakat and how the nisab threshold is determined 2</a> 
+<a href="https://alcobar85.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined-3/">what is zakat and how the nisab threshold is determined 3</a> 
 <a href="https://alcobar85.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
 <a href="https://alcobar85.xyz/what-makes-a-multi-topic-blog-worth-following/">what makes a multi topic blog worth following</a> 
 <a href="https://alcobar85.xyz/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 
@@ -165,6 +167,7 @@
 <a href="https://algiamedical.com/digital-tools-online-resources-a-practical-roundup-77-6/">digital tools online resources a practical roundup 77 6</a> 
 <a href="https://algiamedical.com/digital-tools-online-resources-best-ai-picks-and-guides-77-6/">digital tools online resources best ai picks and guides 77 6</a> 
 <a href="https://algiamedical.com/digital-tools-online-resources-can-you-bring-a-lighter-77-6/">digital tools online resources can you bring a lighter 77 6</a> 
+<a href="https://algiamedical.com/digital-tools-online-resources-for-better-online-life-77-6/">digital tools online resources for better online life 77 6</a> 
 <a href="https://algiamedical.com/digital-tools-online-resources-for-smarter-everyday-life-77-6/">digital tools online resources for smarter everyday life 77 </a> 
 <a href="https://algiamedical.com/discover-essential-digital-tools-online-resources-for-every-77-6/">discover essential digital tools online resources for every </a> 
 <a href="https://algiamedical.com/discover-essential-digital-tools-online-resources-for-modern-77-6/">discover essential digital tools online resources for modern</a> 
@@ -799,6 +802,3 @@
 <a href="https://algiamedical.com/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
 <a href="https://algiamedical.com/the-future-of-ai-in-news-reporting-current-trends-and-expert/">the future of ai in news reporting current trends and expert</a> 
 <a href="https://algiamedical.com/the-future-of-app-development-how-ai-and-ar-are-transforming/">the future of app development how ai and ar are transforming</a> 
-<a href="https://algiamedical.com/the-future-of-communication-how-apps-are-transforming-digita/">the future of communication how apps are transforming digita</a> 
-<a href="https://algiamedical.com/the-rise-of-ai-powered-apps-transforming-the-digital-landsca/">the rise of ai powered apps transforming the digital landsca</a> 
-<a href="https://algiamedical.com/the-rise-of-digital-minimalism-how-to-declutter-your-digital/">the rise of digital minimalism how to declutter your digital</a> 
