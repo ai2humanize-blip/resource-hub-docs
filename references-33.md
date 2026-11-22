@@ -755,6 +755,7 @@
 <a href="https://ezoterizm.com/web-tech-and-organic-living-expert-insights-and-holistic-hea-93-6/">web tech and organic living expert insights and holistic hea</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-10/">web tech content 50 resources worth bookmarking 93 1 10</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-11/">web tech content 50 resources worth bookmarking 93 1 11</a> 
+<a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-12/">web tech content 50 resources worth bookmarking 93 1 12</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-2/">web tech content 50 resources worth bookmarking 93 1 2</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-3/">web tech content 50 resources worth bookmarking 93 1 3</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-4/">web tech content 50 resources worth bookmarking 93 1 4</a> 
@@ -781,11 +782,13 @@
 <a href="https://ezoterizm.com/web-tech-content-attention-spikes-and-retention-economics-93-1/">web tech content attention spikes and retention economics 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-market-signals-and-risk-93-1/">web tech content bitcoin market signals and risk 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-web3-and-crypto-essentials-93-1/">web tech content bitcoin web3 and crypto essentials 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-crypto-cards-fees-and-travel-planning-93-1/">web tech content crypto cards fees and travel planning 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-crypto-markets-and-digital-trends-93-1/">web tech content crypto markets and digital trends 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-essential-trends-tools-and-guides-93-1/">web tech content essential trends tools and guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-ethics-news-and-smarter-publishing-93-1/">web tech content ethics news and smarter publishing 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-a-guide-to-better-decisions-93-1/">web tech content roundup a guide to better decisions 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-a-practical-guide-to-criptano-93-1/">web tech content roundup a practical guide to criptano 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-markets-and-legal-news-93-1/">web tech content roundup crypto markets and legal news 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-policy-ai-and-lms-updates-93-1/">web tech content roundup crypto policy ai and lms updates 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-privacy-and-trust-signals-93-1/">web tech content roundup crypto privacy and trust signals 93</a> 
@@ -799,6 +802,3 @@
 <a href="https://ezoterizm.com/web-tech-content-the-underground-music-authority-93-1/">web tech content the underground music authority 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-tools-stats-and-baby-name-ideas-93-1/">web tech content tools stats and baby name ideas 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-what-readers-can-learn-from-tbnexpress-93-1/">web tech content what readers can learn from tbnexpress 93 1</a> 
-<a href="https://ezoterizm.com/what-a-seed-phrase-is-and-why-it-matters-for-self-custody/">what a seed phrase is and why it matters for self custody</a> 
-<a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui-2/">what makes an explainer article genuinely useful a quick gui</a> 
-<a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 

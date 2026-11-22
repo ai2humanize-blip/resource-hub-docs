@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/what-a-seed-phrase-is-and-why-it-matters-for-self-custody/">what a seed phrase is and why it matters for self custody</a> 
+<a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui-2/">what makes an explainer article genuinely useful a quick gui</a> 
+<a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 
 <a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-and-why-it/">what makes an explainer article genuinely useful and why it</a> 
 <a href="https://ezoterizm.com/what-makes-an-explainer-article-genuinely-useful-explained-s/">what makes an explainer article genuinely useful explained s</a> 
 <a href="https://ezoterizm.com/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-38/">marketing seo growth 50 resources worth bookmarking 27 4 38</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-39/">marketing seo growth 50 resources worth bookmarking 27 4 39</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-4/">marketing seo growth 50 resources worth bookmarking 27 4 4</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-40/">marketing seo growth 50 resources worth bookmarking 27 4 40</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-41/">marketing seo growth 50 resources worth bookmarking 27 4 41</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-42/">marketing seo growth 50 resources worth bookmarking 27 4 42</a> 
