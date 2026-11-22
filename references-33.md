@@ -750,6 +750,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-digital-life-93-6/">web tech content a practical guide to digital life 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-essential-topics-93-1/">web tech content a practical guide to essential topics 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-privacy-and-learning-93-1/">web tech content a practical guide to privacy and learning 9</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-token-times-93-1/">web tech content a practical guide to token times 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-newsgiga-roundup-93-6/">web tech content a practical newsgiga roundup 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
@@ -772,6 +773,8 @@
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-signals-trading-and-ai-93-1/">web tech content roundup crypto signals trading and ai 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-crypto-trading-and-climate-tech-93-1/">web tech content roundup crypto trading and climate tech 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-money-privacy-ai-and-play-93-1/">web tech content roundup money privacy ai and play 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-practical-tools-and-resources-93-1/">web tech content roundup practical tools and resources 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-signals-guides-and-insights-93-1/">web tech content roundup signals guides and insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-xrp-casinos-and-smart-guides-93-1/">web tech content roundup xrp casinos and smart guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-the-underground-music-authority-93-1/">web tech content the underground music authority 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-what-readers-can-learn-from-tbnexpress-93-1/">web tech content what readers can learn from tbnexpress 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://ezoterizm.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
 <a href="https://ezoterizm.com/why-professional-certifications-still-matter-for-career-grow/">why professional certifications still matter for career grow</a> 
 <a href="https://ezoterizm.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
-<a href="https://ezoterizm.com/why-you-should-avoid-unofficial-apk-downloads/">why you should avoid unofficial apk downloads</a> 
-<a href="https://ezoterizm.com/yesterday-s-kerala-lottery-result/">yesterday s kerala lottery result</a> 
-<a href="https://ezoterizm.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview-2/">zakat al fitr and the lunar calendar a practical overview 2</a> 
