@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resources/">a closer look at how to bookmark and revisit useful resource</a> 
+<a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
 <a href="https://fabbusinesssolutions.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-65/">marketing seo growth 50 resources worth bookmarking 27 4 65</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-66/">marketing seo growth 50 resources worth bookmarking 27 4 66</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-67/">marketing seo growth 50 resources worth bookmarking 27 4 67</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-68/">marketing seo growth 50 resources worth bookmarking 27 4 68</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-69/">marketing seo growth 50 resources worth bookmarking 27 4 69</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-50-resources-worth-bookmarking-27-4-7/">marketing seo growth 50 resources worth bookmarking 27 4 7</a> 
