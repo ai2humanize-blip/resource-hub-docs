@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fastidious-marshmallow-87aa91.netlify.app/ivanaturf.html">ivanaturf</a> 
+<a href="https://fb777vip.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://fb777vip.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
 <a href="https://fb777vip.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://fb777vip.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://fb777vip.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/master-the-art-of-smart-web-tech-content-consumption-a-pract-28-6/">master the art of smart web tech content consumption a pract</a> 
 <a href="https://fideleturfturf.it.com/master-the-web-essential-digital-tools-online-resources-for-28-5/">master the web essential digital tools online resources for </a> 
 <a href="https://fideleturfturf.it.com/master-web-tech-content-a-comprehensive-guide-to-smarter-rea-28-6/">master web tech content a comprehensive guide to smarter rea</a> 
-<a href="https://fideleturfturf.it.com/mastering-business-finance-productivity-essential-skills-for-28-4/">mastering business finance productivity essential skills for</a> 
-<a href="https://fideleturfturf.it.com/mastering-crypto-essential-terms-news-reading-and-wallet-saf-28-5/">mastering crypto essential terms news reading and wallet saf</a> 
-<a href="https://fideleturfturf.it.com/mastering-digital-tools-online-resources-a-comprehensive-gui-28-5-10/">mastering digital tools online resources a comprehensive gui</a> 
