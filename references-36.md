@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fastidious-capybara-2dbd70.netlify.app/criptano.html">criptano</a> 
+<a href="https://fastidious-cobbler-89d6a8.netlify.app/festivals.html">festivals</a> 
+<a href="https://fastidious-florentine-46edab.netlify.app/transform-your-life-with-these-essential-organic-living-and-.html">transform your life with these essential organic living and</a> 
 <a href="https://fastidious-marshmallow-87aa91.netlify.app/ivanaturf.html">ivanaturf</a> 
 <a href="https://fb777vip.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
 <a href="https://fb777vip.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/making-sense-of-complex-topics-online-a-quick-guide-2/">making sense of complex topics online a quick guide 2</a> 
 <a href="https://fideleturfturf.it.com/making-sense-of-complex-topics-online-a-quick-guide/">making sense of complex topics online a quick guide</a> 
 <a href="https://fideleturfturf.it.com/master-digital-tools-online-resources-a-comprehensive-guide-28-5/">master digital tools online resources a comprehensive guide </a> 
-<a href="https://fideleturfturf.it.com/master-the-art-of-smart-web-tech-content-consumption-a-pract-28-6/">master the art of smart web tech content consumption a pract</a> 
-<a href="https://fideleturfturf.it.com/master-the-web-essential-digital-tools-online-resources-for-28-5/">master the web essential digital tools online resources for </a> 
-<a href="https://fideleturfturf.it.com/master-web-tech-content-a-comprehensive-guide-to-smarter-rea-28-6/">master web tech content a comprehensive guide to smarter rea</a> 
