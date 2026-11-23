@@ -761,6 +761,7 @@
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-13/">web tech content 50 resources worth bookmarking 93 1 13</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-14/">web tech content 50 resources worth bookmarking 93 1 14</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-15/">web tech content 50 resources worth bookmarking 93 1 15</a> 
+<a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-16/">web tech content 50 resources worth bookmarking 93 1 16</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-2/">web tech content 50 resources worth bookmarking 93 1 2</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-3/">web tech content 50 resources worth bookmarking 93 1 3</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-4/">web tech content 50 resources worth bookmarking 93 1 4</a> 
@@ -776,6 +777,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-city-air-quality-93-1/">web tech content a practical guide to city air quality 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-digital-life-93-6/">web tech content a practical guide to digital life 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-essential-topics-93-1/">web tech content a practical guide to essential topics 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-media-literacy-93-1/">web tech content a practical guide to media literacy 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-privacy-and-learning-93-1/">web tech content a practical guide to privacy and learning 9</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-online-93-1/">web tech content a practical guide to reading online 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-token-times-93-1/">web tech content a practical guide to token times 93 1</a> 
@@ -790,6 +792,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-safer-guide-to-crypto-and-casinos-93-1/">web tech content a safer guide to crypto and casinos 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-guide-to-ott-release-tracking-93-1/">web tech content a smarter guide to ott release tracking 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-guide-to-reading-online-93-1/">web tech content a smarter guide to reading online 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-smarter-guide-to-the-modern-web-93-1/">web tech content a smarter guide to the modern web 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-android-blockchain-and-crypto-insights-93-1/">web tech content android blockchain and crypto insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-attention-spikes-and-retention-economics-93-1/">web tech content attention spikes and retention economics 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-market-signals-and-risk-93-1/">web tech content bitcoin market signals and risk 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://ezoterizm.com/web-tech-content-essential-trends-tools-and-guides-93-1/">web tech content essential trends tools and guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-ethics-news-and-smarter-publishing-93-1/">web tech content ethics news and smarter publishing 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
-<a href="https://ezoterizm.com/web-tech-content-research-smarter-and-browse-safer-online-93-1/">web tech content research smarter and browse safer online 93</a> 
-<a href="https://ezoterizm.com/web-tech-content-roundup-a-guide-to-better-decisions-93-1/">web tech content roundup a guide to better decisions 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-roundup-a-practical-guide-to-criptano-93-1/">web tech content roundup a practical guide to criptano 93 1</a> 

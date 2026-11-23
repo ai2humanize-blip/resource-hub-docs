@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fb777vip.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://fb777vip.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://fb777vip.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://fb777vip.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://fb777vip.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://fb777vip.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/mastering-business-finance-productivity-essential-skills-for-28-4/">mastering business finance productivity essential skills for</a> 
 <a href="https://fideleturfturf.it.com/mastering-crypto-essential-terms-news-reading-and-wallet-saf-28-5/">mastering crypto essential terms news reading and wallet saf</a> 
 <a href="https://fideleturfturf.it.com/mastering-digital-tools-online-resources-a-comprehensive-gui-28-5-10/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://fideleturfturf.it.com/mastering-digital-tools-online-resources-a-comprehensive-gui-28-5-11/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://fideleturfturf.it.com/mastering-digital-tools-online-resources-a-comprehensive-gui-28-5-12/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://fideleturfturf.it.com/mastering-digital-tools-online-resources-a-comprehensive-gui-28-5-2/">mastering digital tools online resources a comprehensive gui</a> 
