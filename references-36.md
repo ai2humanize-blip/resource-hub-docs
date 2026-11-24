@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fancy-meringue-a2811c.netlify.app/the-rise-of-data-driven-sports-analysis-how-analytics-are-tr.html">the rise of data driven sports analysis how analytics are tr</a> 
+<a href="https://fancy-souffle-7927bb.netlify.app/how-to-build-real-digital-skills-with-online-courses.html">how to build real digital skills with online courses</a> 
+<a href="https://fantastic-lamington-b40c2b.netlify.app/proof-of-work-vs-proof-of-stake-explained-simply.html">proof of work vs proof of stake explained simply</a> 
 <a href="https://fantastic-mousse-9b8284.netlify.app/how-to-spot-red-flags-and-avoid-unsafe-or-fake-casino-sites.html">how to spot red flags and avoid unsafe or fake casino sites</a> 
 <a href="https://fantastic-snickerdoodle-02ad10.netlify.app/crypto-cards-mexico.html">crypto cards mexico</a> 
 <a href="https://fascinating-creponne-481514.netlify.app/revolutionizing-daily-life-how-apps-are-transforming-the-dig.html">revolutionizing daily life how apps are transforming the dig</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
 <a href="https://fideleturfturf.it.com/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
 <a href="https://fideleturfturf.it.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide-2/">how to use the web to learn a new skill a practical guide 2</a> 
-<a href="https://fideleturfturf.it.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://fideleturfturf.it.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
-<a href="https://fideleturfturf.it.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
