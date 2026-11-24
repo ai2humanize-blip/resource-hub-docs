@@ -5,6 +5,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-travel-and-culture-93-1/">web tech content a practical guide to travel and culture 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-newsgiga-roundup-93-6/">web tech content a practical newsgiga roundup 93 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-life-93-1/">web tech content a practical roundup for digital life 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-6/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
@@ -31,6 +32,8 @@
 <a href="https://ezoterizm.com/web-tech-content-crypto-markets-and-digital-trends-93-1/">web tech content crypto markets and digital trends 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-essential-trends-tools-and-guides-93-1/">web tech content essential trends tools and guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-ethics-news-and-smarter-publishing-93-1/">web tech content ethics news and smarter publishing 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-followers-crypto-warnings-and-data-risk-93-1/">web tech content followers crypto warnings and data risk 93 </a> 
+<a href="https://ezoterizm.com/web-tech-content-haunted-palace-and-crypto-card-hub-93-1/">web tech content haunted palace and crypto card hub 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-how-to-read-online-information-better-93-1/">web tech content how to read online information better 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
 <a href="https://ezoterizm.com/web-tech-content-research-smarter-and-browse-safer-online-93-1/">web tech content research smarter and browse safer online 93</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
 <a href="https://fabulouspoetry.it.com/how-to-safely-clean-your-phone-speaker/">how to safely clean your phone speaker</a> 
 <a href="https://fabulouspoetry.it.com/how-to-safely-follow-an-app-that-s-still-in-development-2/">how to safely follow an app that s still in development 2</a> 
-<a href="https://fabulouspoetry.it.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
-<a href="https://fabulouspoetry.it.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
-<a href="https://fabulouspoetry.it.com/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
