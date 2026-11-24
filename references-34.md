@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-of-essential-insights-93-1/">web tech content a practical roundup of essential insights 9</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-safari-roundup-for-you-93-1/">web tech content a practical safari roundup for you 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-safer-guide-to-crypto-and-casinos-93-1/">web tech content a safer guide to crypto and casinos 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-guide-to-news-online-93-1/">web tech content a smarter guide to news online 93 1</a> 
@@ -22,6 +24,7 @@
 <a href="https://ezoterizm.com/web-tech-content-crypto-markets-and-digital-trends-93-1/">web tech content crypto markets and digital trends 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-essential-trends-tools-and-guides-93-1/">web tech content essential trends tools and guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-ethics-news-and-smarter-publishing-93-1/">web tech content ethics news and smarter publishing 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-how-to-read-online-information-better-93-1/">web tech content how to read online information better 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-practical-guides-for-crypto-and-online-play-93-1/">web tech content practical guides for crypto and online play</a> 
 <a href="https://ezoterizm.com/web-tech-content-research-smarter-and-browse-safer-online-93-1/">web tech content research smarter and browse safer online 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-a-guide-to-better-decisions-93-1/">web tech content roundup a guide to better decisions 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
 <a href="https://fabulouspoetry.it.com/leveraging-online-resources-for-business-finance-productivit-27-5/">leveraging online resources for business finance productivit</a> 
 <a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online-a-quick-guide/">making sense of complex topics online a quick guide</a> 
-<a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
-<a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
-<a href="https://fabulouspoetry.it.com/marketing-seo-growth-1-resources-worth-bookmarking-27-4/">marketing seo growth 1 resources worth bookmarking 27 4</a> 

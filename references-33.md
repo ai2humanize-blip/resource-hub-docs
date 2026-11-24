@@ -777,6 +777,8 @@
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-8/">web tech content 50 resources worth bookmarking 93 1 8</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-9/">web tech content 50 resources worth bookmarking 93 1 9</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1/">web tech content 50 resources worth bookmarking 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1-2/">web tech content a practical guide to better online reading </a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1-3/">web tech content a practical guide to better online reading </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1/">web tech content a practical guide to better online reading </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-research-93-1/">web tech content a practical guide to better online research</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-research-93-1/">web tech content a practical guide to better research 93 1</a> 
@@ -800,5 +802,3 @@
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-6/">web tech content a practical roundup for digital readers 93 </a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-of-essential-insights-93-1/">web tech content a practical roundup of essential insights 9</a> 
