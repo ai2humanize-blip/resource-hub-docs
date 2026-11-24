@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-38.md) · [‹ prev](references-36.md)
 
+<a href="https://fideleturfturf.it.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
+<a href="https://fideleturfturf.it.com/how-to-safely-clean-your-phone-speaker/">how to safely clean your phone speaker</a> 
+<a href="https://fideleturfturf.it.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
 <a href="https://fideleturfturf.it.com/how-to-spot-low-quality-content-online-the-basics-2/">how to spot low quality content online the basics 2</a> 
 <a href="https://fideleturfturf.it.com/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
 <a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion-a-practical-gu-2/">how to tell explainer journalism from opinion a practical gu</a> 
@@ -518,6 +521,8 @@
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-practical-technology-roundup-95-2/">business finance productivity a practical technology roundup</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-practical-techvantor-guide-95-2/">business finance productivity a practical techvantor guide 9</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-practical-teckjb-roundup-95-2/">business finance productivity a practical teckjb roundup 95 </a> 
+<a href="https://financieelveiligouderworden.com/business-finance-productivity-a-practical-topic-roundup-95-2/">business finance productivity a practical topic roundup 95 2</a> 
+<a href="https://financieelveiligouderworden.com/business-finance-productivity-a-smarter-decision-roundup-95-2/">business finance productivity a smarter decision roundup 95 </a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-smarter-everyday-toolkit-95-2/">business finance productivity a smarter everyday toolkit 95 </a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-smarter-growth-roundup-95-2/">business finance productivity a smarter growth roundup 95 2</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-a-smarter-online-guide-95-7/">business finance productivity a smarter online guide 95 7</a> 
@@ -547,6 +552,7 @@
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-smart-casino-decisions-95-2/">business finance productivity smart casino decisions 95 2</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-smarter-crypto-and-travel-95-2/">business finance productivity smarter crypto and travel 95 2</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-smarter-polling-with-oxpoll-95-2/">business finance productivity smarter polling with oxpoll 95</a> 
+<a href="https://financieelveiligouderworden.com/business-finance-productivity-the-bitcointalk-roundup-95-2/">business finance productivity the bitcointalk roundup 95 2</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-the-camo-crypt-roundup-95-2/">business finance productivity the camo crypt roundup 95 2</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-the-newzcryptos-field-guide-95-2/">business finance productivity the newzcryptos field guide 95</a> 
 <a href="https://financieelveiligouderworden.com/business-finance-productivity-the-practical-decision-guide-95-2/">business finance productivity the practical decision guide 9</a> 
@@ -796,9 +802,3 @@
 <a href="https://financieelveiligouderworden.com/mastering-online-learning-guides-reviews-how-tos-for-the-sav-95-5/">mastering online learning guides reviews how tos for the sav</a> 
 <a href="https://financieelveiligouderworden.com/mastering-online-reading-guides-reviews-and-how-tos-for-smar-95-5/">mastering online reading guides reviews and how tos for smar</a> 
 <a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-and-how-tos-for-eff-95-10/">mastering online research guides reviews and how tos for eff</a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-and-how-tos-for-sav-95-5/">mastering online research guides reviews and how tos for sav</a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-and-how-tos-for-sma-95-5/">mastering online research guides reviews and how tos for sma</a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-how-tos-for-better-95-5/">mastering online research guides reviews how tos for better </a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-how-tos-for-reliabl-95-5/">mastering online research guides reviews how tos for reliabl</a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-how-tos-for-savvy-r-95-5-2/">mastering online research guides reviews how tos for savvy r</a> 
-<a href="https://financieelveiligouderworden.com/mastering-online-research-guides-reviews-how-tos-for-savvy-r-95-5/">mastering online research guides reviews how tos for savvy r</a> 

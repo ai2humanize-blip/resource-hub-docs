@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-36.md) · [‹ prev](references-34.md)
 
+<a href="https://fabulouspoetry.it.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
+<a href="https://fabulouspoetry.it.com/leveraging-online-resources-for-business-finance-productivit-27-5/">leveraging online resources for business finance productivit</a> 
+<a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online-a-quick-guide/">making sense of complex topics online a quick guide</a> 
 <a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
 <a href="https://fabulouspoetry.it.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
 <a href="https://fabulouspoetry.it.com/marketing-seo-growth-1-resources-worth-bookmarking-27-4/">marketing seo growth 1 resources worth bookmarking 27 4</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
 <a href="https://fabulouspoetry.it.com/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
 <a href="https://fabulouspoetry.it.com/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
-<a href="https://fabulouspoetry.it.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
-<a href="https://fabulouspoetry.it.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://fabulouspoetry.it.com/why-primary-sources-matter-and-how-to-find-them/">why primary sources matter and how to find them</a> 
