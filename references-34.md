@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-6/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-of-essential-insights-93-1/">web tech content a practical roundup of essential insights 9</a> 
@@ -18,6 +20,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-guide-to-the-modern-web-93-1/">web tech content a smarter guide to the modern web 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-safer-guide-online-93-1/">web tech content a smarter safer guide online 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-safer-guide-to-online-reading-93-1/">web tech content a smarter safer guide to online reading 93 </a> 
+<a href="https://ezoterizm.com/web-tech-content-a-smarter-way-to-read-online-93-1/">web tech content a smarter way to read online 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-android-blockchain-and-crypto-insights-93-1/">web tech content android blockchain and crypto insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-attention-spikes-and-retention-economics-93-1/">web tech content attention spikes and retention economics 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-market-signals-and-risk-93-1/">web tech content bitcoin market signals and risk 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
 <a href="https://fabulouspoetry.it.com/how-to-tell-explainer-journalism-from-opinion-a-practical-gu/">how to tell explainer journalism from opinion a practical gu</a> 
 <a href="https://fabulouspoetry.it.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
-<a href="https://fabulouspoetry.it.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
-<a href="https://fabulouspoetry.it.com/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
-<a href="https://fabulouspoetry.it.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
