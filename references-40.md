@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-41.md) · [‹ prev](references-39.md)
 
+<a href="https://getolive.org/what-is-zakat-and-how-the-nisab-threshold-is-determined-2/">what is zakat and how the nisab threshold is determined 2</a> 
+<a href="https://getolive.org/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
+<a href="https://getolive.org/what-makes-a-multi-topic-blog-worth-following/">what makes a multi topic blog worth following</a> 
+<a href="https://getolive.org/what-makes-an-explainer-article-genuinely-useful-explained-s/">what makes an explainer article genuinely useful explained s</a> 
+<a href="https://getolive.org/what-makes-an-explainer-article-genuinely-useful-the-basics-2/">what makes an explainer article genuinely useful the basics </a> 
+<a href="https://getolive.org/what-makes-an-explainer-article-genuinely-useful-the-basics/">what makes an explainer article genuinely useful the basics</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-fact-check-something-in-five-minutes/">what to know about how to fact check something in five minut</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-find-reliable-how-to-guides/">what to know about how to find reliable how to guides</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-read-the-news-without-getting-over-2/">what to know about how to read the news without getting over</a> 
+<a href="https://getolive.org/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
 <a href="https://getolive.org/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
 <a href="https://getolive.org/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
 <a href="https://getolive.org/what-to-know-about-understanding-digital-literacy-2/">what to know about understanding digital literacy 2</a> 
@@ -790,15 +802,3 @@
 <a href="https://globespro.it.com/mastering-online-resources-guides-reviews-and-how-tos-for-sa-29-6/">mastering online resources guides reviews and how tos for sa</a> 
 <a href="https://globespro.it.com/mastering-online-resources-guides-reviews-how-tos-for-smarte-29-6/">mastering online resources guides reviews how tos for smarte</a> 
 <a href="https://globespro.it.com/mastering-online-tax-crypto-and-id-management-a-comprehensiv-29-6/">mastering online tax crypto and id management a comprehensiv</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-a-strategic-approach-to-business-2/">mastering personal finance a strategic approach to business </a> 
-<a href="https://globespro.it.com/mastering-personal-finance-a-strategic-approach-to-business/">mastering personal finance a strategic approach to business</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-business-and-marketing-a-comprehe-29-6/">mastering personal finance business and marketing a comprehe</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-economic-trends-marketing-a-compr-29-6/">mastering personal finance economic trends marketing a compr</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-for-small-business-owners-a-marke/">mastering personal finance for small business owners a marke</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-guides-reviews-and-how-tos-for-fi-29-6/">mastering personal finance guides reviews and how tos for fi</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-guides-reviews-how-tos-for-debt-m-29-6/">mastering personal finance guides reviews how tos for debt m</a> 
-<a href="https://globespro.it.com/mastering-personal-finance-how-business-principles-can-trans/">mastering personal finance how business principles can trans</a> 
-<a href="https://globespro.it.com/mastering-research-and-reading-guides-reviews-and-how-tos-fo-29-6/">mastering research and reading guides reviews and how tos fo</a> 
-<a href="https://globespro.it.com/mastering-seo-fashion-and-link-building-comprehensive-guides-29-6/">mastering seo fashion and link building comprehensive guides</a> 
-<a href="https://globespro.it.com/mastering-seo-guides-reviews-how-tos-for-hiring-a-virtual-se-29-6/">mastering seo guides reviews how tos for hiring a virtual se</a> 
-<a href="https://globespro.it.com/mastering-small-business-guides-reviews-how-tos-for-success-29-6/">mastering small business guides reviews how tos for success </a> 

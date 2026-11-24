@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fancy-axolotl-42c6fd.netlify.app/navigating-online-casino-and-gambling-news-safety-and-respon.html">navigating online casino and gambling news safety and respon</a> 
+<a href="https://fancy-beijinho-fad32d.netlify.app/the-value-of-slow-careful-reading-a-practical-guide.html">the value of slow careful reading a practical guide</a> 
+<a href="https://fancy-cassata-02593b.netlify.app/a-closer-look-at-the-difference-between-skimming-and-deep-re.html">a closer look at the difference between skimming and deep re</a> 
 <a href="https://fancy-meringue-a2811c.netlify.app/the-rise-of-data-driven-sports-analysis-how-analytics-are-tr.html">the rise of data driven sports analysis how analytics are tr</a> 
 <a href="https://fancy-souffle-7927bb.netlify.app/how-to-build-real-digital-skills-with-online-courses.html">how to build real digital skills with online courses</a> 
 <a href="https://fantastic-lamington-b40c2b.netlify.app/proof-of-work-vs-proof-of-stake-explained-simply.html">proof of work vs proof of stake explained simply</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion-a-practical-gu/">how to tell explainer journalism from opinion a practical gu</a> 
 <a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion-the-basics-2/">how to tell explainer journalism from opinion the basics 2</a> 
 <a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
-<a href="https://fideleturfturf.it.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://fideleturfturf.it.com/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
-<a href="https://fideleturfturf.it.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide-2/">how to use the web to learn a new skill a practical guide 2</a> 
