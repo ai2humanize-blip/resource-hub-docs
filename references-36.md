@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fabulouspoetry.it.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
+<a href="https://fabulouspoetry.it.com/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
+<a href="https://fabulouspoetry.it.com/why-niche-blogs-still-matter-a-practical-guide/">why niche blogs still matter a practical guide</a> 
 <a href="https://fabulouspoetry.it.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
 <a href="https://fabulouspoetry.it.com/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
 <a href="https://fabulouspoetry.it.com/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
 <a href="https://fideleturfturf.it.com/how-to-find-reliable-how-to-guides-and-why-it-matters-2/">how to find reliable how to guides and why it matters 2</a> 
 <a href="https://fideleturfturf.it.com/how-to-find-reliable-how-to-guides-and-why-it-matters/">how to find reliable how to guides and why it matters</a> 
-<a href="https://fideleturfturf.it.com/how-to-find-reliable-how-to-guides-the-basics/">how to find reliable how to guides the basics</a> 
-<a href="https://fideleturfturf.it.com/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
-<a href="https://fideleturfturf.it.com/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
