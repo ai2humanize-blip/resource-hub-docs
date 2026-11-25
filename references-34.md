@@ -2,8 +2,11 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-reading-93-1/">web tech content a practical guide to smarter reading 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-token-times-93-1/">web tech content a practical guide to token times 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-travel-and-culture-93-1/">web tech content a practical guide to travel and culture 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-newsgiga-roundup-93-6/">web tech content a practical newsgiga roundup 93 6</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-featuring-shopwowwee-93-1/">web tech content a practical roundup featuring shopwowwee 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-life-93-1/">web tech content a practical roundup for digital life 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
 <a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-and-why-it/">how to read the news without getting overwhelmed and why it</a> 
 <a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
-<a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
-<a href="https://fabulouspoetry.it.com/how-to-safely-clean-your-phone-speaker/">how to safely clean your phone speaker</a> 
-<a href="https://fabulouspoetry.it.com/how-to-safely-follow-an-app-that-s-still-in-development-2/">how to safely follow an app that s still in development 2</a> 
