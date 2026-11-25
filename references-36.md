@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-37.md) · [‹ prev](references-35.md)
 
+<a href="https://fabulouspoetry.it.com/what-makes-an-explainer-article-genuinely-useful/">what makes an explainer article genuinely useful</a> 
+<a href="https://fabulouspoetry.it.com/what-to-know-about-a-simple-framework-for-researching-any-to/">what to know about a simple framework for researching any to</a> 
+<a href="https://fabulouspoetry.it.com/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
 <a href="https://fabulouspoetry.it.com/what-to-know-about-how-to-build-a-personal-reading-list-2/">what to know about how to build a personal reading list 2</a> 
 <a href="https://fabulouspoetry.it.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
 <a href="https://fabulouspoetry.it.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
@@ -799,6 +802,3 @@
 <a href="https://fideleturfturf.it.com/how-to-choose-the-best-casino-utan-spelpaus-a-complete-guide/">how to choose the best casino utan spelpaus a complete guide</a> 
 <a href="https://fideleturfturf.it.com/how-to-choose-the-best-casino-utan-spelpaus-in-sweden-a-2023/">how to choose the best casino utan spelpaus in sweden a 2023</a> 
 <a href="https://fideleturfturf.it.com/how-to-choose-the-perfect-baby-name-a-quick-guide/">how to choose the perfect baby name a quick guide</a> 
-<a href="https://fideleturfturf.it.com/how-to-choose-the-perfect-restaurant-for-your-next-outing-a-28-6/">how to choose the perfect restaurant for your next outing a </a> 
-<a href="https://fideleturfturf.it.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
-<a href="https://fideleturfturf.it.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
