@@ -2,6 +2,7 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-online-reading-93-1/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-reading-93-1/">web tech content a practical guide to smarter reading 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-token-times-93-1/">web tech content a practical guide to token times 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-travel-and-culture-93-1/">web tech content a practical guide to travel and culture 93 </a> 
@@ -30,6 +31,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-safer-guide-to-online-reading-93-1/">web tech content a smarter safer guide to online reading 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-smarter-way-to-read-online-93-1/">web tech content a smarter way to read online 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-android-blockchain-and-crypto-insights-93-1/">web tech content android blockchain and crypto insights 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-apps-crypto-cards-and-market-warnings-93-1/">web tech content apps crypto cards and market warnings 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-attention-spikes-and-retention-economics-93-1/">web tech content attention spikes and retention economics 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-market-signals-and-risk-93-1/">web tech content bitcoin market signals and risk 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-web3-and-crypto-essentials-93-1/">web tech content bitcoin web3 and crypto essentials 93 1</a> 
@@ -53,6 +55,7 @@
 <a href="https://ezoterizm.com/web-tech-content-roundup-lumora-and-sea-breeze-seafood-93-1/">web tech content roundup lumora and sea breeze seafood 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-money-privacy-ai-and-play-93-1/">web tech content roundup money privacy ai and play 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-practical-tools-and-resources-93-1/">web tech content roundup practical tools and resources 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-roundup-shopwowwee-and-palette-press-93-1/">web tech content roundup shopwowwee and palette press 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-signals-guides-and-insights-93-1/">web tech content roundup signals guides and insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-xrp-casinos-and-smart-guides-93-1/">web tech content roundup xrp casinos and smart guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-smart-habits-for-older-devices-and-bills-93-1/">web tech content smart habits for older devices and bills 93</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
 <a href="https://fabulouspoetry.it.com/how-to-leverage-personal-finance-strategies-for-business-gro/">how to leverage personal finance strategies for business gro</a> 
 <a href="https://fabulouspoetry.it.com/how-to-navigate-the-digital-world-essential-apps-and-tools-f/">how to navigate the digital world essential apps and tools f</a> 
-<a href="https://fabulouspoetry.it.com/how-to-organize-the-information-you-find-online-a-practical-2/">how to organize the information you find online a practical </a> 
-<a href="https://fabulouspoetry.it.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
-<a href="https://fabulouspoetry.it.com/how-to-read-the-news-without-getting-overwhelmed-a-practical-2/">how to read the news without getting overwhelmed a practical</a> 
