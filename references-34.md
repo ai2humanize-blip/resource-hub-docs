@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-smarter-online-93-1/">web tech content a practical guide to reading smarter online</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-researching-online-93-1/">web tech content a practical guide to researching online 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-online-reading-93-1-2/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-online-reading-93-1/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-reading-93-1/">web tech content a practical guide to smarter reading 93 1</a> 
@@ -35,6 +37,7 @@
 <a href="https://ezoterizm.com/web-tech-content-android-blockchain-and-crypto-insights-93-1/">web tech content android blockchain and crypto insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-apps-crypto-cards-and-market-warnings-93-1/">web tech content apps crypto cards and market warnings 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-attention-spikes-and-retention-economics-93-1/">web tech content attention spikes and retention economics 93</a> 
+<a href="https://ezoterizm.com/web-tech-content-best-ai-tools-assistants-how-to-guides-93-1/">web tech content best ai tools assistants how to guides 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-market-signals-and-risk-93-1/">web tech content bitcoin market signals and risk 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-bitcoin-web3-and-crypto-essentials-93-1/">web tech content bitcoin web3 and crypto essentials 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-crypto-cards-fees-and-travel-planning-93-1/">web tech content crypto cards fees and travel planning 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
 <a href="https://fabulouspoetry.it.com/how-to-find-out-when-a-movie-or-show-releases-and-where-to-s/">how to find out when a movie or show releases and where to s</a> 
 <a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters-2/">how to get the most out of online guides and why it matters </a> 
-<a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
-<a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-explained-simply-2/">how to get the most out of online guides explained simply 2</a> 
-<a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-explained-simply/">how to get the most out of online guides explained simply</a> 
