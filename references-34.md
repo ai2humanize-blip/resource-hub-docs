@@ -2,6 +2,7 @@
 
 [index](README.md) · [next ›](references-35.md) · [‹ prev](references-33.md)
 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-online-reading-93-1-2/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-online-reading-93-1/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-smarter-reading-93-1/">web tech content a practical guide to smarter reading 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-token-times-93-1/">web tech content a practical guide to token times 93 1</a> 
@@ -11,6 +12,7 @@
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-featuring-shopwowwee-93-1/">web tech content a practical roundup featuring shopwowwee 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-better-results-93-1/">web tech content a practical roundup for better results 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-life-93-1/">web tech content a practical roundup for digital life 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1-2/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-1/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-digital-readers-93-6/">web tech content a practical roundup for digital readers 93 </a> 
 <a href="https://ezoterizm.com/web-tech-content-a-practical-roundup-for-safer-digital-life-93-1/">web tech content a practical roundup for safer digital life </a> 
@@ -58,6 +60,7 @@
 <a href="https://ezoterizm.com/web-tech-content-roundup-shopwowwee-and-palette-press-93-1/">web tech content roundup shopwowwee and palette press 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-signals-guides-and-insights-93-1/">web tech content roundup signals guides and insights 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-roundup-xrp-casinos-and-smart-guides-93-1/">web tech content roundup xrp casinos and smart guides 93 1</a> 
+<a href="https://ezoterizm.com/web-tech-content-smart-guides-for-everyday-digital-life-93-1/">web tech content smart guides for everyday digital life 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-smart-habits-for-older-devices-and-bills-93-1/">web tech content smart habits for older devices and bills 93</a> 
 <a href="https://ezoterizm.com/web-tech-content-the-underground-music-authority-93-1/">web tech content the underground music authority 93 1</a> 
 <a href="https://ezoterizm.com/web-tech-content-tools-stats-and-baby-name-ideas-93-1/">web tech content tools stats and baby name ideas 93 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
 <a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-explained-simply-2/">how to get the most out of online guides explained simply 2</a> 
 <a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-explained-simply/">how to get the most out of online guides explained simply</a> 
-<a href="https://fabulouspoetry.it.com/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
-<a href="https://fabulouspoetry.it.com/how-to-leverage-personal-finance-strategies-for-business-gro/">how to leverage personal finance strategies for business gro</a> 
-<a href="https://fabulouspoetry.it.com/how-to-navigate-the-digital-world-essential-apps-and-tools-f/">how to navigate the digital world essential apps and tools f</a> 
