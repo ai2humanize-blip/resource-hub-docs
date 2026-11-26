@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://heatherburrisphotography.com/flight-deal-hunting-timing-tools-and-traps-to-avoid/">flight deal hunting timing tools and traps to avoid</a> 
+<a href="https://heatherburrisphotography.com/garbage-disposal-troubleshooting-the-basics-every-homeowner/">garbage disposal troubleshooting the basics every homeowner</a> 
+<a href="https://heatherburrisphotography.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-fact-check-something-in-five-minutes-right-2/">getting how to fact check something in five minutes right 2</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-find-balanced-coverage-of-a-topic-right-2/">getting how to find balanced coverage of a topic right 2</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-organize-the-information-you-find-online-righ-2/">getting how to organize the information you find online righ</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://heatherburrisphotography.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
 <a href="https://heatherburrisphotography.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://heatherburrisphotography.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://heatherburrisphotography.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
@@ -496,10 +508,13 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-2/">web tech content 50 resources worth bookmarking 99 5 2</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-3/">web tech content 50 resources worth bookmarking 99 5 3</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5/">web tech content 50 resources worth bookmarking 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-crypto-topics-99-5/">web tech content a practical guide to crypto topics 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-online-resou-99-5/">web tech content a practical guide to essential online resou</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-site-pages-99-5/">web tech content a practical guide to essential site pages 9</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-of-15-sites-to-evaluate-99-10/">web tech content a practical roundup of 15 sites to evaluate</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-ai-crypto-hbar-pi-and-gme-market-trends-99-5/">web tech content ai crypto hbar pi and gme market trends 99 </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-xrp-and-pi-market-guide-99-5/">web tech content bitcoin xrp and pi market guide 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-casino-reviews-games-and-experiences-99-5/">web tech content casino reviews games and experiences 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-etfs-and-pi-network-insights-99-5/">web tech content crypto etfs and pi network insights 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-crypto-xrp-retirement-99-5/">web tech content roundup crypto xrp retirement 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-tools-history-and-tips-explained-99-5/">web tech content roundup tools history and tips explained 99</a> 
@@ -787,18 +802,3 @@
 <a href="https://hedaroibergroup.com/getting-the-difference-between-skimming-and-deep-reading-online-right/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://hedaroibergroup.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://hedaroibergroup.com/getting-what-makes-an-explainer-article-genuinely-useful-rig-2/">getting what makes an explainer article genuinely useful rig</a> 
-<a href="https://hedaroibergroup.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
-<a href="https://hedaroibergroup.com/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
-<a href="https://hedaroibergroup.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
-<a href="https://hedaroibergroup.com/guides-reviews-how-tos-50-resources-worth-bookmarking-100-10/">guides reviews how tos 50 resources worth bookmarking 100 10</a> 
-<a href="https://hedaroibergroup.com/guides-reviews-how-tos-for-smarter-internet-reading-100-10/">guides reviews how tos for smarter internet reading 100 10</a> 
-<a href="https://hedaroibergroup.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
-<a href="https://hedaroibergroup.com/how-ai-driven-apps-are-transforming-everyday-life-and-work/">how ai driven apps are transforming everyday life and work</a> 
-<a href="https://hedaroibergroup.com/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
-<a href="https://hedaroibergroup.com/how-ai-powered-apps-are-revolutionizing-the-digital-experien/">how ai powered apps are revolutionizing the digital experien</a> 
-<a href="https://hedaroibergroup.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
-<a href="https://hedaroibergroup.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://hedaroibergroup.com/how-backlink-discovery-and-indexing-actually-work/">how backlink discovery and indexing actually work</a> 
-<a href="https://hedaroibergroup.com/how-crypto-cards-work-spending-digital-assets-in-everyday-li/">how crypto cards work spending digital assets in everyday li</a> 
-<a href="https://hedaroibergroup.com/how-crypto-debit-cards-work-and-what-the-fees-really-are/">how crypto debit cards work and what the fees really are</a> 
-<a href="https://hedaroibergroup.com/how-daily-prayer-times-are-calculated/">how daily prayer times are calculated</a> 
