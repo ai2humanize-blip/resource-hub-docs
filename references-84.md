@@ -2,6 +2,36 @@
 
 [index](README.md) · [next ›](references-85.md) · [‹ prev](references-83.md)
 
+<a href="https://venusskin.net/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
+<a href="https://venusskin.net/building-a-healthy-daily-reading-habit-a-quick-guide/">building a healthy daily reading habit a quick guide</a> 
+<a href="https://venusskin.net/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://venusskin.net/business-finance-productivity-navigating-online-casinos-and-130-2/">business finance productivity navigating online casinos and </a> 
+<a href="https://venusskin.net/choosing-the-perfect-watch-a-comprehensive-buying-guide/">choosing the perfect watch a comprehensive buying guide</a> 
+<a href="https://venusskin.net/choosing-the-right-online-learning-platform-a-practical-guid/">choosing the right online learning platform a practical guid</a> 
+<a href="https://venusskin.net/common-questions-about-daily-prayer-times-answered/">common questions about daily prayer times answered</a> 
+<a href="https://venusskin.net/common-questions-about-indonesian-documents-and-services-ans/">common questions about indonesian documents and services ans</a> 
+<a href="https://venusskin.net/common-questions-about-the-air-quality-index-answered/">common questions about the air quality index answered</a> 
+<a href="https://venusskin.net/common-questions-answered-10/">common questions answered 10</a> 
+<a href="https://venusskin.net/common-questions-answered-11/">common questions answered 11</a> 
+<a href="https://venusskin.net/common-questions-answered-12/">common questions answered 12</a> 
+<a href="https://venusskin.net/common-questions-answered-13/">common questions answered 13</a> 
+<a href="https://venusskin.net/common-questions-answered-14/">common questions answered 14</a> 
+<a href="https://venusskin.net/common-questions-answered-15/">common questions answered 15</a> 
+<a href="https://venusskin.net/common-questions-answered-16/">common questions answered 16</a> 
+<a href="https://venusskin.net/common-questions-answered-17/">common questions answered 17</a> 
+<a href="https://venusskin.net/common-questions-answered-18/">common questions answered 18</a> 
+<a href="https://venusskin.net/common-questions-answered-19/">common questions answered 19</a> 
+<a href="https://venusskin.net/common-questions-answered-2/">common questions answered 2</a> 
+<a href="https://venusskin.net/common-questions-answered-20/">common questions answered 20</a> 
+<a href="https://venusskin.net/common-questions-answered-21/">common questions answered 21</a> 
+<a href="https://venusskin.net/common-questions-answered-3/">common questions answered 3</a> 
+<a href="https://venusskin.net/common-questions-answered-4/">common questions answered 4</a> 
+<a href="https://venusskin.net/common-questions-answered-5/">common questions answered 5</a> 
+<a href="https://venusskin.net/common-questions-answered-6/">common questions answered 6</a> 
+<a href="https://venusskin.net/common-questions-answered-8/">common questions answered 8</a> 
+<a href="https://venusskin.net/common-questions-answered-9/">common questions answered 9</a> 
+<a href="https://venusskin.net/common-questions-answered/">common questions answered</a> 
+<a href="https://venusskin.net/custodial-vs-self-custodial-crypto-cards-explained/">custodial vs self custodial crypto cards explained</a> 
 <a href="https://venusskin.net/decoding-the-impact-of-ai-on-modern-journalism-trends-challe/">decoding the impact of ai on modern journalism trends challe</a> 
 <a href="https://venusskin.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-beginne/">demystifying cryptocurrency bitcoin and blockchain a beginne</a> 
 <a href="https://venusskin.net/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
@@ -772,33 +802,3 @@
 <a href="https://wondrous-mooncake-84cb48.netlify.app/the-basics-of-staying-safe-while-browsing.html">the basics of staying safe while browsing</a> 
 <a href="https://wondrous-queijadas-b1f673.netlify.app/bitjackpot-de-com.html">bitjackpot de com</a> 
 <a href="https://wpeso.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://wpeso.xyz/a-practical-guide-to-useful-online-resources-2/">a practical guide to useful online resources 2</a> 
-<a href="https://wpeso.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://wpeso.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://wpeso.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://wpeso.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://wpeso.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://wpeso.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://wpeso.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://wpeso.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://wpeso.xyz/hello-world/">hello world</a> 
-<a href="https://wpeso.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://wpeso.xyz/how-to-find-trustworthy-websites-and-tools-online-2/">how to find trustworthy websites and tools online 2</a> 
-<a href="https://wpeso.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://wpeso.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://wpeso.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://wpeso.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
-<a href="https://wpeso.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
-<a href="https://wpeso.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://write.as/contentisblocked">contentisblocked</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=1">amother</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=2">amother</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=3">amother</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=4">amother</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=5">amother</a> 
-<a href="https://www.diigo.com/rss/user/amother?page_num=6">amother</a> 
-<a href="https://www.easycounter.com/report/2forksevents.com">2forksevents.com</a> 
-<a href="https://www.easycounter.com/report/360sportnews.com">360sportnews.com</a> 
-<a href="https://www.google.com/maps/d/view?mid=1gMgxW-dnuRIIbLNnuQ52AKvS7lMd8NE">view</a> 
-<a href="https://www.instapaper.com/p/curatedreads1m">curatedreads1m</a> 
-<a href="https://www.statscrop.com/www/2forksevents.com">2forksevents.com</a> 
