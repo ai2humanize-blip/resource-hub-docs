@@ -2,6 +2,27 @@
 
 [index](README.md) · [next ›](references-48.md) · [‹ prev](references-46.md)
 
+<a href="https://influencersgonewild.eu.com/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://influencersgonewild.eu.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://influencersgonewild.eu.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://influencersgonewild.eu.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
+<a href="https://influencersgonewild.eu.com/getting-understanding-digital-literacy-right-3/">getting understanding digital literacy right 3</a> 
+<a href="https://influencersgonewild.eu.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
+<a href="https://influencersgonewild.eu.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://influencersgonewild.eu.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
+<a href="https://influencersgonewild.eu.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://influencersgonewild.eu.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
+<a href="https://influencersgonewild.eu.com/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
+<a href="https://influencersgonewild.eu.com/how-classic-card-games-are-played/">how classic card games are played</a> 
+<a href="https://influencersgonewild.eu.com/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
+<a href="https://influencersgonewild.eu.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
+<a href="https://influencersgonewild.eu.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://influencersgonewild.eu.com/how-to-build-a-personal-reading-list-a-quick-guide-2/">how to build a personal reading list a quick guide 2</a> 
+<a href="https://influencersgonewild.eu.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://influencersgonewild.eu.com/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
+<a href="https://influencersgonewild.eu.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://influencersgonewild.eu.com/how-to-build-real-digital-skills-with-online-courses/">how to build real digital skills with online courses</a> 
+<a href="https://influencersgonewild.eu.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
 <a href="https://influencersgonewild.eu.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://influencersgonewild.eu.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
 <a href="https://influencersgonewild.eu.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
@@ -259,6 +280,8 @@
 <a href="https://insurance-thai.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-2/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-3/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-4/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-5/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8/">guides reviews how tos 50 resources worth bookmarking 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-informer-roundup-102-8/">guides reviews how tos a practical informer roundup 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-resource-roundup-102-8/">guides reviews how tos a practical resource roundup 102 8</a> 
@@ -270,6 +293,7 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-authors-and-readers-102-8/">guides reviews how tos for authors and readers 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-better-ai-art-prompts-102-8/">guides reviews how tos for better ai art prompts 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-digital-decisions-102-8/">guides reviews how tos for smarter digital decisions 102 8</a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-for-understanding-daily-prayer-times-102-8/">guides reviews how tos for understanding daily prayer times </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-indian-law-explained-clearly-102-8/">guides reviews how tos indian law explained clearly 102 8</a> 
 <a href="https://insurance-thai.com/how-ai-and-apps-are-transforming-everyday-life-in-the-digita/">how ai and apps are transforming everyday life in the digita</a> 
 <a href="https://insurance-thai.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
@@ -778,27 +802,3 @@
 <a href="https://ipfs.filebase.io/ipfs/QmYNYWEZ8QFCxzUXxsxZ2ZM77mXDHNxGiK1tqcC6JXFgTp">QmYNYWEZ8QFCxzUXxsxZ2ZM77mXDHNxGiK1tqcC6JXFgTp</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmYWHphtSJaSW1ME9RuSGo4kYLwRoo5pmp4y3ZL3Q5erTa">QmYWHphtSJaSW1ME9RuSGo4kYLwRoo5pmp4y3ZL3Q5erTa</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmYaDGTmTxUti7z1eiDBQU1j3rDTLWxv5KEmtTQiwzs2Kc">QmYaDGTmTxUti7z1eiDBQU1j3rDTLWxv5KEmtTQiwzs2Kc</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmYaSzs5g6h2nNqGJWpASjCrcGkqf7fTPraP1swiff42dw">QmYaSzs5g6h2nNqGJWpASjCrcGkqf7fTPraP1swiff42dw</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmYg2MLAEoTESoF5fRmysjs3ZvRBwkeo5Y9S4FczGUFcE7">QmYg2MLAEoTESoF5fRmysjs3ZvRBwkeo5Y9S4FczGUFcE7</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmYi5zaYpxyatQtDPfy1oFCJGjJDBeCxzwJmi4tsyehJZB">QmYi5zaYpxyatQtDPfy1oFCJGjJDBeCxzwJmi4tsyehJZB</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmYpfeo3QucEezSVWnjnHzHkd7tcu7ULjYaVRY7iDA2SB3">QmYpfeo3QucEezSVWnjnHzHkd7tcu7ULjYaVRY7iDA2SB3</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZBu3ateKaz8Mhhs3qaNh4RFXTQYTZUkCdnJ3MFdfNFZX">QmZBu3ateKaz8Mhhs3qaNh4RFXTQYTZUkCdnJ3MFdfNFZX</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZFxzKM6XLFkm5JwGUzDXqLXAssbbxaahagKHEKvkt4uj">QmZFxzKM6XLFkm5JwGUzDXqLXAssbbxaahagKHEKvkt4uj</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZGb5JhPaUJukFBjr88e34WutPyt2xZFPqYjmWLjmHK1o">QmZGb5JhPaUJukFBjr88e34WutPyt2xZFPqYjmWLjmHK1o</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZLeZqXGiPBmjveioYJR3g86jGVtYZZxNj4vwgzWHHCnA">QmZLeZqXGiPBmjveioYJR3g86jGVtYZZxNj4vwgzWHHCnA</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZT8JqUbm2dnt5wBncfHGzU8okXs888d74h6V2H1dQN77">QmZT8JqUbm2dnt5wBncfHGzU8okXs888d74h6V2H1dQN77</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZWiUSfTj9MmpMGbTqmFoH8q3o1RfW2v7LDzGMRioXFvh">QmZWiUSfTj9MmpMGbTqmFoH8q3o1RfW2v7LDzGMRioXFvh</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZdXLbYtPwBoFNE5yCdg6s8TcM4ee1GRtWUbXWfNRJHsT">QmZdXLbYtPwBoFNE5yCdg6s8TcM4ee1GRtWUbXWfNRJHsT</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZhPTvryYjnRZn94WeKMmQxa2rFQ3aL67WFfkMwKrR8zh">QmZhPTvryYjnRZn94WeKMmQxa2rFQ3aL67WFfkMwKrR8zh</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZiazvJJjwz7myo9TPajTf4qenWfXKGCEi1mrm5SU18rq">QmZiazvJJjwz7myo9TPajTf4qenWfXKGCEi1mrm5SU18rq</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZmfkNhLrdavikDberQgx6ytgGPKWftNzDUdzNGqV7PAD">QmZmfkNhLrdavikDberQgx6ytgGPKWftNzDUdzNGqV7PAD</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZogmTA25DsThhGj5dFc8kdH3M58iLefbB9b66JRxFVcS">QmZogmTA25DsThhGj5dFc8kdH3M58iLefbB9b66JRxFVcS</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZvhuFxXdoaRzJn5y3Q723Xa9Zk7QKHZRwhwgMfSLr5sq">QmZvhuFxXdoaRzJn5y3Q723Xa9Zk7QKHZRwhwgMfSLr5sq</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmZwLgdmcN3G4HfZEraMYUnPAFrMn2rdKS3Af6KRo1YH8c">QmZwLgdmcN3G4HfZEraMYUnPAFrMn2rdKS3Af6KRo1YH8c</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaG75KtPcMEpRButxKD9yUfdq7hnLXR1mu8PdG7fwhxeQ">QmaG75KtPcMEpRButxKD9yUfdq7hnLXR1mu8PdG7fwhxeQ</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaMiM2TiHpr9qDSUbo14Em9XizoQYwFXPfHjk3uCpMGay">QmaMiM2TiHpr9qDSUbo14Em9XizoQYwFXPfHjk3uCpMGay</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaSN2JxDLct4BmMMGEYNoqBpCvY1RusKjZgxTewuC3rmW">QmaSN2JxDLct4BmMMGEYNoqBpCvY1RusKjZgxTewuC3rmW</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaSxWw3G2H4TrUdbTyeV37efFLwHSkkvuKhbd6Hd6h4Q2">QmaSxWw3G2H4TrUdbTyeV37efFLwHSkkvuKhbd6Hd6h4Q2</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmaVAJK3QpTKKpNZ2T47deFY2wKVsskwneQTezAK5bN5d7">QmaVAJK3QpTKKpNZ2T47deFY2wKVsskwneQTezAK5bN5d7</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmapR825Ec8xQRLmSWaBMQ66XihWvQnqvPrzvp98GEhqw7">QmapR825Ec8xQRLmSWaBMQ66XihWvQnqvPrzvp98GEhqw7</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb">QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb</a> 
