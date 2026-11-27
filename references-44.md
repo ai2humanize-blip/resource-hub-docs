@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://haomvc.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
+<a href="https://haomvc.com/what-to-look-for-in-a-good-news-website/">what to look for in a good news website</a> 
+<a href="https://haomvc.com/what-you-need-to-know-about-isbns/">what you need to know about isbns</a> 
+<a href="https://haomvc.com/why-context-matters-when-reading-online-a-quick-guide-2/">why context matters when reading online a quick guide 2</a> 
+<a href="https://haomvc.com/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
+<a href="https://haomvc.com/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
+<a href="https://haomvc.com/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
+<a href="https://haomvc.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
+<a href="https://haomvc.com/why-general-interest-blogs-still-matter-in-a-niche-world/">why general interest blogs still matter in a niche world</a> 
+<a href="https://haomvc.com/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
+<a href="https://haomvc.com/why-niche-blogs-still-matter-the-basics-2/">why niche blogs still matter the basics 2</a> 
+<a href="https://haomvc.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
 <a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-2/">why primary sources matter and how to find them 2</a> 
 <a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
 <a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
@@ -667,11 +679,14 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-5/">web tech content 50 resources worth bookmarking 99 5 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-6/">web tech content 50 resources worth bookmarking 99 5 6</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-7/">web tech content 50 resources worth bookmarking 99 5 7</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-8/">web tech content 50 resources worth bookmarking 99 5 8</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-9/">web tech content 50 resources worth bookmarking 99 5 9</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5/">web tech content 50 resources worth bookmarking 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-and-mining-guide-99-5/">web tech content a practical crypto and mining guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-reading-guide-99-5/">web tech content a practical crypto reading guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5-2/">web tech content a practical guide to better digital work 99</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5/">web tech content a practical guide to better digital work 99</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-systems-99-5/">web tech content a practical guide to better systems 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-crypto-topics-99-5/">web tech content a practical guide to crypto topics 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-online-resou-99-5/">web tech content a practical guide to essential online resou</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-site-pages-99-5/">web tech content a practical guide to essential site pages 9</a> 
@@ -787,18 +802,3 @@
 <a href="https://hedaroibergroup.com/boosting-your-business-and-personal-finances-with-strategic/">boosting your business and personal finances with strategic</a> 
 <a href="https://hedaroibergroup.com/breaking-down-the-latest-trends-in-news-consumption-and-anal/">breaking down the latest trends in news consumption and anal</a> 
 <a href="https://hedaroibergroup.com/breaking-down-today-s-top-news-analysis-and-insights-you-nee/">breaking down today s top news analysis and insights you nee</a> 
-<a href="https://hedaroibergroup.com/breaking-down-today-s-top-news-in-depth-analysis-and-expert/">breaking down today s top news in depth analysis and expert</a> 
-<a href="https://hedaroibergroup.com/building-a-healthy-daily-reading-habit-a-practical-guide-2/">building a healthy daily reading habit a practical guide 2</a> 
-<a href="https://hedaroibergroup.com/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
-<a href="https://hedaroibergroup.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
-<a href="https://hedaroibergroup.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://hedaroibergroup.com/building-a-robust-web-tech-content-toolkit-for-the-modern-re-100-9/">building a robust web tech content toolkit for the modern re</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-10/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-11/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-12/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-13/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-14/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-15/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-16/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-17/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-18/">business finance productivity 50 resources worth bookmarking</a> 
