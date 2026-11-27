@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-the-basics-of-staying-safe-while-browsing/">a closer look at the basics of staying safe while browsing</a> 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-understanding-how-search-engines-rank-pages-2/">a closer look at understanding how search engines rank pages</a> 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-what-to-look-for-in-a-good-news-website/">a closer look at what to look for in a good news website</a> 
+<a href="https://heatherburrisphotography.com/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
+<a href="https://heatherburrisphotography.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://heatherburrisphotography.com/a-guide-to-names-that-mean-moon-star-and-sun-a-quick-guide/">a guide to names that mean moon star and sun a quick guide</a> 
+<a href="https://heatherburrisphotography.com/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://heatherburrisphotography.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://heatherburrisphotography.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://heatherburrisphotography.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://heatherburrisphotography.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
 <a href="https://heatherburrisphotography.com/air-quality-in-pune-what-affects-the-air-you-breathe/">air quality in pune what affects the air you breathe</a> 
 <a href="https://heatherburrisphotography.com/air-quality-lessons-for-business-finance-and-productivity-99-8/">air quality lessons for business finance and productivity 99</a> 
@@ -633,14 +645,17 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-xrp-and-pi-market-guide-99-5/">web tech content bitcoin xrp and pi market guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-blockchain-mining-and-trading-guides-99-5/">web tech content blockchain mining and trading guides 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-casino-reviews-games-and-experiences-99-5/">web tech content casino reviews games and experiences 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-crypto-ai-gme-and-digital-trust-signals-99-5/">web tech content crypto ai gme and digital trust signals 99 </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-casinos-and-digital-trends-99-5/">web tech content crypto casinos and digital trends 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-etfs-and-pi-network-insights-99-5-2/">web tech content crypto etfs and pi network insights 99 5 2</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-etfs-and-pi-network-insights-99-5/">web tech content crypto etfs and pi network insights 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-insights-and-publishing-guide-99-5/">web tech content crypto insights and publishing guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-market-signals-and-investor-risks-99-5/">web tech content crypto market signals and investor risks 99</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-crypto-trading-and-site-reviews-99-5/">web tech content crypto trading and site reviews 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-crypto-wallets-privacy-and-on-chain-guides-99-5/">web tech content crypto wallets privacy and on chain guides </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-gme-hbar-ai-crypto-and-ecoinsupply-99-5/">web tech content gme hbar ai crypto and ecoinsupply 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-guide-des-maker-taker-audits-et-capi-99-5/">web tech content guide des maker taker audits et capi 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-live-bitcoin-xrp-etf-news-guide-99-5/">web tech content live bitcoin xrp etf news guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-markets-privacy-and-digital-trust-99-5/">web tech content markets privacy and digital trust 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-privacy-crypto-proofs-and-pr-timing-99-5/">web tech content privacy crypto proofs and pr timing 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-bitcoin-xrp-and-more-99-5/">web tech content roundup bitcoin xrp and more 99 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-resource-roundup-100-7-2/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-resource-roundup-100-7-3/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-resource-roundup-100-7/">business finance productivity a practical resource roundup 1</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-round-up-guide-100-7/">business finance productivity a practical round up guide 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-2/">business finance productivity a practical roundup 100 7 2</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-3/">business finance productivity a practical roundup 100 7 3</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-4/">business finance productivity a practical roundup 100 7 4</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-5/">business finance productivity a practical roundup 100 7 5</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-6/">business finance productivity a practical roundup 100 7 6</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-7/">business finance productivity a practical roundup 100 7 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-8/">business finance productivity a practical roundup 100 7 8</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7-9/">business finance productivity a practical roundup 100 7 9</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-100-7/">business finance productivity a practical roundup 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-roundup-guide-100-7/">business finance productivity a practical roundup guide 100 </a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-tech-roundup-100-7/">business finance productivity a practical tech roundup 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-technology-roundup-100-7/">business finance productivity a practical technology roundup</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-techvantor-guide-100-7/">business finance productivity a practical techvantor guide 1</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-teckjb-roundup-100-7/">business finance productivity a practical teckjb roundup 100</a> 
