@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-2/">why primary sources matter and how to find them 2</a> 
+<a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
+<a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
+<a href="https://haomvc.com/why-primary-sources-matter-and-how-to-find-them/">why primary sources matter and how to find them</a> 
+<a href="https://haomvc.com/why-you-should-avoid-unofficial-apk-downloads/">why you should avoid unofficial apk downloads</a> 
+<a href="https://harjuno.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://harjuno.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://harjuno.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://harjuno.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://harjuno.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://harjuno.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://harjuno.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://harjuno.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
 <a href="https://harjuno.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://harjuno.xyz/hello-world/">hello world</a> 
@@ -654,6 +666,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-4/">web tech content 50 resources worth bookmarking 99 5 4</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-5/">web tech content 50 resources worth bookmarking 99 5 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-6/">web tech content 50 resources worth bookmarking 99 5 6</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-7/">web tech content 50 resources worth bookmarking 99 5 7</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5/">web tech content 50 resources worth bookmarking 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-and-mining-guide-99-5/">web tech content a practical crypto and mining guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-reading-guide-99-5/">web tech content a practical crypto reading guide 99 5</a> 
@@ -670,6 +683,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-of-15-sites-to-evaluate-99-10/">web tech content a practical roundup of 15 sites to evaluate</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-ai-crypto-hbar-pi-and-gme-market-trends-99-5/">web tech content ai crypto hbar pi and gme market trends 99 </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-etf-xrp-crypto-market-news-99-5/">web tech content bitcoin etf xrp crypto market news 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-filing-and-localization-guide-99-5/">web tech content bitcoin filing and localization guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-xrp-and-pi-market-guide-99-5/">web tech content bitcoin xrp and pi market guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-blockchain-mining-and-trading-guides-99-5/">web tech content blockchain mining and trading guides 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-casino-reviews-games-and-experiences-99-5/">web tech content casino reviews games and experiences 99 5</a> 
@@ -687,6 +701,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-live-bitcoin-xrp-etf-news-guide-99-5/">web tech content live bitcoin xrp etf news guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-markets-privacy-and-digital-trust-99-5/">web tech content markets privacy and digital trust 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-privacy-crypto-proofs-and-pr-timing-99-5/">web tech content privacy crypto proofs and pr timing 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-roundup-bitcoin-tech-and-daily-guides-99-5/">web tech content roundup bitcoin tech and daily guides 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-bitcoin-xrp-and-more-99-5/">web tech content roundup bitcoin xrp and more 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-credit-scores-and-debt-tools-99-5/">web tech content roundup credit scores and debt tools 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-crypto-ai-and-green-tech-99-5/">web tech content roundup crypto ai and green tech 99 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-16/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-17/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-18/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-2/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-3/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-4/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-5/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-6/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-7/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-8/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7-9/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-50-resources-worth-bookmarking-100-7/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-casino-and-news-roundup-100-7/">business finance productivity a casino and news roundup 100 </a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-faith-based-daily-system-100-7/">business finance productivity a faith based daily system 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-faith-based-work-guide-100-7/">business finance productivity a faith based work guide 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-faith-centered-roundup-100-7/">business finance productivity a faith centered roundup 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-15-part-roundup-100-7/">business finance productivity a practical 15 part roundup 10</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-ai-art-guide-100-7/">business finance productivity a practical ai art guide 100 7</a> 
