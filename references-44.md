@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://harjuno.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://harjuno.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://harjuno.xyz/hello-world/">hello world</a> 
+<a href="https://harjuno.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://harjuno.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
+<a href="https://harjuno.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://harjuno.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
+<a href="https://harjuno.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
+<a href="https://harjuno.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
+<a href="https://harjuno.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
+<a href="https://harmonious-puppy-c6e98b.netlify.app/ai-policy.html">ai policy</a> 
+<a href="https://harmonious-snickerdoodle-5055c0.netlify.app/practical-tech-tips-for-everyday-digital-life.html">practical tech tips for everyday digital life</a> 
 <a href="https://harmonious-tulumba-dcc343.netlify.app/how-to-evaluate-20-minimum-deposit-casinos-before.html">how to evaluate 20 minimum deposit casinos before</a> 
 <a href="https://heatherburrisphotography.com/10-essential-strategies-for-career-growth-and-workplace-succ/">10 essential strategies for career growth and workplace succ</a> 
 <a href="https://heatherburrisphotography.com/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
@@ -645,6 +657,8 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5/">web tech content 50 resources worth bookmarking 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-and-mining-guide-99-5/">web tech content a practical crypto and mining guide 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-reading-guide-99-5/">web tech content a practical crypto reading guide 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5-2/">web tech content a practical guide to better digital work 99</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5/">web tech content a practical guide to better digital work 99</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-crypto-topics-99-5/">web tech content a practical guide to crypto topics 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-online-resou-99-5/">web tech content a practical guide to essential online resou</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-site-pages-99-5/">web tech content a practical guide to essential site pages 9</a> 
@@ -652,6 +666,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-digital-growth-99-5/">web tech content a practical roundup for digital growth 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-digital-readers-99-5/">web tech content a practical roundup for digital readers 99 </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-digital-trust-99-5/">web tech content a practical roundup for digital trust 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-modern-readers-99-5/">web tech content a practical roundup for modern readers 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-of-15-sites-to-evaluate-99-10/">web tech content a practical roundup of 15 sites to evaluate</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-ai-crypto-hbar-pi-and-gme-market-trends-99-5/">web tech content ai crypto hbar pi and gme market trends 99 </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-etf-xrp-crypto-market-news-99-5/">web tech content bitcoin etf xrp crypto market news 99 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-faith-centered-roundup-100-7/">business finance productivity a faith centered roundup 100 7</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-15-part-roundup-100-7/">business finance productivity a practical 15 part roundup 10</a> 
 <a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-ai-art-guide-100-7/">business finance productivity a practical ai art guide 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-casino-guide-100-7/">business finance productivity a practical casino guide 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-casino-roundup-100-7/">business finance productivity a practical casino roundup 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-city-roundup-100-7/">business finance productivity a practical city roundup 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-crypto-card-guide-100-7/">business finance productivity a practical crypto card guide </a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-daily-roundup-100-7/">business finance productivity a practical daily roundup 100 </a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-data-guide-100-7/">business finance productivity a practical data guide 100 7</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-decision-guide-100-7/">business finance productivity a practical decision guide 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-decision-roadmap-100-7/">business finance productivity a practical decision roadmap 1</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-decision-roundup-100-7-2/">business finance productivity a practical decision roundup 1</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-decision-roundup-100-7/">business finance productivity a practical decision roundup 1</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-digital-guide-100-7/">business finance productivity a practical digital guide 100 </a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-everyday-guide-100-7/">business finance productivity a practical everyday guide 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-gaming-roundup-100-7/">business finance productivity a practical gaming roundup 100</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-growth-playbook-100-7/">business finance productivity a practical growth playbook 10</a> 
-<a href="https://hedaroibergroup.com/business-finance-productivity-a-practical-growth-roundup-100-7-2/">business finance productivity a practical growth roundup 100</a> 
