@@ -2,6 +2,27 @@
 
 [index](README.md) · [next ›](references-47.md) · [‹ prev](references-45.md)
 
+<a href="https://homaryreviews.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://homaryreviews.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
+<a href="https://homaryreviews.com/getting-why-primary-sources-matter-and-how-to-find-them-righ-2/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://homaryreviews.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://homaryreviews.com/guest-posting-sites/">guest posting sites</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-2/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-3/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-4/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-5/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-6/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-7/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9-8/">guides reviews how tos 50 resources worth bookmarking 101 9 </a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-50-resources-worth-bookmarking-101-9/">guides reviews how tos 50 resources worth bookmarking 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-15-site-statscrop-roundup-101-9/">guides reviews how tos a 15 site statscrop roundup 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-practical-crypto-resource-roundup-101-9/">guides reviews how tos a practical crypto resource roundup 1</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-practical-reader-s-playbook-101-9/">guides reviews how tos a practical reader s playbook 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-practical-reader-s-roundup-101-9/">guides reviews how tos a practical reader s roundup 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-practical-resource-roundup-101-9/">guides reviews how tos a practical resource roundup 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-practical-roundup-of-15-sites-101-9/">guides reviews how tos a practical roundup of 15 sites 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-roundup-for-smarter-decisions-101-9/">guides reviews how tos a roundup for smarter decisions 101 9</a> 
+<a href="https://homaryreviews.com/guides-reviews-how-tos-a-smarter-resource-roundup-101-9/">guides reviews how tos a smarter resource roundup 101 9</a> 
 <a href="https://homaryreviews.com/guides-reviews-how-tos-a-smarter-tech-decision-roundup-101-9/">guides reviews how tos a smarter tech decision roundup 101 9</a> 
 <a href="https://homaryreviews.com/guides-reviews-how-tos-build-smarter-online-reading-habits-101-9/">guides reviews how tos build smarter online reading habits 1</a> 
 <a href="https://homaryreviews.com/guides-reviews-how-tos-for-better-website-typography-101-9/">guides reviews how tos for better website typography 101 9</a> 
@@ -781,24 +802,3 @@
 <a href="https://illicitlabel.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
 <a href="https://illicitlabel.com/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
 <a href="https://illicitlabel.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
-<a href="https://illicitlabel.com/how-to-get-the-most-out-of-online-guides/">how to get the most out of online guides</a> 
-<a href="https://illicitlabel.com/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-2/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-and-why-it/">how to read the news without getting overwhelmed and why it</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-the-basics-2/">how to read the news without getting overwhelmed the basics </a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-the-basics-3/">how to read the news without getting overwhelmed the basics </a> 
-<a href="https://illicitlabel.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
-<a href="https://illicitlabel.com/how-to-safely-clean-your-phone-speaker/">how to safely clean your phone speaker</a> 
-<a href="https://illicitlabel.com/how-to-spot-a-genuinely-useful-blog-article/">how to spot a genuinely useful blog article</a> 
-<a href="https://illicitlabel.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
-<a href="https://illicitlabel.com/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
-<a href="https://illicitlabel.com/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
-<a href="https://illicitlabel.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://illicitlabel.com/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
-<a href="https://illicitlabel.com/how-to-tell-if-a-website-is-trustworthy/">how to tell if a website is trustworthy</a> 
-<a href="https://illicitlabel.com/how-to-use-the-web-to-learn-a-new-skill-2/">how to use the web to learn a new skill 2</a> 
-<a href="https://illicitlabel.com/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
-<a href="https://illicitlabel.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
