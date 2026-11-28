@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://haomvc.com/how-to-be-a-smarter-news-reader-in-2026/">how to be a smarter news reader in 2026</a> 
+<a href="https://haomvc.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://haomvc.com/how-to-build-a-personal-reading-list-the-basics/">how to build a personal reading list the basics</a> 
+<a href="https://haomvc.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://haomvc.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
+<a href="https://haomvc.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-explained-2/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-the-basic-2/">how to evaluate online reviews and recommendations the basic</a> 
+<a href="https://haomvc.com/how-to-evaluate-online-reviews-and-recommendations-the-basic/">how to evaluate online reviews and recommendations the basic</a> 
 <a href="https://haomvc.com/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
 <a href="https://haomvc.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide-2/">how to find balanced coverage of a topic a practical guide 2</a> 
 <a href="https://haomvc.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
@@ -714,6 +726,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-12/">web tech content 50 resources worth bookmarking 99 5 12</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-13/">web tech content 50 resources worth bookmarking 99 5 13</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-14/">web tech content 50 resources worth bookmarking 99 5 14</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-15/">web tech content 50 resources worth bookmarking 99 5 15</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-2/">web tech content 50 resources worth bookmarking 99 5 2</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-3/">web tech content 50 resources worth bookmarking 99 5 3</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-4/">web tech content 50 resources worth bookmarking 99 5 4</a> 
@@ -762,6 +775,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-privacy-crypto-proofs-and-pr-timing-99-5/">web tech content privacy crypto proofs and pr timing 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-bitcoin-tech-and-daily-guides-99-5/">web tech content roundup bitcoin tech and daily guides 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-bitcoin-xrp-and-more-99-5/">web tech content roundup bitcoin xrp and more 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-roundup-casinos-census-news-and-parliament-99-5/">web tech content roundup casinos census news and parliament </a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-credit-scores-and-debt-tools-99-5/">web tech content roundup credit scores and debt tools 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-crypto-ai-and-green-tech-99-5/">web tech content roundup crypto ai and green tech 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-crypto-and-publishing-essentials-99-5/">web tech content roundup crypto and publishing essentials 99</a> 
@@ -771,6 +785,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-roundup-tools-history-and-tips-explained-99-5/">web tech content roundup tools history and tips explained 99</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-smarter-finance-crypto-and-loan-guides-99-5/">web tech content smarter finance crypto and loan guides 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-stablecoins-security-and-governance-99-5/">web tech content stablecoins security and governance 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-systems-security-and-smart-decisions-99-5/">web tech content systems security and smart decisions 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-tests-trust-fees-and-better-decisions-99-5/">web tech content tests trust fees and better decisions 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-the-essential-brightstartnews-roundup-99-5/">web tech content the essential brightstartnews roundup 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-your-ultimate-guide-to-digital-productivity-99-10/">web tech content your ultimate guide to digital productivity</a> 
@@ -787,18 +802,3 @@
 <a href="https://heatherburrisphotography.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm-2/">what to know about how to evaluate online reviews and recomm</a> 
 <a href="https://heatherburrisphotography.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
 <a href="https://heatherburrisphotography.com/what-to-know-about-how-to-organize-the-information-you-find-online/">what to know about how to organize the information you find </a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-how-to-tell-explainer-journalism-from-opi-2/">what to know about how to tell explainer journalism from opi</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-how-to-tell-explainer-journalism-from-opi/">what to know about how to tell explainer journalism from opi</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-recognizing-credible-experts-online/">what to know about recognizing credible experts online</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-what-to-look-for-in-a-good-news-website-2/">what to know about what to look for in a good news website 2</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
-<a href="https://heatherburrisphotography.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
-<a href="https://heatherburrisphotography.com/what-to-look-for-in-a-good-news-website-a-practical-guide/">what to look for in a good news website a practical guide</a> 
-<a href="https://heatherburrisphotography.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
-<a href="https://heatherburrisphotography.com/what-to-look-for-in-a-good-news-website-the-basics/">what to look for in a good news website the basics</a> 
-<a href="https://heatherburrisphotography.com/what-to-look-for-in-a-good-news-website/">what to look for in a good news website</a> 
-<a href="https://heatherburrisphotography.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
