@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://grouperfishingsecrets.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
+<a href="https://grouperfishingsecrets.com/why-browser-games-are-perfect-for-a-quick-break/">why browser games are perfect for a quick break</a> 
+<a href="https://grouperfishingsecrets.com/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
+<a href="https://grouperfishingsecrets.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
+<a href="https://grouperfishingsecrets.com/why-niche-blogs-still-matter-and-why-it-matters/">why niche blogs still matter and why it matters</a> 
+<a href="https://grouperfishingsecrets.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
+<a href="https://grouperfishingsecrets.com/why-niche-blogs-still-matter/">why niche blogs still matter</a> 
+<a href="https://grouperfishingsecrets.com/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
+<a href="https://grouperfishingsecrets.com/why-primary-sources-matter-and-how-to-find-them/">why primary sources matter and how to find them</a> 
+<a href="https://groups.google.com/g/curated-resource-dir-hub/c/TIhVnafEzVA">TIhVnafEzVA</a> 
+<a href="https://guileless-cuchufli-c39fbf.netlify.app/consensus-mechanisms-compared-proof-of-work-proof.html">consensus mechanisms compared proof of work proof</a> 
+<a href="https://guileless-gaufre-23b82b.netlify.app/laptop-fan-loud-and-hot.html">laptop fan loud and hot</a> 
 <a href="https://haomvc.com/a-closer-look-at-a-simple-framework-for-researching-any-topi-2/">a closer look at a simple framework for researching any topi</a> 
 <a href="https://haomvc.com/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
 <a href="https://haomvc.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
@@ -779,6 +791,7 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5/">web tech content a practical guide to better digital work 99</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-publishing-99-5/">web tech content a practical guide to better publishing 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-systems-99-5/">web tech content a practical guide to better systems 99 5</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-casino-signals-99-5/">web tech content a practical guide to casino signals 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-crypto-markets-99-5/">web tech content a practical guide to crypto markets 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-crypto-topics-99-5/">web tech content a practical guide to crypto topics 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-essential-online-resou-99-5/">web tech content a practical guide to essential online resou</a> 
@@ -789,16 +802,3 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-digital-trust-99-5/">web tech content a practical roundup for digital trust 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-for-modern-readers-99-5/">web tech content a practical roundup for modern readers 99 5</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-of-15-sites-to-evaluate-99-10/">web tech content a practical roundup of 15 sites to evaluate</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-roundup-of-digital-trends-99-5/">web tech content a practical roundup of digital trends 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-ai-crypto-blackrock-etf-pi-and-xrp-99-5/">web tech content ai crypto blackrock etf pi and xrp 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-ai-crypto-hbar-pi-and-gme-market-trends-99-5/">web tech content ai crypto hbar pi and gme market trends 99 </a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-etf-xrp-crypto-market-news-99-5/">web tech content bitcoin etf xrp crypto market news 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-filing-and-localization-guide-99-5/">web tech content bitcoin filing and localization guide 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-bitcoin-xrp-and-pi-market-guide-99-5/">web tech content bitcoin xrp and pi market guide 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-blockchain-mining-and-trading-guides-99-5/">web tech content blockchain mining and trading guides 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-brightstartnews-amas-vs-twitter-spaces-99-5/">web tech content brightstartnews amas vs twitter spaces 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-casino-reviews-games-and-experiences-99-5/">web tech content casino reviews games and experiences 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-consensus-mechanisms-compared-99-5/">web tech content consensus mechanisms compared 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-crypto-ai-gme-and-digital-trust-signals-99-5/">web tech content crypto ai gme and digital trust signals 99 </a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-crypto-casinos-and-digital-trends-99-5/">web tech content crypto casinos and digital trends 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-crypto-etfs-and-pi-network-insights-99-5-2/">web tech content crypto etfs and pi network insights 99 5 2</a> 
