@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-45.md) · [‹ prev](references-43.md)
 
+<a href="https://grouperfishingsecrets.com/what-makes-an-explainer-article-genuinely-useful-the-basics/">what makes an explainer article genuinely useful the basics</a> 
+<a href="https://grouperfishingsecrets.com/what-makes-an-explainer-article-genuinely-useful/">what makes an explainer article genuinely useful</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-a-simple-framework-for-researching-any-to/">what to know about a simple framework for researching any to</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm-2/">what to know about how to evaluate online reviews and recomm</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-find-reliable-how-to-guides/">what to know about how to find reliable how to guides</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-organize-the-information-you-find/">what to know about how to organize the information you find</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-tell-if-a-website-is-trustworthy-2/">what to know about how to tell if a website is trustworthy 2</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
+<a href="https://grouperfishingsecrets.com/what-to-know-about-making-sense-of-complex-topics-online/">what to know about making sense of complex topics online</a> 
 <a href="https://grouperfishingsecrets.com/what-to-know-about-recognizing-credible-experts-online/">what to know about recognizing credible experts online</a> 
 <a href="https://grouperfishingsecrets.com/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
 <a href="https://grouperfishingsecrets.com/what-to-know-about-understanding-how-search-engines-rank-pages/">what to know about understanding how search engines rank pag</a> 
@@ -789,16 +801,4 @@
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-15/">web tech content 50 resources worth bookmarking 99 5 15</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-16/">web tech content 50 resources worth bookmarking 99 5 16</a> 
 <a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-17/">web tech content 50 resources worth bookmarking 99 5 17</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-2/">web tech content 50 resources worth bookmarking 99 5 2</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-3/">web tech content 50 resources worth bookmarking 99 5 3</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-4/">web tech content 50 resources worth bookmarking 99 5 4</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-5/">web tech content 50 resources worth bookmarking 99 5 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-6/">web tech content 50 resources worth bookmarking 99 5 6</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-7/">web tech content 50 resources worth bookmarking 99 5 7</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-8/">web tech content 50 resources worth bookmarking 99 5 8</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-9/">web tech content 50 resources worth bookmarking 99 5 9</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5/">web tech content 50 resources worth bookmarking 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-and-mining-guide-99-5/">web tech content a practical crypto and mining guide 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-crypto-reading-guide-99-5/">web tech content a practical crypto reading guide 99 5</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5-2/">web tech content a practical guide to better digital work 99</a> 
-<a href="https://heatherburrisphotography.com/web-tech-content-a-practical-guide-to-better-digital-work-99-5/">web tech content a practical guide to better digital work 99</a> 
+<a href="https://heatherburrisphotography.com/web-tech-content-50-resources-worth-bookmarking-99-5-18/">web tech content 50 resources worth bookmarking 99 5 18</a> 

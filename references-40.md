@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-41.md) · [‹ prev](references-39.md)
 
+<a href="https://getolive.org/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://getolive.org/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
+<a href="https://getolive.org/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
+<a href="https://getolive.org/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
+<a href="https://getolive.org/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
+<a href="https://getolive.org/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
+<a href="https://getolive.org/independent-web-tech-and-content-sites-worth-bookmarking-a-c-97-2/">independent web tech and content sites worth bookmarking a c</a> 
+<a href="https://getolive.org/kerala-lottery-guessing-numbers/">kerala lottery guessing numbers</a> 
+<a href="https://getolive.org/making-sense-of-complex-topics-online-a-quick-guide/">making sense of complex topics online a quick guide</a> 
 <a href="https://getolive.org/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
 <a href="https://getolive.org/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
 <a href="https://getolive.org/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
@@ -793,12 +802,3 @@
 <a href="https://globespro.it.com/guides-reviews-how-tos-a-smarter-discovery-roundup-29-6/">guides reviews how tos a smarter discovery roundup 29 6</a> 
 <a href="https://globespro.it.com/guides-reviews-how-tos-a-smarter-roundup-for-readers-29-6/">guides reviews how tos a smarter roundup for readers 29 6</a> 
 <a href="https://globespro.it.com/guides-reviews-how-tos-essential-resources-for-readers-29-6/">guides reviews how tos essential resources for readers 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-better-everyday-decisions-29-6/">guides reviews how tos for better everyday decisions 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-celebrity-family-life-stories-29-6/">guides reviews how tos for celebrity family life stories 29 </a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-palette-press-and-shopwowwee-29-6/">guides reviews how tos for palette press and shopwowwee 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-ai-choices-29-6/">guides reviews how tos for smarter ai choices 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-everyday-ai-choices-29-6/">guides reviews how tos for smarter everyday ai choices 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-everyday-decisions-29-6-2/">guides reviews how tos for smarter everyday decisions 29 6 2</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-everyday-decisions-29-6-3/">guides reviews how tos for smarter everyday decisions 29 6 3</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-everyday-decisions-29-6/">guides reviews how tos for smarter everyday decisions 29 6</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-for-smarter-online-decisions-29-6/">guides reviews how tos for smarter online decisions 29 6</a> 
