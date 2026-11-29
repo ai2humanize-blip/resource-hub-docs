@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-41.md) · [‹ prev](references-39.md)
 
+<a href="https://getolive.org/how-lottery-style-result-charts-are-organized-and-read/">how lottery style result charts are organized and read</a> 
+<a href="https://getolive.org/how-online-urdu-english-dictionaries-and-translation-tools-w/">how online urdu english dictionaries and translation tools w</a> 
+<a href="https://getolive.org/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
+<a href="https://getolive.org/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
+<a href="https://getolive.org/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://getolive.org/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://getolive.org/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://getolive.org/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
+<a href="https://getolive.org/how-to-build-a-capsule-wardrobe-that-actually-works/">how to build a capsule wardrobe that actually works</a> 
 <a href="https://getolive.org/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
 <a href="https://getolive.org/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
 <a href="https://getolive.org/how-to-build-a-personal-reading-list-the-basics/">how to build a personal reading list the basics</a> 
@@ -793,12 +802,3 @@
 <a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-39/">guides reviews how tos 50 resources worth bookmarking 29 6 3</a> 
 <a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-4/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
 <a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-40/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-41/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-42/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-43/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-44/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-45/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-46/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-47/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-48/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
-<a href="https://globespro.it.com/guides-reviews-how-tos-50-resources-worth-bookmarking-29-6-49/">guides reviews how tos 50 resources worth bookmarking 29 6 4</a> 
