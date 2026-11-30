@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
+<a href="https://forotesis.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-10/">marketing seo growth 50 resources worth bookmarking 96 10</a> 
+<a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-5-2/">marketing seo growth 50 resources worth bookmarking 96 5 2</a> 
+<a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-5-3/">marketing seo growth 50 resources worth bookmarking 96 5 3</a> 
+<a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-5-4/">marketing seo growth 50 resources worth bookmarking 96 5 4</a> 
 <a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-5/">marketing seo growth 50 resources worth bookmarking 96 5</a> 
 <a href="https://forotesis.com/marketing-seo-growth-a-bookmark-worthy-reader-s-guide-96-5-2/">marketing seo growth a bookmark worthy reader s guide 96 5 2</a> 
 <a href="https://forotesis.com/marketing-seo-growth-a-bookmark-worthy-reader-s-guide-96-5/">marketing seo growth a bookmark worthy reader s guide 96 5</a> 
@@ -722,6 +728,8 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-11/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-12/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-13/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-14/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-15/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-2/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
@@ -794,11 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-4/">guides reviews how tos for smarter crypto decisions 97 3 4</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-5/">guides reviews how tos for smarter crypto decisions 97 3 5</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-6/">guides reviews how tos for smarter crypto decisions 97 3 6</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-7/">guides reviews how tos for smarter crypto decisions 97 3 7</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-8/">guides reviews how tos for smarter crypto decisions 97 3 8</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-9/">guides reviews how tos for smarter crypto decisions 97 3 9</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3/">guides reviews how tos for smarter crypto decisions 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-market-decisions-97-3/">guides reviews how tos for smarter crypto market decisions 9</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-research-97-3/">guides reviews how tos for smarter crypto research 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-digital-growth-97-3/">guides reviews how tos for smarter digital growth 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-everyday-decisions-97-3-2/">guides reviews how tos for smarter everyday decisions 97 3 2</a> 
