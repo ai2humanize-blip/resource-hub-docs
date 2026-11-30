@@ -2,6 +2,27 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://insurance-thai.com/a-closer-look-at-building-a-healthy-daily-reading-habit-2/">a closer look at building a healthy daily reading habit 2</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen-2/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides/">a closer look at how to get the most out of online guides</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-the-value-of-slow-careful-reading-2/">a closer look at the value of slow careful reading 2</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://insurance-thai.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://insurance-thai.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://insurance-thai.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
+<a href="https://insurance-thai.com/a-guide-to-names-that-mean-moon-star-and-sun/">a guide to names that mean moon star and sun</a> 
+<a href="https://insurance-thai.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
+<a href="https://insurance-thai.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://insurance-thai.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://insurance-thai.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://insurance-thai.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
 <a href="https://insurance-thai.com/a-simple-framework-for-researching-any-topic-online-explaine/">a simple framework for researching any topic online explaine</a> 
 <a href="https://insurance-thai.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
@@ -181,6 +202,7 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-finding-unique-baby-names-102-8/">guides reviews how tos for finding unique baby names 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-islam-a-practical-roundup-102-8/">guides reviews how tos for islam a practical roundup 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-phones-urdu-and-gaming-102-8/">guides reviews how tos for phones urdu and gaming 102 8</a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-for-secure-developer-workflows-102-8/">guides reviews how tos for secure developer workflows 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-creative-choices-102-8/">guides reviews how tos for smarter creative choices 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-crypto-decisions-102-8-2/">guides reviews how tos for smarter crypto decisions 102 8 2</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-crypto-decisions-102-8/">guides reviews how tos for smarter crypto decisions 102 8</a> 
@@ -188,10 +210,12 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-digital-decisions-102-8/">guides reviews how tos for smarter digital decisions 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-everyday-decisions-102-8/">guides reviews how tos for smarter everyday decisions 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-everyday-tech-102-8/">guides reviews how tos for smarter everyday tech 102 8</a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-for-smarter-online-decisions-102-8/">guides reviews how tos for smarter online decisions 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-understanding-daily-prayer-times-102-8/">guides reviews how tos for understanding daily prayer times </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-urdu-islam-and-aed-to-pkr-102-8/">guides reviews how tos for urdu islam and aed to pkr 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-vegas-linux-and-security-102-8/">guides reviews how tos for vegas linux and security 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-xrp-and-bitcoin-price-surges-102-8/">guides reviews how tos for xrp and bitcoin price surges 102 </a> 
+<a href="https://insurance-thai.com/guides-reviews-how-tos-for-xrp-and-bitcoin-readers-102-8/">guides reviews how tos for xrp and bitcoin readers 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-zakat-and-baby-names-102-8/">guides reviews how tos for zakat and baby names 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-for-zakat-crypto-and-qibla-102-8/">guides reviews how tos for zakat crypto and qibla 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-hijri-dates-islamic-calendar-aqi-102-8/">guides reviews how tos hijri dates islamic calendar aqi 102 </a> 
@@ -778,27 +802,3 @@
 <a href="https://ipfs.filebase.io/ipfs/QmdH8zFx7RM9FhiPWvMZkZ53X4LFUQDu6jYYhzCGfpCRxn">QmdH8zFx7RM9FhiPWvMZkZ53X4LFUQDu6jYYhzCGfpCRxn</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmdSq3XXzBTmsZyhmLum9Cyo6rJF7KavnT32fb2RPmaRVE">QmdSq3XXzBTmsZyhmLum9Cyo6rJF7KavnT32fb2RPmaRVE</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmdUg1zr4SrgfrixNQ8n3AKbRL6F6XA1wA11PQJY6yoXdt">QmdUg1zr4SrgfrixNQ8n3AKbRL6F6XA1wA11PQJY6yoXdt</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmdXKVHHBqUy6Qv2DWiXoD31BkGknuHReZjxxk7QLnCLjX">QmdXKVHHBqUy6Qv2DWiXoD31BkGknuHReZjxxk7QLnCLjX</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmdXSoHsJcM1sYzaBsfgcMZX5GSB5RdhjrSqYojdU3bE8G">QmdXSoHsJcM1sYzaBsfgcMZX5GSB5RdhjrSqYojdU3bE8G</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmdemBTMw2MWN9cMav8gz9a6o5sVqS6P12RwVAdHXyq39m">QmdemBTMw2MWN9cMav8gz9a6o5sVqS6P12RwVAdHXyq39m</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmdhQWwvPNznD6ozEu2L6MS7NZLhX6st3UCWo12LgCE6J1">QmdhQWwvPNznD6ozEu2L6MS7NZLhX6st3UCWo12LgCE6J1</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmdoH5KswDD2CcfeRKtBqionAr95xBSRe4zy6sxd6d6ykS">QmdoH5KswDD2CcfeRKtBqionAr95xBSRe4zy6sxd6d6ykS</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qme54TEw9878RjcFYzyD5WSE2RwGQn4457S3g5dbipQhaM">Qme54TEw9878RjcFYzyD5WSE2RwGQn4457S3g5dbipQhaM</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qme5NECJQmFbpENisU8eX3FuibPDvDFLgRqp4BvH71J1Aq">Qme5NECJQmFbpENisU8eX3FuibPDvDFLgRqp4BvH71J1Aq</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeCaG1rnePAwmvZ4rkBnE9sXRfNAm7oeKTfJT76D69USa">QmeCaG1rnePAwmvZ4rkBnE9sXRfNAm7oeKTfJT76D69USa</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeGjMYESFYdXk1QtebYnPNMW1yZ69KaceVKusNpvY89kp">QmeGjMYESFYdXk1QtebYnPNMW1yZ69KaceVKusNpvY89kp</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmebwZtdC1JhNASjFsfFhWzUpGmoS5uF6GwRfEwTemtzXV">QmebwZtdC1JhNASjFsfFhWzUpGmoS5uF6GwRfEwTemtzXV</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmecPBf5ENSm91H1ZpqvnjPYdMLT8rCs2u632DZj8vWyTZ">QmecPBf5ENSm91H1ZpqvnjPYdMLT8rCs2u632DZj8vWyTZ</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU">QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c">QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW">QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ">QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB">QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd">Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR">Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G">QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv">QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmfYcwPpR3RbWafLfMWxGUV9x231xaunqZmWQ5QPuBHh4R">QmfYcwPpR3RbWafLfMWxGUV9x231xaunqZmWQ5QPuBHh4R</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource-2/">a closer look at how to bookmark and revisit useful resource</a> 
