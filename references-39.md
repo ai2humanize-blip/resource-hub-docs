@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
+<a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
+<a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-the-basics-2/">how to read the news without getting overwhelmed the basics </a> 
+<a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
+<a href="https://forotesis.com/how-to-safeguard-your-digital-life-essential-tips-for-app-se/">how to safeguard your digital life essential tips for app se</a> 
+<a href="https://forotesis.com/how-to-spot-low-quality-content-online-a-practical-guide-2/">how to spot low quality content online a practical guide 2</a> 
 <a href="https://forotesis.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
 <a href="https://forotesis.com/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
 <a href="https://forotesis.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
@@ -777,6 +783,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-roundup-worth-bookmarking-97-3/">guides reviews how tos a roundup worth bookmarking 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-resource-roundup-97-3/">guides reviews how tos a smarter resource roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-97-3/">guides reviews how tos a smarter way to read 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3/">guides reviews how tos a smarter way to read online 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-an-etherelysium-reader-roadmap-97-3/">guides reviews how tos an etherelysium reader roadmap 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-better-decisions-fewer-surprises-97-3/">guides reviews how tos better decisions fewer surprises 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-casinos-news-and-india-explained-97-3/">guides reviews how tos casinos news and india explained 97 3</a> 
@@ -795,10 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-news-and-market-research-97-3/">guides reviews how tos crypto news and market research 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-news-policy-and-context-97-3/">guides reviews how tos crypto news policy and context 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-pr-privacy-proof-97-3/">guides reviews how tos crypto pr privacy proof 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-retirement-and-casinos-97-3/">guides reviews how tos crypto retirement and casinos 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-safety-and-market-insight-97-3/">guides reviews how tos crypto safety and market insight 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-tech-and-casino-picks-97-3/">guides reviews how tos crypto tech and casino picks 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-topics-made-practical-97-3/">guides reviews how tos crypto topics made practical 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-trends-explained-97-3/">guides reviews how tos crypto trends explained 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-essential-crypto-reading-roundup-97-3/">guides reviews how tos essential crypto reading roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-essential-insights-for-readers-97-3/">guides reviews how tos essential insights for readers 97 3</a> 

@@ -2,6 +2,30 @@
 
 [index](README.md) · [next ›](references-50.md) · [‹ prev](references-48.md)
 
+<a href="https://ipfs.filebase.io/ipfs/QmS6MRCZEZmqmVaxQ832ywKMhJhWZntHkBv1tZQmB7N8t1">QmS6MRCZEZmqmVaxQ832ywKMhJhWZntHkBv1tZQmB7N8t1</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSBSKQEmT89VBXpxj2eHChF9c9hLHh79PYJqVeWBPaVCF">QmSBSKQEmT89VBXpxj2eHChF9c9hLHh79PYJqVeWBPaVCF</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSCxtJ3xB6NC332YgtDY1wVRhiUtsZGfy5kL3eQJWfa1c">QmSCxtJ3xB6NC332YgtDY1wVRhiUtsZGfy5kL3eQJWfa1c</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSZcGqrWKrQr69kT3vFcVGLKRUfjNy7jgdy7GskuYY1M6">QmSZcGqrWKrQr69kT3vFcVGLKRUfjNy7jgdy7GskuYY1M6</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSjym8XXSF86tjbrwvp9uUrunF8TVHTWz27LMEt3dAnDe">QmSjym8XXSF86tjbrwvp9uUrunF8TVHTWz27LMEt3dAnDe</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSneWUTVKic4fVUKRXWg91ouMdLcUC8R6annP79rcF8KW">QmSneWUTVKic4fVUKRXWg91ouMdLcUC8R6annP79rcF8KW</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmSzpqxUoy8sgo1iUGFQnqx7rT82jkPLmAeMafNUfVYFPV">QmSzpqxUoy8sgo1iUGFQnqx7rT82jkPLmAeMafNUfVYFPV</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmT6CsqTSfDk4pxx31k17DizFw5vGdGmCUF6sKpzCKwFBP">QmT6CsqTSfDk4pxx31k17DizFw5vGdGmCUF6sKpzCKwFBP</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTLpaibgmffGnQsNrAPKNqtazW7LP7DAMzoHEQKS8cggu">QmTLpaibgmffGnQsNrAPKNqtazW7LP7DAMzoHEQKS8cggu</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTUowsjBnjsLtv1ZprJcfDUrGhSz5LUoNGZwnDruyAwyZ">QmTUowsjBnjsLtv1ZprJcfDUrGhSz5LUoNGZwnDruyAwyZ</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTeHmrk93ouUNZjVirbQwZpKy43TFd6e3AH5HupWKYQyY">QmTeHmrk93ouUNZjVirbQwZpKy43TFd6e3AH5HupWKYQyY</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTfvcmZ5JPKzJDCJw3o1JXY83CuRVco6tysnR1rhhBgHb">QmTfvcmZ5JPKzJDCJw3o1JXY83CuRVco6tysnR1rhhBgHb</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTonP5SxYfgjvDRjWKFkedV1fznSiKhnWt1Kukm3ZPECA">QmTonP5SxYfgjvDRjWKFkedV1fznSiKhnWt1Kukm3ZPECA</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmTwiCKxTpc8x5nrGJuyHvJgk2kXZQHuyfYyMDm3Tx5szz">QmTwiCKxTpc8x5nrGJuyHvJgk2kXZQHuyfYyMDm3Tx5szz</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmU495xP9gpn4LWN2DXCLnpC7712EmNs4s18WVUEocdQWg">QmU495xP9gpn4LWN2DXCLnpC7712EmNs4s18WVUEocdQWg</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmU68ZCpnMkPdV2s17VwPt7RprHdSfsQgoF7YyK3GGpS2i">QmU68ZCpnMkPdV2s17VwPt7RprHdSfsQgoF7YyK3GGpS2i</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmU6b4medQ8Bi3UebuQF9aTN4rMnwa2xq77zJnLdugLHeY">QmU6b4medQ8Bi3UebuQF9aTN4rMnwa2xq77zJnLdugLHeY</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUBa1QvLYbyt2jDnnft9g4kYe4pBtbW3vfx6jHJeVcD9a">QmUBa1QvLYbyt2jDnnft9g4kYe4pBtbW3vfx6jHJeVcD9a</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmURMoEP6t9aBU5jTRscmfPTFpkQKZ4BDLu2dqfZPRh2t7">QmURMoEP6t9aBU5jTRscmfPTFpkQKZ4BDLu2dqfZPRh2t7</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUUAikDy5nSyQ3zAXHe9c8XEe5exPKVe2WprzzFsxGe24">QmUUAikDy5nSyQ3zAXHe9c8XEe5exPKVe2WprzzFsxGe24</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUUTQFzewUJ1vhDg5YTkrWGbbDomwexrafA9ShxMXZ47t">QmUUTQFzewUJ1vhDg5YTkrWGbbDomwexrafA9ShxMXZ47t</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUVgi5XJqVeZSP8qwf41CEb9RTDrSkprfGML7uSJBwNbP">QmUVgi5XJqVeZSP8qwf41CEb9RTDrSkprfGML7uSJBwNbP</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUdJy8VqR2V8NMQwh37o71eRxEwkQRCKnbyk9KyZRyuon">QmUdJy8VqR2V8NMQwh37o71eRxEwkQRCKnbyk9KyZRyuon</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmUhz92UWmLdGFTCksA9MLwsYUuU3o2PJ3xQ55ygBh6ZQ3">QmUhz92UWmLdGFTCksA9MLwsYUuU3o2PJ3xQ55ygBh6ZQ3</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmUip9CTX2qYUS36YwgFuk9tUGrFwnmnCWCpBR9fwcxGc2">QmUip9CTX2qYUS36YwgFuk9tUGrFwnmnCWCpBR9fwcxGc2</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmUjedtvmnrkNNn5vn8rzJNCNHgdnVJq1cBam4nRkfHPvd">QmUjedtvmnrkNNn5vn8rzJNCNHgdnVJq1cBam4nRkfHPvd</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmUqJYan3S3xDw9AH2y4cwABnMaiQuZNhEmiKWJF3a9fHA">QmUqJYan3S3xDw9AH2y4cwABnMaiQuZNhEmiKWJF3a9fHA</a> 
@@ -185,6 +209,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-25/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-26/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-27/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-28/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-5/">business finance productivity 50 resources worth bookmarking</a> 
@@ -212,6 +237,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-informer-roundup-103-9/">business finance productivity a practical informer roundup 1</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-janibd-roundup-103-9/">business finance productivity a practical janibd roundup 103</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-naming-roundup-103-9/">business finance productivity a practical naming roundup 103</a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-a-practical-news-roundup-103-9/">business finance productivity a practical news roundup 103 9</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-professional-guide-103-9/">business finance productivity a practical professional guide</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-reader-s-web-guide-103-9/">business finance productivity a practical reader s web guide</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-resource-guide-103-9/">business finance productivity a practical resource guide 103</a> 
@@ -248,6 +274,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-a-sabiguide-for-growth-103-9/">business finance productivity a sabiguide for growth 103 9</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-smart-online-reading-guide-103-9/">business finance productivity a smart online reading guide 1</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-smarter-decision-roundup-103-9/">business finance productivity a smarter decision roundup 103</a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-a-smarter-market-roundup-103-9/">business finance productivity a smarter market roundup 103 9</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-smarter-research-playbook-103-9/">business finance productivity a smarter research playbook 10</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-smarter-working-roundup-103-9/">business finance productivity a smarter working roundup 103 </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-staycluedup-field-guide-103-9/">business finance productivity a staycluedup field guide 103 </a> 
@@ -775,30 +802,3 @@
 <a href="https://jiliparty1.xyz/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
 <a href="https://jiliparty1.xyz/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://jiliparty1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://jiliparty1.xyz/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
-<a href="https://jiliparty1.xyz/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
-<a href="https://jiliparty1.xyz/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
-<a href="https://jiliparty1.xyz/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://jiliparty1.xyz/consider-the-meaning-and-origin/">consider the meaning and origin</a> 
-<a href="https://jiliparty1.xyz/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://jiliparty1.xyz/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
-<a href="https://jiliparty1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://jiliparty1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://jiliparty1.xyz/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
-<a href="https://jiliparty1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://jiliparty1.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
-<a href="https://jiliparty1.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://jiliparty1.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://jiliparty1.xyz/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
-<a href="https://jiliparty1.xyz/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
-<a href="https://jiliparty1.xyz/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right-2/">getting recognizing credible experts online right 2</a> 
-<a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
-<a href="https://jiliparty1.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
-<a href="https://jiliparty1.xyz/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://jiliparty1.xyz/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://jiliparty1.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
-<a href="https://jiliparty1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://jiliparty1.xyz/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
-<a href="https://jiliparty1.xyz/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
-<a href="https://jiliparty1.xyz/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
