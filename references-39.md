@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
+<a href="https://forotesis.com/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
+<a href="https://forotesis.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
+<a href="https://forotesis.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://forotesis.com/how-to-tell-explainer-journalism-from-opinion-a-practical-gu-2/">how to tell explainer journalism from opinion a practical gu</a> 
+<a href="https://forotesis.com/how-to-tell-explainer-journalism-from-opinion-a-practical-gu/">how to tell explainer journalism from opinion a practical gu</a> 
 <a href="https://forotesis.com/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat/">how to tell explainer journalism from opinion and why it mat</a> 
 <a href="https://forotesis.com/how-to-tell-explainer-journalism-from-opinion-explained-simp/">how to tell explainer journalism from opinion explained simp</a> 
 <a href="https://forotesis.com/how-to-tell-if-a-website-is-trustworthy-a-quick-guide-2/">how to tell if a website is trustworthy a quick guide 2</a> 
@@ -795,10 +801,4 @@
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-topics-made-practical-97-3/">guides reviews how tos crypto topics made practical 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-trends-explained-97-3/">guides reviews how tos crypto trends explained 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-essential-crypto-reading-roundup-97-3/">guides reviews how tos essential crypto reading roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-better-digital-decisions-97-3/">guides reviews how tos for better digital decisions 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-bitcoin-xrp-and-spot-etfs-97-3/">guides reviews how tos for bitcoin xrp and spot etfs 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-casinos-and-crypto-choices-97-3/">guides reviews how tos for casinos and crypto choices 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-community-amas-and-spaces-97-3/">guides reviews how tos for community amas and spaces 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-confident-online-decisions-97-3/">guides reviews how tos for confident online decisions 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-credit-and-debt-payoff-success-97-3/">guides reviews how tos for credit and debt payoff success 97</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-crypto-and-etf-investors-97-3/">guides reviews how tos for crypto and etf investors 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-essential-insights-for-readers-97-3/">guides reviews how tos essential insights for readers 97 3</a> 
