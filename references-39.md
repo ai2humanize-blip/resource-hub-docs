@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-maximize-privacy-and-security-in-the-digital-age-with/">how to maximize privacy and security in the digital age with</a> 
+<a href="https://forotesis.com/how-to-organize-the-information-you-find-online-a-practical-2/">how to organize the information you find online a practical </a> 
+<a href="https://forotesis.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
+<a href="https://forotesis.com/how-to-organize-the-information-you-find-online-a-quick-guid-2/">how to organize the information you find online a quick guid</a> 
+<a href="https://forotesis.com/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
+<a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-a-practical-2/">how to read the news without getting overwhelmed a practical</a> 
 <a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
 <a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
 <a href="https://forotesis.com/how-to-read-the-news-without-getting-overwhelmed-the-basics-2/">how to read the news without getting overwhelmed the basics </a> 
@@ -796,9 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-casinos-and-trading-97-3/">guides reviews how tos crypto casinos and trading 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-casinos-gaming-more-97-3/">guides reviews how tos crypto casinos gaming more 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-crypto-concepts-made-clear-97-3/">guides reviews how tos crypto concepts made clear 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-consensus-and-security-97-3/">guides reviews how tos crypto consensus and security 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-dca-crypto-house-rsi-97-3/">guides reviews how tos crypto dca crypto house rsi 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-insurance-carbon-strategies-97-3/">guides reviews how tos crypto insurance carbon strategies 97</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-news-and-market-research-97-3/">guides reviews how tos crypto news and market research 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-news-policy-and-context-97-3/">guides reviews how tos crypto news policy and context 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-pr-privacy-proof-97-3/">guides reviews how tos crypto pr privacy proof 97 3</a> 
