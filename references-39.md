@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
+<a href="https://forotesis.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
+<a href="https://forotesis.com/indonesian-documents-services-essential-guides-and-how-tos-96-4/">indonesian documents services essential guides and how tos 9</a> 
+<a href="https://forotesis.com/is-there-a-tn-aavot-or-regional-version/">is there a tn aavot or regional version</a> 
+<a href="https://forotesis.com/le-quint-comprendre-le-pari-hippique-le-plus-suivi/">le quint comprendre le pari hippique le plus suivi</a> 
+<a href="https://forotesis.com/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
 <a href="https://forotesis.com/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
 <a href="https://forotesis.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://forotesis.com/marketing-seo-growth-50-resources-worth-bookmarking-96-10/">marketing seo growth 50 resources worth bookmarking 96 10</a> 
@@ -745,6 +751,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-bitcoin-roundup-97-3/">guides reviews how tos a practical bitcoin roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-conisec-com-roundup-97-3-2/">guides reviews how tos a practical conisec com roundup 97 3 </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-conisec-com-roundup-97-3/">guides reviews how tos a practical conisec com roundup 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-practical-criptano-roundup-97-3/">guides reviews how tos a practical criptano roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-decision-playbook-97-3/">guides reviews how tos a practical crypto decision playbook </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-guide-97-3/">guides reviews how tos a practical crypto resource guide 97 </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-roundup-97-3/">guides reviews how tos a practical crypto resource roundup 9</a> 
@@ -788,17 +795,10 @@
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-and-etf-investors-97-3/">guides reviews how tos for crypto and etf investors 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-and-privacy-decisions-97-3/">guides reviews how tos for crypto and privacy decisions 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-and-stock-investors-97-3/">guides reviews how tos for crypto and stock investors 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-for-crypto-cards-and-travel-97-3/">guides reviews how tos for crypto cards and travel 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-etfs-and-market-risk-97-3/">guides reviews how tos for crypto etfs and market risk 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-gaming-and-industry-news-97-3/">guides reviews how tos for crypto gaming and industry news 9</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-market-intelligence-97-3/">guides reviews how tos for crypto market intelligence 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-crypto-tech-policy-and-life-97-3/">guides reviews how tos for crypto tech policy and life 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-games-puzzles-and-betting-97-3/">guides reviews how tos for games puzzles and betting 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-privacy-learning-and-growth-97-3/">guides reviews how tos for privacy learning and growth 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-safer-smarter-crypto-decisions-97-3/">guides reviews how tos for safer smarter crypto decisions 97</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-and-stock-decision-97-3/">guides reviews how tos for smarter crypto and stock decision</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-10/">guides reviews how tos for smarter crypto decisions 97 3 10</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-2/">guides reviews how tos for smarter crypto decisions 97 3 2</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-3/">guides reviews how tos for smarter crypto decisions 97 3 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-4/">guides reviews how tos for smarter crypto decisions 97 3 4</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-5/">guides reviews how tos for smarter crypto decisions 97 3 5</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-crypto-decisions-97-3-6/">guides reviews how tos for smarter crypto decisions 97 3 6</a> 
