@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
+<a href="https://forotesis.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://forotesis.com/how-to-evaluate-a-display-ad-placement-before-you-buy/">how to evaluate a display ad placement before you buy</a> 
+<a href="https://forotesis.com/how-to-evaluate-an-ai-tool-before-you-rely-on-it/">how to evaluate an ai tool before you rely on it</a> 
+<a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-a-practic-2/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
 <a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-guide/">how to evaluate online reviews and recommendations a quick g</a> 
 <a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://forotesis.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
@@ -775,6 +781,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-14/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-15/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-16/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-17/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-2/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
@@ -795,10 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-decision-playbook-97-3/">guides reviews how tos a practical crypto decision playbook </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-guide-97-3/">guides reviews how tos a practical crypto resource guide 97 </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-roundup-97-3/">guides reviews how tos a practical crypto resource roundup 9</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-reader-s-roundup-97-3/">guides reviews how tos a practical reader s roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-roundup-for-readers-97-3-2/">guides reviews how tos a practical roundup for readers 97 3 </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-roundup-for-readers-97-3/">guides reviews how tos a practical roundup for readers 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-token-times-roundup-97-3/">guides reviews how tos a practical token times roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-roundup-worth-bookmarking-97-3/">guides reviews how tos a roundup worth bookmarking 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-resource-roundup-97-3/">guides reviews how tos a smarter resource roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-97-3/">guides reviews how tos a smarter way to read 97 3</a> 
