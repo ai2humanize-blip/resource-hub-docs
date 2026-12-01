@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-lottery-style-result-charts-are-organized-and-read/">how lottery style result charts are organized and read</a> 
+<a href="https://forotesis.com/how-online-urdu-english-dictionaries-and-translation-tools-w/">how online urdu english dictionaries and translation tools w</a> 
+<a href="https://forotesis.com/how-recent-developments-in-ai-are-reshaping-the-news-landsca/">how recent developments in ai are reshaping the news landsca</a> 
+<a href="https://forotesis.com/how-smart-apps-are-transforming-daily-life-a-deep-dive-into/">how smart apps are transforming daily life a deep dive into</a> 
+<a href="https://forotesis.com/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
+<a href="https://forotesis.com/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
 <a href="https://forotesis.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
 <a href="https://forotesis.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
 <a href="https://forotesis.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
@@ -795,10 +801,4 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-16/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-17/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-18/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-2/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-5/">guides reviews how tos 50 resources worth bookmarking 97 3 5</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-6/">guides reviews how tos 50 resources worth bookmarking 97 3 6</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-7/">guides reviews how tos 50 resources worth bookmarking 97 3 7</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-8/">guides reviews how tos 50 resources worth bookmarking 97 3 8</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-19/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
