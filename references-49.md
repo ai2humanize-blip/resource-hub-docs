@@ -2,6 +2,30 @@
 
 [index](README.md) · [next ›](references-50.md) · [‹ prev](references-48.md)
 
+<a href="https://ipfs.filebase.io/ipfs/QmNNVt3BjMXVwZZxNqBXeZGD2MnRsm6XMgMC74SiqB99vv">QmNNVt3BjMXVwZZxNqBXeZGD2MnRsm6XMgMC74SiqB99vv</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNNYW4Kn9JSixKffxhDjx2rtfSTuBXPwT4zvWShEQofkz">QmNNYW4Kn9JSixKffxhDjx2rtfSTuBXPwT4zvWShEQofkz</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNYH16Yhe8ALtykbbKpQ4tTNi5GRNjUSjmDMzvVnRHVsG">QmNYH16Yhe8ALtykbbKpQ4tTNi5GRNjUSjmDMzvVnRHVsG</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNZd4ypVfLZzdfDbqEc2TyytQUSC9Fwxa5kNdT5K56M2a">QmNZd4ypVfLZzdfDbqEc2TyytQUSC9Fwxa5kNdT5K56M2a</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNashaZCJpUjMhu8AJyYEFvzQ454RK5s7KsUiT2H1J6wR">QmNashaZCJpUjMhu8AJyYEFvzQ454RK5s7KsUiT2H1J6wR</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNeQCA5A2YHrcHDbQ9aZEVidhgohFTHFSuNCtEsQKPpBt">QmNeQCA5A2YHrcHDbQ9aZEVidhgohFTHFSuNCtEsQKPpBt</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNi4JNHkU2t52r7Mxv6bA7xEmitzPby8NzonWvueuJvE4">QmNi4JNHkU2t52r7Mxv6bA7xEmitzPby8NzonWvueuJvE4</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNoccjGSRDW19AddSyf3k4K6YTzwGnqdmG38NWumJkivT">QmNoccjGSRDW19AddSyf3k4K6YTzwGnqdmG38NWumJkivT</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNsTyejbDWT5x7BgLUSvLAEb8GrnqjGPhDqyPdtk259tE">QmNsTyejbDWT5x7BgLUSvLAEb8GrnqjGPhDqyPdtk259tE</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNxEFnSGvN1aMskEUbWxWgrSioZnq3XXwzMANSEABMne3">QmNxEFnSGvN1aMskEUbWxWgrSioZnq3XXwzMANSEABMne3</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmNzvd9za5TeXkzCFiASjJCMcNpPLnWsaKRbeoHjqTFFJP">QmNzvd9za5TeXkzCFiASjJCMcNpPLnWsaKRbeoHjqTFFJP</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmP1Dz7Xho7y7rqLxr3NgptNJUfZ51eG9PiGe7oBgQFJyP">QmP1Dz7Xho7y7rqLxr3NgptNJUfZ51eG9PiGe7oBgQFJyP</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmP2Bp6G2uU3x5AhyQ7f6aP6nXZfPGwk2GU3JRNcKbEM5V">QmP2Bp6G2uU3x5AhyQ7f6aP6nXZfPGwk2GU3JRNcKbEM5V</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmP8seqVAymeLknmAHvwrWXP2geaTRosYW5e42imDmDMiY">QmP8seqVAymeLknmAHvwrWXP2geaTRosYW5e42imDmDMiY</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPGnP9UuDPcV1PhEZ54H1kBzYKhGf78SJKRVrdmCeCk8B">QmPGnP9UuDPcV1PhEZ54H1kBzYKhGf78SJKRVrdmCeCk8B</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPTZYCmEHGHyB6JcGAwfzoD5MikLmGag8AZct6jRbRzyX">QmPTZYCmEHGHyB6JcGAwfzoD5MikLmGag8AZct6jRbRzyX</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPU34QrHYAvu3LugT9ERWah6DrEtMYvhnLwq78BistxFb">QmPU34QrHYAvu3LugT9ERWah6DrEtMYvhnLwq78BistxFb</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPWBnXTubcpkb6HNJ7PHwrMkwUqAxLadtFCGCycgS3DNz">QmPWBnXTubcpkb6HNJ7PHwrMkwUqAxLadtFCGCycgS3DNz</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPhe8jRmXbxFZn1WD8Kk22EdJxkM7k8rMkVQMZjQxYgzm">QmPhe8jRmXbxFZn1WD8Kk22EdJxkM7k8rMkVQMZjQxYgzm</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPiWKjw7fSkDSCSAjfjRcakmNAS45SA1WiX1E9mLL46aY">QmPiWKjw7fSkDSCSAjfjRcakmNAS45SA1WiX1E9mLL46aY</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPom5pKmNMdGWy83px6VBmcCT85XxeBqJXL35sqJbEbQh">QmPom5pKmNMdGWy83px6VBmcCT85XxeBqJXL35sqJbEbQh</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmPsKsmLkivcTsiFUc3dPECD8jxXB5MbXJqxpWG3MkJG2S">QmPsKsmLkivcTsiFUc3dPECD8jxXB5MbXJqxpWG3MkJG2S</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmQ1mjRxf89qJ9YpX3qhGeQeDeN4EAjiBr3orPABwXBayC">QmQ1mjRxf89qJ9YpX3qhGeQeDeN4EAjiBr3orPABwXBayC</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmQ3hDnBhNqoz5gkVYhQxQaZ6uvpvjzNjkCDXpCtA4uF5o">QmQ3hDnBhNqoz5gkVYhQxQaZ6uvpvjzNjkCDXpCtA4uF5o</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmQB3amsXmyxs6SqooL35pXFcUiNCoAQKSxrvXLKbc6GKk">QmQB3amsXmyxs6SqooL35pXFcUiNCoAQKSxrvXLKbc6GKk</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmQCj5pxJbY1SSu4QpXneJLFUi2HS8uqYjdq387Z7RWgzF">QmQCj5pxJbY1SSu4QpXneJLFUi2HS8uqYjdq387Z7RWgzF</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmQUbgrAvzE7NZE9vpCYXAfiyfXoFwWk2oinL6eYJdbpYe">QmQUbgrAvzE7NZE9vpCYXAfiyfXoFwWk2oinL6eYJdbpYe</a> 
@@ -234,6 +258,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-26/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-27/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-28/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-29/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-50-resources-worth-bookmarking-103-9-5/">business finance productivity 50 resources worth bookmarking</a> 
@@ -282,6 +307,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-roundup-guide-103-9-2/">business finance productivity a practical roundup guide 103 </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-roundup-guide-103-9-3/">business finance productivity a practical roundup guide 103 </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-roundup-guide-103-9-4/">business finance productivity a practical roundup guide 103 </a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-a-practical-roundup-guide-103-9-5/">business finance productivity a practical roundup guide 103 </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-roundup-guide-103-9/">business finance productivity a practical roundup guide 103 </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-satta-matka-guide-103-9/">business finance productivity a practical satta matka guide </a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-a-practical-site-roundup-103-9/">business finance productivity a practical site roundup 103 9</a> 
@@ -325,6 +351,7 @@
 <a href="https://ireplicadealers.com/business-finance-productivity-meaningful-names-that-work-103-9/">business finance productivity meaningful names that work 103</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-practical-tools-for-growth-103-9/">business finance productivity practical tools for growth 103</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-practical-tools-for-money-103-9/">business finance productivity practical tools for money 103 </a> 
+<a href="https://ireplicadealers.com/business-finance-productivity-roundup-for-better-decisions-103-9/">business finance productivity roundup for better decisions 1</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-smarter-ads-and-ai-art-103-9/">business finance productivity smarter ads and ai art 103 9</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-the-camo-crypt-roundup-103-9-2/">business finance productivity the camo crypt roundup 103 9 2</a> 
 <a href="https://ireplicadealers.com/business-finance-productivity-the-camo-crypt-roundup-103-9/">business finance productivity the camo crypt roundup 103 9</a> 
@@ -775,30 +802,3 @@
 <a href="https://ireplicadealers.com/why-context-matters-when-reading-online-a-practical-guide/">why context matters when reading online a practical guide</a> 
 <a href="https://ireplicadealers.com/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
 <a href="https://ireplicadealers.com/why-context-matters-when-reading-online-explained-simply-2/">why context matters when reading online explained simply 2</a> 
-<a href="https://ireplicadealers.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
-<a href="https://ireplicadealers.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
-<a href="https://ireplicadealers.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
-<a href="https://ireplicadealers.com/why-niche-blogs-still-matter/">why niche blogs still matter</a> 
-<a href="https://ireplicadealers.com/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
-<a href="https://ireplicadealers.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-matters/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://ireplicadealers.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
-<a href="https://jade-beijinho-3b8585.netlify.app/getting-how-to-compare-sources-on-the-same-story-right.html">getting how to compare sources on the same story right</a> 
-<a href="https://jade-frangipane-89c0aa.netlify.app/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
-<a href="https://jade-kleicha-7f0232.netlify.app/uk-gambling-age-explained.html">uk gambling age explained</a> 
-<a href="https://jade-longma-010dbd.netlify.app/bitcoincasinosnews.html">bitcoincasinosnews</a> 
-<a href="https://jade-tapioca-2356ad.netlify.app/how-ai-powered-apps-are-revolutionizing-daily-life.html">how ai powered apps are revolutionizing daily life</a> 
-<a href="https://jazzy-kataifi-a35f21.netlify.app/banner-ad-sites.html">banner ad sites</a> 
-<a href="https://jiliok1.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://jiliok1.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://jiliok1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://jiliok1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://jiliok1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://jiliok1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://jiliok1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://jiliok1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://jiliok1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://jiliok1.xyz/hello-world/">hello world</a> 
-<a href="https://jiliok1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://jiliok1.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://jiliok1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://jiliok1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
