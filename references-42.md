@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-43.md) · [‹ prev](references-41.md)
 
+<a href="https://globespro.it.com/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
+<a href="https://globespro.it.com/what-makes-a-multi-topic-blog-worth-following/">what makes a multi topic blog worth following</a> 
+<a href="https://globespro.it.com/what-makes-an-explainer-article-genuinely-useful-explained-s/">what makes an explainer article genuinely useful explained s</a> 
+<a href="https://globespro.it.com/what-makes-an-explainer-article-genuinely-useful/">what makes an explainer article genuinely useful</a> 
+<a href="https://globespro.it.com/what-to-know-about-a-simple-framework-for-researching-any-to/">what to know about a simple framework for researching any to</a> 
+<a href="https://globespro.it.com/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
+<a href="https://globespro.it.com/what-to-know-about-how-to-build-a-personal-reading-list-2/">what to know about how to build a personal reading list 2</a> 
+<a href="https://globespro.it.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
+<a href="https://globespro.it.com/what-to-know-about-how-to-organize-the-information-you-find/">what to know about how to organize the information you find</a> 
 <a href="https://globespro.it.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
 <a href="https://globespro.it.com/what-to-know-about-how-to-spot-low-quality-content-online/">what to know about how to spot low quality content online</a> 
 <a href="https://globespro.it.com/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
@@ -793,12 +802,3 @@
 <a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-expert-tips-for-suc-30-7/">navigating business finance productivity expert tips for suc</a> 
 <a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-fear-greed-cryptocu-30-7/">navigating business finance productivity fear greed cryptocu</a> 
 <a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-for-virginia-childh-30-7/">navigating business finance productivity for virginia childh</a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-from-blackrock-s-bi-30-7/">navigating business finance productivity from blackrock s bi</a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-crypto-casin-30-7/">navigating business finance productivity in the crypto casin</a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-crypto-era-30-7-2/">navigating business finance productivity in the crypto era 3</a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-crypto-era-30-7/">navigating business finance productivity in the crypto era 3</a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-digital-age-30-7-2/">navigating business finance productivity in the digital age </a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-digital-age-30-7-3/">navigating business finance productivity in the digital age </a> 
-<a href="https://gptseoservices.gb.net/navigating-business-finance-productivity-in-the-digital-age-30-7/">navigating business finance productivity in the digital age </a> 
-<a href="https://gptseoservices.gb.net/navigating-career-and-legal-transitions-strategies-for-succe-30-7/">navigating career and legal transitions strategies for succe</a> 
-<a href="https://gptseoservices.gb.net/navigating-crypto-crises-smart-contract-audits-and-nft-utili-30-7/">navigating crypto crises smart contract audits and nft utili</a> 
