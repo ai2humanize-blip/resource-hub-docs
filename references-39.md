@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://forotesis.com/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
+<a href="https://forotesis.com/how-to-choose-a-baby-name-meaning-origin-and-sound/">how to choose a baby name meaning origin and sound</a> 
+<a href="https://forotesis.com/how-to-choose-the-perfect-watch-a-comprehensive-buying-guide/">how to choose the perfect watch a comprehensive buying guide</a> 
+<a href="https://forotesis.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
+<a href="https://forotesis.com/how-to-compare-sources-on-the-same-story-3/">how to compare sources on the same story 3</a> 
 <a href="https://forotesis.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
 <a href="https://forotesis.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
 <a href="https://forotesis.com/how-to-evaluate-a-display-ad-placement-before-you-buy/">how to evaluate a display ad placement before you buy</a> 
@@ -782,6 +788,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-15/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-16/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-17/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-18/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-2/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
@@ -795,10 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-beginner-s-crypto-roadmap-97-3/">guides reviews how tos a beginner s crypto roadmap 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-media-literacy-roundup-97-3/">guides reviews how tos a media literacy roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-player-s-practical-casino-guide-97-3/">guides reviews how tos a player s practical casino guide 97 </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-bitcoin-roundup-97-3/">guides reviews how tos a practical bitcoin roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-conisec-com-roundup-97-3-2/">guides reviews how tos a practical conisec com roundup 97 3 </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-conisec-com-roundup-97-3/">guides reviews how tos a practical conisec com roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-criptano-roundup-97-3/">guides reviews how tos a practical criptano roundup 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-decision-playbook-97-3/">guides reviews how tos a practical crypto decision playbook </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-guide-97-3/">guides reviews how tos a practical crypto resource guide 97 </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-practical-crypto-resource-roundup-97-3/">guides reviews how tos a practical crypto resource roundup 9</a> 
