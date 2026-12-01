@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-guide/">how to evaluate online reviews and recommendations a quick g</a> 
+<a href="https://forotesis.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://forotesis.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
+<a href="https://forotesis.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
+<a href="https://forotesis.com/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
+<a href="https://forotesis.com/how-to-find-out-when-a-movie-or-show-releases-and-where-to-s/">how to find out when a movie or show releases and where to s</a> 
 <a href="https://forotesis.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
 <a href="https://forotesis.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
 <a href="https://forotesis.com/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
@@ -780,6 +786,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3/">guides reviews how tos 50 resources worth bookmarking 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-8/">guides reviews how tos 50 resources worth bookmarking 97 8</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-beginner-s-crypto-roadmap-97-3/">guides reviews how tos a beginner s crypto roadmap 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-media-literacy-roundup-97-3/">guides reviews how tos a media literacy roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-player-s-practical-casino-guide-97-3/">guides reviews how tos a player s practical casino guide 97 </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-bitcoin-roundup-97-3/">guides reviews how tos a practical bitcoin roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-conisec-com-roundup-97-3-2/">guides reviews how tos a practical conisec com roundup 97 3 </a> 
@@ -795,10 +802,3 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-roundup-worth-bookmarking-97-3/">guides reviews how tos a roundup worth bookmarking 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-resource-roundup-97-3/">guides reviews how tos a smarter resource roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-97-3/">guides reviews how tos a smarter way to read 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3/">guides reviews how tos a smarter way to read online 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-an-etherelysium-reader-roadmap-97-3/">guides reviews how tos an etherelysium reader roadmap 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-better-decisions-fewer-surprises-97-3/">guides reviews how tos better decisions fewer surprises 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-casinos-news-and-india-explained-97-3/">guides reviews how tos casinos news and india explained 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-consensus-mechanisms-compared-97-3/">guides reviews how tos consensus mechanisms compared 97 3</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-and-casino-trip-essentials-97-3/">guides reviews how tos crypto and casino trip essentials 97 </a> 
-<a href="https://getolive.org/guides-reviews-how-tos-crypto-and-eco-insights-97-3/">guides reviews how tos crypto and eco insights 97 3</a> 
