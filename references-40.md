@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-41.md) · [‹ prev](references-39.md)
 
+<a href="https://getolive.org/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://getolive.org/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-10/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-11/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-12/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-13/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-14/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-15/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-16/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
@@ -11,6 +17,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-2/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-20/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-21/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-22/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-5/">guides reviews how tos 50 resources worth bookmarking 97 3 5</a> 
@@ -36,10 +43,12 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-roundup-for-readers-97-3/">guides reviews how tos a practical roundup for readers 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-token-times-roundup-97-3/">guides reviews how tos a practical token times roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-roundup-worth-bookmarking-97-3/">guides reviews how tos a roundup worth bookmarking 97 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-guide-to-online-reading-97-3/">guides reviews how tos a smarter guide to online reading 97 </a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-resource-roundup-97-3/">guides reviews how tos a smarter resource roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-97-3/">guides reviews how tos a smarter way to read 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3-2/">guides reviews how tos a smarter way to read online 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3-3/">guides reviews how tos a smarter way to read online 97 3 3</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3-4/">guides reviews how tos a smarter way to read online 97 3 4</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3/">guides reviews how tos a smarter way to read online 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-research-online-97-3/">guides reviews how tos a smarter way to research online 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-an-etherelysium-reader-roadmap-97-3/">guides reviews how tos an etherelysium reader roadmap 97 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-navigating-crypto-and-w-29-6/">comprehensive guides reviews how tos navigating crypto and w</a> 
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-navigating-crypto-casin-29-6/">comprehensive guides reviews how tos navigating crypto casin</a> 
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-stay-informed-and-empow-29-6/">comprehensive guides reviews how tos stay informed and empow</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-your-go-to-resource-hub-29-6/">comprehensive guides reviews how tos your go to resource hub</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-your-ultimate-resource-29-6-2/">comprehensive guides reviews how tos your ultimate resource </a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-your-ultimate-resource-29-6/">comprehensive guides reviews how tos your ultimate resource </a> 
-<a href="https://globespro.it.com/comprehensive-roundup-guides-reviews-how-tos-for-every-enthu-29-6/">comprehensive roundup guides reviews how tos for every enthu</a> 
-<a href="https://globespro.it.com/comprehensive-roundup-guides-reviews-how-tos-for-every-inter-29-6/">comprehensive roundup guides reviews how tos for every inter</a> 
-<a href="https://globespro.it.com/comprehensive-roundup-guides-reviews-how-tos-for-informed-de-29-6/">comprehensive roundup guides reviews how tos for informed de</a> 
-<a href="https://globespro.it.com/comprehensive-roundup-guides-reviews-how-tos-on-crypto-inves-29-6/">comprehensive roundup guides reviews how tos on crypto inves</a> 
-<a href="https://globespro.it.com/cplemaire-quoi-sert-un-annuaire-du-turf/">cplemaire quoi sert un annuaire du turf</a> 
-<a href="https://globespro.it.com/crypto-cards-vs-bank-cards-a-comprehensive-guide-to-choosing-29-6/">crypto cards vs bank cards a comprehensive guide to choosing</a> 

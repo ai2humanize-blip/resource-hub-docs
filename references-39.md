@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
+<a href="https://forotesis.com/how-ai-driven-apps-are-transforming-everyday-life-and-work/">how ai driven apps are transforming everyday life and work</a> 
+<a href="https://forotesis.com/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
+<a href="https://forotesis.com/how-ai-powered-apps-are-revolutionizing-daily-life-and-produ/">how ai powered apps are revolutionizing daily life and produ</a> 
+<a href="https://forotesis.com/how-backlink-discovery-and-indexing-actually-work/">how backlink discovery and indexing actually work</a> 
+<a href="https://forotesis.com/how-crypto-cards-work-spending-digital-assets-in-everyday-li/">how crypto cards work spending digital assets in everyday li</a> 
 <a href="https://forotesis.com/how-crypto-debit-cards-work-and-what-the-fees-really-are/">how crypto debit cards work and what the fees really are</a> 
 <a href="https://forotesis.com/how-daily-prayer-times-are-calculated/">how daily prayer times are calculated</a> 
 <a href="https://forotesis.com/how-daily-result-updates-work-and-where-to-check-them-online/">how daily result updates work and where to check them online</a> 
@@ -796,9 +802,3 @@
 <a href="https://getolive.org/getting-how-to-tell-explainer-journalism-from-opinion-right/">getting how to tell explainer journalism from opinion right</a> 
 <a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
 <a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://getolive.org/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
-<a href="https://getolive.org/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-10/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-11/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-12/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
-<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-13/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
