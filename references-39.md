@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://forotesis.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-15-resources-readers-can-explore-96-9/">guides reviews how tos 15 resources readers can explore 96 9</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-50-resources-worth-bookmarking-96-4-2/">guides reviews how tos 50 resources worth bookmarking 96 4 2</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-50-resources-worth-bookmarking-96-4/">guides reviews how tos 50 resources worth bookmarking 96 4</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-a-15-site-statscrop-roundup-96-9/">guides reviews how tos a 15 site statscrop roundup 96 9</a> 
 <a href="https://forotesis.com/guides-reviews-how-tos-a-map-of-useful-web-resources-96-4/">guides reviews how tos a map of useful web resources 96 4</a> 
 <a href="https://forotesis.com/guides-reviews-how-tos-a-practical-crypto-resource-roundup-96-4/">guides reviews how tos a practical crypto resource roundup 9</a> 
 <a href="https://forotesis.com/guides-reviews-how-tos-a-practical-crypto-resource-roundup-96-9/">guides reviews how tos a practical crypto resource roundup 9</a> 
@@ -796,9 +802,3 @@
 <a href="https://getolive.org/essential-guides-reviews-and-how-tos-navigating-cryptocurren-97-8/">essential guides reviews and how tos navigating cryptocurren</a> 
 <a href="https://getolive.org/essential-guides-reviews-how-tos-for-a-smarter-safer-digital-97-8/">essential guides reviews how tos for a smarter safer digital</a> 
 <a href="https://getolive.org/etherelysium-guides-reviews-how-tos-for-crypto-readers-97-3/">etherelysium guides reviews how tos for crypto readers 97 3</a> 
-<a href="https://getolive.org/everyday-consumer-technology-explained-simply/">everyday consumer technology explained simply</a> 
-<a href="https://getolive.org/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://getolive.org/exploring-digital-tools-online-resources-a-deep-dive-into-cr-97-6/">exploring digital tools online resources a deep dive into cr</a> 
-<a href="https://getolive.org/exploring-essential-digital-tools-online-resources-for-crypt-97-6/">exploring essential digital tools online resources for crypt</a> 
-<a href="https://getolive.org/exploring-essential-digital-tools-online-resources-for-every-97-6/">exploring essential digital tools online resources for every</a> 
-<a href="https://getolive.org/exploring-essential-digital-tools-online-resources-for-moder-97-6/">exploring essential digital tools online resources for moder</a> 
