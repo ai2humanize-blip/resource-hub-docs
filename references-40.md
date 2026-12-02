@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-41.md) · [‹ prev](references-39.md)
 
+<a href="https://getolive.org/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
+<a href="https://getolive.org/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://getolive.org/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
+<a href="https://getolive.org/getting-how-to-tell-explainer-journalism-from-opinion-right/">getting how to tell explainer journalism from opinion right</a> 
+<a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
+<a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://getolive.org/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://getolive.org/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-10/">guides reviews how tos 50 resources worth bookmarking 97 3 1</a> 
@@ -18,6 +24,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-20/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-21/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-22/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-23/">guides reviews how tos 50 resources worth bookmarking 97 3 2</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-3/">guides reviews how tos 50 resources worth bookmarking 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-4/">guides reviews how tos 50 resources worth bookmarking 97 3 4</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-50-resources-worth-bookmarking-97-3-5/">guides reviews how tos 50 resources worth bookmarking 97 3 5</a> 
@@ -44,6 +51,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-a-practical-token-times-roundup-97-3/">guides reviews how tos a practical token times roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-roundup-worth-bookmarking-97-3/">guides reviews how tos a roundup worth bookmarking 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-guide-to-online-reading-97-3/">guides reviews how tos a smarter guide to online reading 97 </a> 
+<a href="https://getolive.org/guides-reviews-how-tos-a-smarter-internet-reading-guide-97-3/">guides reviews how tos a smarter internet reading guide 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-resource-roundup-97-3/">guides reviews how tos a smarter resource roundup 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-97-3/">guides reviews how tos a smarter way to read 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-a-smarter-way-to-read-online-97-3-2/">guides reviews how tos a smarter way to read online 97 3 2</a> 
@@ -118,6 +126,7 @@
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-linux-decisions-97-3/">guides reviews how tos for smarter linux decisions 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-money-decisions-97-3/">guides reviews how tos for smarter money decisions 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-online-decisions-97-3-2/">guides reviews how tos for smarter online decisions 97 3 2</a> 
+<a href="https://getolive.org/guides-reviews-how-tos-for-smarter-online-decisions-97-3-3/">guides reviews how tos for smarter online decisions 97 3 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-online-decisions-97-3/">guides reviews how tos for smarter online decisions 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-online-learning-97-3/">guides reviews how tos for smarter online learning 97 3</a> 
 <a href="https://getolive.org/guides-reviews-how-tos-for-smarter-online-learning-today-97-3/">guides reviews how tos for smarter online learning today 97 </a> 
@@ -793,12 +802,3 @@
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-currency-enthusiast-29-6/">comprehensive guides reviews how tos for currency enthusiast</a> 
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-islamic-practices-a-29-6-2/">comprehensive guides reviews how tos for islamic practices a</a> 
 <a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-islamic-practices-a-29-6/">comprehensive guides reviews how tos for islamic practices a</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-islamic-practices-z-29-6/">comprehensive guides reviews how tos for islamic practices z</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-phone-speaker-issue-29-6/">comprehensive guides reviews how tos for phone speaker issue</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-for-turf-pronostic-enth-29-6/">comprehensive guides reviews how tos for turf pronostic enth</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-making-informed-tech-de-29-6/">comprehensive guides reviews how tos making informed tech de</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-mastering-cryptocurrenc-29-6/">comprehensive guides reviews how tos mastering cryptocurrenc</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-navigating-bitcoin-etfs-29-6/">comprehensive guides reviews how tos navigating bitcoin etfs</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-navigating-crypto-and-w-29-6/">comprehensive guides reviews how tos navigating crypto and w</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-navigating-crypto-casin-29-6/">comprehensive guides reviews how tos navigating crypto casin</a> 
-<a href="https://globespro.it.com/comprehensive-guides-reviews-how-tos-stay-informed-and-empow-29-6/">comprehensive guides reviews how tos stay informed and empow</a> 

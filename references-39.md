@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/guides-reviews-how-tos-smart-answers-for-curious-readers-96-4/">guides reviews how tos smart answers for curious readers 96 </a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-smart-lottery-resource-roundup-96-4/">guides reviews how tos smart lottery resource roundup 96 4</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-smarter-consumer-tech-choices-96-4/">guides reviews how tos smarter consumer tech choices 96 4</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-smarter-ways-to-learn-and-choose-96-4/">guides reviews how tos smarter ways to learn and choose 96 4</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-the-essential-reader-s-roundup-96-9/">guides reviews how tos the essential reader s roundup 96 9</a> 
+<a href="https://forotesis.com/guides-reviews-how-tos-the-essential-techvantor-roundup-96-4/">guides reviews how tos the essential techvantor roundup 96 4</a> 
 <a href="https://forotesis.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
 <a href="https://forotesis.com/how-ai-driven-apps-are-transforming-everyday-life-and-work/">how ai driven apps are transforming everyday life and work</a> 
 <a href="https://forotesis.com/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
@@ -796,9 +802,3 @@
 <a href="https://getolive.org/getting-building-a-healthy-daily-reading-habit-right-2/">getting building a healthy daily reading habit right 2</a> 
 <a href="https://getolive.org/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
 <a href="https://getolive.org/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
-<a href="https://getolive.org/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
-<a href="https://getolive.org/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
-<a href="https://getolive.org/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
-<a href="https://getolive.org/getting-how-to-tell-explainer-journalism-from-opinion-right/">getting how to tell explainer journalism from opinion right</a> 
-<a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
-<a href="https://getolive.org/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
