@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://forotesis.com/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://forotesis.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://forotesis.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://forotesis.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://forotesis.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://forotesis.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://forotesis.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
 <a href="https://forotesis.com/guides-reviews-how-tos-15-resources-readers-can-explore-96-9/">guides reviews how tos 15 resources readers can explore 96 9</a> 
@@ -796,9 +802,3 @@
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-smart-research-97-6/">essential digital tools online resources for smart research </a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-smarter-browsin-97-6/">essential digital tools online resources for smarter browsin</a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-smarter-interne-97-6/">essential digital tools online resources for smarter interne</a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-smarter-learnin-97-6/">essential digital tools online resources for smarter learnin</a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-understanding-c-97-6/">essential digital tools online resources for understanding c</a> 
-<a href="https://getolive.org/essential-guides-reviews-and-how-tos-for-independent-news-fi-97-8/">essential guides reviews and how tos for independent news fi</a> 
-<a href="https://getolive.org/essential-guides-reviews-and-how-tos-navigating-cryptocurren-97-8/">essential guides reviews and how tos navigating cryptocurren</a> 
-<a href="https://getolive.org/essential-guides-reviews-how-tos-for-a-smarter-safer-digital-97-8/">essential guides reviews how tos for a smarter safer digital</a> 
-<a href="https://getolive.org/etherelysium-guides-reviews-how-tos-for-crypto-readers-97-3/">etherelysium guides reviews how tos for crypto readers 97 3</a> 
