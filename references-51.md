@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jocular-twilight-448119.netlify.app/understanding-today-s-news-landscape-analysis-trends-and-rel.html">understanding today s news landscape analysis trends and rel</a> 
+<a href="https://john-doe-1234-curated-web.static.hf.space/index.html">index</a> 
+<a href="https://jollibee7771.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://jollibee7771.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://jollibee7771.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://jollibee7771.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://jollibee7771.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://jollibee7771.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://jollibee7771.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://jollibee7771.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://jollibee7771.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://jollibee7771.xyz/hello-world/">hello world</a> 
+<a href="https://jollibee7771.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://jollibee7771.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
+<a href="https://jollibee7771.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://jollibee7771.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
 <a href="https://jollibee7771.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://jollibee7771.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
@@ -576,6 +591,7 @@
 <a href="https://landscape-paintings.net/business-finance-productivity-a-practical-naming-roundup-105-7/">business finance productivity a practical naming roundup 105</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-practical-zakat-guide-105-7/">business finance productivity a practical zakat guide 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-an-islamic-resource-roundup-105-7/">business finance productivity an islamic resource roundup 10</a> 
+<a href="https://landscape-paintings.net/business-finance-productivity-coretax-npwp-id-crypto-105-7/">business finance productivity coretax npwp id crypto 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-crypto-cards-in-2026-105-7/">business finance productivity crypto cards in 2026 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-navigating-online-casinos-and-105-7/">business finance productivity navigating online casinos and </a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-unique-baby-names-roundup-105-7/">business finance productivity unique baby names roundup 105 </a> 
@@ -732,6 +748,7 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-ai-art-links-and-outreach-105-10/">guides reviews how tos for ai art links and outreach 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-better-online-reading-decisions-105-10/">guides reviews how tos for better online reading decisions 1</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-confident-online-learning-105-10/">guides reviews how tos for confident online learning 105 10</a> 
+<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-daily-namaz-and-hijri-dates-105-5/">guides reviews how tos for daily namaz and hijri dates 105 5</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-digital-life-news-music-105-10/">guides reviews how tos for digital life news music 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-genuine-cheap-flight-deals-105-10/">guides reviews how tos for genuine cheap flight deals 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-government-services-105-10/">guides reviews how tos for government services 105 10</a> 
@@ -785,20 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-how-to-choose-what-to-trust-105-10/">guides reviews how tos how to choose what to trust 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-how-to-research-anything-online-105-10-2/">guides reviews how tos how to research anything online 105 1</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-how-to-research-anything-online-105-10/">guides reviews how tos how to research anything online 105 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-indian-law-and-kerala-lottery-news-105-10/">guides reviews how tos indian law and kerala lottery news 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-practical-fixes-and-smart-choices-105-10/">guides reviews how tos practical fixes and smart choices 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-compare-and-research-smarter-105-10/">guides reviews how tos read compare and research smarter 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-news-and-research-better-105-10/">guides reviews how tos read news and research better 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-online-with-confidence-105-10/">guides reviews how tos read online with confidence 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-smarter-and-learn-faster-105-10/">guides reviews how tos read smarter and learn faster 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-the-web-more-wisely-105-10/">guides reviews how tos read the web more wisely 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-the-web-with-confidence-105-10-2/">guides reviews how tos read the web with confidence 105 10 2</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-read-the-web-with-confidence-105-10/">guides reviews how tos read the web with confidence 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-seo-apps-ai-and-growth-ideas-105-10/">guides reviews how tos seo apps ai and growth ideas 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-smarter-choices-clearer-steps-105-10/">guides reviews how tos smarter choices clearer steps 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-the-smart-online-research-guide-105-10/">guides reviews how tos the smart online research guide 105 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-your-practical-resource-roundup-105-10/">guides reviews how tos your practical resource roundup 105 1</a> 
-<a href="https://landscape-paintings.net/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
-<a href="https://landscape-paintings.net/how-ai-powered-apps-are-transforming-our-digital-lives/">how ai powered apps are transforming our digital lives</a> 
-<a href="https://landscape-paintings.net/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://landscape-paintings.net/how-classic-card-games-are-played/">how classic card games are played</a> 
