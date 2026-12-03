@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://forotesis.com/flight-deal-hunting-timing-tools-and-traps-to-avoid/">flight deal hunting timing tools and traps to avoid</a> 
+<a href="https://forotesis.com/free-browser-games-without-accounts-guides-reviews-how-tos-96-4/">free browser games without accounts guides reviews how tos 9</a> 
 <a href="https://forotesis.com/garbage-disposal-troubleshooting-the-basics-every-homeowner/">garbage disposal troubleshooting the basics every homeowner</a> 
 <a href="https://forotesis.com/getting-a-simple-framework-for-researching-any-topic-online-2/">getting a simple framework for researching any topic online </a> 
 <a href="https://forotesis.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
@@ -799,6 +802,3 @@
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-needs-97-6/">essential digital tools online resources for modern needs 97</a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-readers-97-6-2/">essential digital tools online resources for modern readers </a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-readers-97-6/">essential digital tools online resources for modern readers </a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-navigating-the-97-6-2/">essential digital tools online resources for navigating the </a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-navigating-the-97-6/">essential digital tools online resources for navigating the </a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-smart-internet-97-6/">essential digital tools online resources for smart internet </a> 
