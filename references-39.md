@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-40.md) · [‹ prev](references-38.md)
 
+<a href="https://forotesis.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
+<a href="https://forotesis.com/exploring-the-world-of-online-casinos-guides-reviews-how-tos-96-9/">exploring the world of online casinos guides reviews how tos</a> 
+<a href="https://forotesis.com/exploring-web-tech-content-from-online-casinos-to-crypto-new-96-8/">exploring web tech content from online casinos to crypto new</a> 
 <a href="https://forotesis.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://forotesis.com/flight-deal-hunting-timing-tools-and-traps-to-avoid/">flight deal hunting timing tools and traps to avoid</a> 
 <a href="https://forotesis.com/free-browser-games-without-accounts-guides-reviews-how-tos-96-4/">free browser games without accounts guides reviews how tos 9</a> 
@@ -799,6 +802,3 @@
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-needs-97-1/">essential digital tools online resources for modern needs 97</a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-needs-97-6-2/">essential digital tools online resources for modern needs 97</a> 
 <a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-needs-97-6-3/">essential digital tools online resources for modern needs 97</a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-needs-97-6/">essential digital tools online resources for modern needs 97</a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-readers-97-6-2/">essential digital tools online resources for modern readers </a> 
-<a href="https://getolive.org/essential-digital-tools-online-resources-for-modern-readers-97-6/">essential digital tools online resources for modern readers </a> 
