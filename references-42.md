@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-43.md) · [‹ prev](references-41.md)
 
+<a href="https://globespro.it.com/the-value-of-slow-careful-reading-a-practical-guide/">the value of slow careful reading a practical guide</a> 
+<a href="https://globespro.it.com/the-value-of-slow-careful-reading-a-quick-guide/">the value of slow careful reading a quick guide</a> 
+<a href="https://globespro.it.com/the-value-of-slow-careful-reading-and-why-it-matters-2/">the value of slow careful reading and why it matters 2</a> 
 <a href="https://globespro.it.com/the-value-of-slow-careful-reading-and-why-it-matters/">the value of slow careful reading and why it matters</a> 
 <a href="https://globespro.it.com/the-value-of-slow-careful-reading/">the value of slow careful reading</a> 
 <a href="https://globespro.it.com/thedigitalweekly-overview-and-latest-updates/">thedigitalweekly overview and latest updates</a> 
@@ -799,6 +802,3 @@
 <a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-14/">mastering digital tools online resources a comprehensive gui</a> 
 <a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-15/">mastering digital tools online resources a comprehensive gui</a> 
 <a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-16/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-17/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-18/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://gptseoservices.gb.net/mastering-digital-tools-online-resources-a-comprehensive-gui-30-8-19/">mastering digital tools online resources a comprehensive gui</a> 
