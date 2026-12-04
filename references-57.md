@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/techquillercom.html">techquillercom</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/techvantor.html">techvantor</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/teckjb.html">teckjb</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/thanksgiving-trivia.html">thanksgiving trivia</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-basics-of-staying-safe-while-browsing.html">the basics of staying safe while browsing</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-crypto-terms-every-beginner-should-learn-first.html">the crypto terms every beginner should learn first</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-difference-between-skimming-and-deep-reading-online-a-pr.html">the difference between skimming and deep reading online a pr</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-difference-between-skimming-and-deep-reading-online-the-.html">the difference between skimming and deep reading online the</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-future-of-digital-interaction-how-apps-are-transforming-.html">the future of digital interaction how apps are transforming</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-future-of-digital-living-how-apps-are-transforming-our-e.html">the future of digital living how apps are transforming our e</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-future-of-news-consumption-how-ai-and-personalization-ar.html">the future of news consumption how ai and personalization ar</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-lora-and-lato-pairing.html">the lora and lato pairing</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-open-network.html">the open network</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-rise-of-ai-in-news-reporting-opportunities-and-challenge.html">the rise of ai in news reporting opportunities and challenge</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/the-rise-of-digital-well-being-how-technology-and-apps-are-t.html">the rise of digital well being how technology and apps are t</a> 
@@ -790,15 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/08/050135.html">050135</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/050222.html">050222</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/051648.html">051648</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/051704.html">051704</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/051735.html">051735</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/051759.html">051759</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053303.html">053303</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053320.html">053320</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053324.html">053324</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053330.html">053330</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053341.html">053341</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/053404.html">053404</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/054838.html">054838</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/054857.html">054857</a> 
-<a href="https://livejournal.micro.blog/2026/10/08/054900.html">054900</a> 

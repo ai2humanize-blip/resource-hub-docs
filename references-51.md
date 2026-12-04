@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
+<a href="https://jiurui9.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://jiurui9.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
+<a href="https://jiurui9.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
+<a href="https://jiurui9.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://jiurui9.com/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
+<a href="https://jiurui9.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://jiurui9.com/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
+<a href="https://jiurui9.com/how-to-be-a-smarter-news-reader-in-2026/">how to be a smarter news reader in 2026</a> 
 <a href="https://jiurui9.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
 <a href="https://jiurui9.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
 <a href="https://jiurui9.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-roundup-that-actually-helps-105-10/">guides reviews how tos a roundup that actually helps 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-digital-reading-roundup-105-10/">guides reviews how tos a smarter digital reading roundup 105</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-guide-to-online-reading-105-10/">guides reviews how tos a smarter guide to online reading 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-guide-to-online-research-105-10/">guides reviews how tos a smarter guide to online research 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-learning-resource-roundup-105-10/">guides reviews how tos a smarter learning resource roundup 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-learning-toolkit-105-10/">guides reviews how tos a smarter learning toolkit 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-online-research-toolkit-105-10/">guides reviews how tos a smarter online research toolkit 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-resource-roundup-105-10/">guides reviews how tos a smarter resource roundup 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-roundup-for-readers-105-10/">guides reviews how tos a smarter roundup for readers 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-browse-online-105-10/">guides reviews how tos a smarter way to browse online 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-learn-online-105-10/">guides reviews how tos a smarter way to learn online 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-read-online-105-10-2/">guides reviews how tos a smarter way to read online 105 10 2</a> 
