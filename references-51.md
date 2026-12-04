@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://jiurui9.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://jiurui9.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
+<a href="https://jiurui9.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
+<a href="https://jiurui9.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://jiurui9.com/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
+<a href="https://jiurui9.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
+<a href="https://jiurui9.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://jiurui9.com/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
 <a href="https://jiurui9.com/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
 <a href="https://jiurui9.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://jiurui9.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-roundup-for-smart-readers-105-10/">guides reviews how tos a practical roundup for smart readers</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-reader-s-map-of-the-useful-web-105-10-2/">guides reviews how tos a reader s map of the useful web 105 </a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-reader-s-map-of-the-useful-web-105-10/">guides reviews how tos a reader s map of the useful web 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-reader-s-map-of-the-web-105-10/">guides reviews how tos a reader s map of the web 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-reader-s-map-to-the-useful-web-105-10/">guides reviews how tos a reader s map to the useful web 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-reader-s-map-to-the-web-105-10/">guides reviews how tos a reader s map to the web 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-roundup-for-smarter-decisions-105-10/">guides reviews how tos a roundup for smarter decisions 105 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-roundup-of-practical-resources-105-10-2/">guides reviews how tos a roundup of practical resources 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-roundup-of-practical-resources-105-10/">guides reviews how tos a roundup of practical resources 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-roundup-that-actually-helps-105-10/">guides reviews how tos a roundup that actually helps 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-digital-reading-roundup-105-10/">guides reviews how tos a smarter digital reading roundup 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-guide-to-online-reading-105-10/">guides reviews how tos a smarter guide to online reading 105</a> 
