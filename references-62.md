@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-mastering-the-a-msrwm65h.web.app/">ls-mastering-the-a-msrwm65h.web.app</a> 
+<a href="https://ls-mastering-the-a-msrwycf8.firebaseapp.com/">ls-mastering-the-a-msrwycf8.firebaseapp.com</a> 
+<a href="https://ls-mastering-the-a-msrwycf8.web.app/">ls-mastering-the-a-msrwycf8.web.app</a> 
+<a href="https://ls-mastering-the-art-of-business-finance-a-mar-ms-imncw2y54a-uc.a.run.app">ls-mastering-the-art-of-business-finance-a-mar-ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mastering-the-art-of-effective-keyword-research-for.ai2hmnz-rhub.workers.dev/">ls-mastering-the-art-of-effective-keyword-research-for.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-mastering-the-art-of-home-coffee-brewing-a--ms-imncw2y54a-uc.a.run.app">ls-mastering-the-art-of-home-coffee-brewing-a--ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mastering-the-intersection-of-business-pers-ms-imncw2y54a-uc.a.run.app">ls-mastering-the-intersection-of-business-pers-ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mastering-the-intersection-of-business-personal-fin.ai2hmnz-rhub.workers.dev/">ls-mastering-the-intersection-of-business-personal-fin.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-mastering-time-management-strategies-for-a--ms-imncw2y54a-uc.a.run.app">ls-mastering-time-management-strategies-for-a--ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mastering-your-digital-life-top-apps-for-pr-ms-imncw2y54a-uc.a.run.app">ls-mastering-your-digital-life-top-apps-for-pr-ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-micannamarketing-muz147wc-imncw2y54a-uc.a.run.app">ls-micannamarketing-muz147wc-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-m6-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-m6-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-m7-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-m7-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-ma-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-ma-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-ml-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-ml-imncw2y54a-uc.a.run.app</a> 
@@ -695,11 +707,13 @@
 <a href="https://madeleine-dore.com/building-a-healthy-daily-reading-habit/">building a healthy daily reading habit</a> 
 <a href="https://madeleine-dore.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-50-resources-worth-bookmarking-107-5-2/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://madeleine-dore.com/business-finance-productivity-50-resources-worth-bookmarking-107-5-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-50-resources-worth-bookmarking-107-5/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-beginner-s-crypto-guide-107-10/">business finance productivity a beginner s crypto guide 107 </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-browser-games-roundup-107-10/">business finance productivity a browser games roundup 107 10</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-guide-to-reading-online-107-5/">business finance productivity a guide to reading online 107 </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-digital-guide-107-5/">business finance productivity a smarter digital guide 107 5</a> 
+<a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-online-guide-107-5-2/">business finance productivity a smarter online guide 107 5 2</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-online-guide-107-5/">business finance productivity a smarter online guide 107 5</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-reading-guide-107-5-2/">business finance productivity a smarter reading guide 107 5 </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-reading-guide-107-5/">business finance productivity a smarter reading guide 107 5</a> 
@@ -712,6 +726,7 @@
 <a href="https://madeleine-dore.com/business-finance-productivity-roundup-resources-for-2026-107-10/">business finance productivity roundup resources for 2026 107</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-safe-apps-wallets-security-107-10/">business finance productivity safe apps wallets security 107</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-the-2026-resource-roundup-107-10/">business finance productivity the 2026 resource roundup 107 </a> 
+<a href="https://madeleine-dore.com/business-finance-productivity-the-smart-online-reading-guide-107-5/">business finance productivity the smart online reading guide</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-the-smart-web-reader-s-guide-107-5/">business finance productivity the smart web reader s guide 1</a> 
 <a href="https://madeleine-dore.com/casual-puzzle-and-arcade-games-for-all-ages-2/">casual puzzle and arcade games for all ages 2</a> 
 <a href="https://madeleine-dore.com/casual-puzzle-and-arcade-games-for-all-ages/">casual puzzle and arcade games for all ages</a> 
@@ -787,18 +802,3 @@
 <a href="https://madeleine-dore.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
 <a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
-<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
-<a href="https://madeleine-dore.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
-<a href="https://madeleine-dore.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
-<a href="https://madeleine-dore.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-2/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3/">guides reviews how tos 50 resources worth bookmarking 107 3</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-2/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-3/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8/">guides reviews how tos 50 resources worth bookmarking 107 8</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-reader-s-guide-to-smart-research-107-8/">guides reviews how tos a reader s guide to smart research 10</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-way-to-read-online-107-8/">guides reviews how tos a smarter way to read online 107 8</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-news-reading-in-2026-107-8/">guides reviews how tos for smarter news reading in 2026 107 </a> 
-<a href="https://madeleine-dore.com/how-ai-driven-apps-are-transforming-our-daily-digital-experi/">how ai driven apps are transforming our daily digital experi</a> 
-<a href="https://madeleine-dore.com/how-ai-is-revolutionizing-news-reporting-and-consumption/">how ai is revolutionizing news reporting and consumption</a> 
-<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 

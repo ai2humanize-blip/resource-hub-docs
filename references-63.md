@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
+<a href="https://madeleine-dore.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
+<a href="https://madeleine-dore.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
+<a href="https://madeleine-dore.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-2/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3/">guides reviews how tos 50 resources worth bookmarking 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-2/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-3/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8/">guides reviews how tos 50 resources worth bookmarking 107 8</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-reader-s-guide-to-smart-research-107-8/">guides reviews how tos a reader s guide to smart research 10</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-way-to-read-online-107-8/">guides reviews how tos a smarter way to read online 107 8</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-news-reading-in-2026-107-8/">guides reviews how tos for smarter news reading in 2026 107 </a> 
+<a href="https://madeleine-dore.com/how-ai-driven-apps-are-transforming-our-daily-digital-experi/">how ai driven apps are transforming our daily digital experi</a> 
+<a href="https://madeleine-dore.com/how-ai-is-revolutionizing-news-reporting-and-consumption/">how ai is revolutionizing news reporting and consumption</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-3/">how ai powered apps are transforming daily life and work 3</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-4/">how ai powered apps are transforming daily life and work 4</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
@@ -628,11 +643,14 @@
 <a href="https://marketingslave.com/unpacking-the-latest-news-in-depth-analysis-and-expert-insig/">unpacking the latest news in depth analysis and expert insig</a> 
 <a href="https://marketingslave.com/unpacking-the-latest-trends-in-news-consumption-a-deep-dive/">unpacking the latest trends in news consumption a deep dive</a> 
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-2/">web tech content 50 resources worth bookmarking 108 6 2</a> 
+<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-3/">web tech content 50 resources worth bookmarking 108 6 3</a> 
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6/">web tech content 50 resources worth bookmarking 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-research-108-6/">web tech content a practical guide to online research 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-online-108-6/">web tech content a practical guide to reading online 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-smarter-108-6-2/">web tech content a practical guide to reading smarter 108 6 </a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-smarter-108-6/">web tech content a practical guide to reading smarter 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-researching-online-108-6/">web tech content a practical guide to researching online 108</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-smarter-browsing-108-6/">web tech content a practical guide to smarter browsing 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-crypto-and-news-108-6/">web tech content a smarter guide to crypto and news 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-news-guides-research-108-6/">web tech content a smarter guide to news guides research 108</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6-2/">web tech content a smarter guide to online research 108 6 2</a> 
@@ -784,21 +802,3 @@
 <a href="https://marlonwayansnetworth.com/how-ai-is-revolutionizing-news-reporting-current-trends-and/">how ai is revolutionizing news reporting current trends and</a> 
 <a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-revolutionizing-daily-life-and-work/">how ai powered apps are revolutionizing daily life and work</a> 
 <a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-transforming-everyday-life/">how ai powered apps are transforming everyday life</a> 
-<a href="https://marlonwayansnetworth.com/how-baby-name-popularity-shifts-over-time/">how baby name popularity shifts over time</a> 
-<a href="https://marlonwayansnetworth.com/how-blockchain-actually-works-in-plain-terms/">how blockchain actually works in plain terms</a> 
-<a href="https://marlonwayansnetworth.com/how-crypto-cashback-and-rewards-cards-actually-work/">how crypto cashback and rewards cards actually work</a> 
-<a href="https://marlonwayansnetworth.com/how-technology-and-apps-are-transforming-daily-life-in-the-d/">how technology and apps are transforming daily life in the d</a> 
-<a href="https://marlonwayansnetworth.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-and-why-it-matters-2/">how to avoid misinformation and hype and why it matters 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
-<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
-<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide-2/">how to compare sources on the same story a quick guide 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
