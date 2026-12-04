@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
+<a href="https://jiurui9.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://jiurui9.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
+<a href="https://jiurui9.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
+<a href="https://jiurui9.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://jiurui9.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://jiurui9.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
+<a href="https://jiurui9.com/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
+<a href="https://jiurui9.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
 <a href="https://jiurui9.com/how-to-find-balanced-coverage-of-a-topic-a-quick-guide/">how to find balanced coverage of a topic a quick guide</a> 
 <a href="https://jiurui9.com/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
 <a href="https://jiurui9.com/how-to-find-clear-no-nonsense-how-to-articles-online/">how to find clear no nonsense how to articles online</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-browse-online-105-10/">guides reviews how tos a smarter way to browse online 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-learn-online-105-10/">guides reviews how tos a smarter way to learn online 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-read-online-105-10-2/">guides reviews how tos a smarter way to read online 105 10 2</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-read-online-105-10/">guides reviews how tos a smarter way to read online 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-research-105-10/">guides reviews how tos a smarter way to research 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-research-online-105-10-2/">guides reviews how tos a smarter way to research online 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-smarter-way-to-research-online-105-10/">guides reviews how tos a smarter way to research online 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-an-online-learning-roundup-105-10/">guides reviews how tos an online learning roundup 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-apk-safety-and-aavot-updates-105-10/">guides reviews how tos apk safety and aavot updates 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-comprendre-et-jouer-au-turf-105-10/">guides reviews how tos comprendre et jouer au turf 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-cplemaire-racing-666game-105-10/">guides reviews how tos cplemaire racing 666game 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-find-better-information-online-105-10/">guides reviews how tos find better information online 105 10</a> 

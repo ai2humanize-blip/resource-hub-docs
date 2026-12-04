@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-ai-is-transforming-the-global-economy-current-trends-and/">how ai is transforming the global economy current trends and</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations-the-basic/">how to evaluate online reviews and recommendations the basic</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
@@ -790,15 +802,3 @@
 <a href="https://ls-mastering-perso-mss3skjd.web.app/">ls-mastering-perso-mss3skjd.web.app</a> 
 <a href="https://ls-mastering-personal-finance-a-business-msspbfrt.wasmer.app/">ls-mastering-personal-finance-a-business-msspbfrt.wasmer.app</a> 
 <a href="https://ls-mastering-personal-finance-a-strategic-appr-mb-imncw2y54a-uc.a.run.app">ls-mastering-personal-finance-a-strategic-appr-mb-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mastering-personal-finance-a-strategic-appr-ms-imncw2y54a-uc.a.run.app">ls-mastering-personal-finance-a-strategic-appr-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mastering-personal-finance-a-strategic-approach-to-.ai2hmnz-rhub.workers.dev/">ls-mastering-personal-finance-a-strategic-approach-to-.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-mastering-personal-finance-and-marketing-for-small-.ai2hmnz-rhub.workers.dev/">ls-mastering-personal-finance-and-marketing-for-small-.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-mastering-the-a-msrlh6xs.firebaseapp.com/">ls-mastering-the-a-msrlh6xs.firebaseapp.com</a> 
-<a href="https://ls-mastering-the-a-msrlh6xs.web.app/">ls-mastering-the-a-msrlh6xs.web.app</a> 
-<a href="https://ls-mastering-the-a-msrsgg7z.firebaseapp.com/">ls-mastering-the-a-msrsgg7z.firebaseapp.com</a> 
-<a href="https://ls-mastering-the-a-msrsgg7z.web.app/">ls-mastering-the-a-msrsgg7z.web.app</a> 
-<a href="https://ls-mastering-the-a-msrvmtrz.firebaseapp.com/">ls-mastering-the-a-msrvmtrz.firebaseapp.com</a> 
-<a href="https://ls-mastering-the-a-msrvmtrz.web.app/">ls-mastering-the-a-msrvmtrz.web.app</a> 
-<a href="https://ls-mastering-the-a-msrw8xu0.firebaseapp.com/">ls-mastering-the-a-msrw8xu0.firebaseapp.com</a> 
-<a href="https://ls-mastering-the-a-msrw8xu0.web.app/">ls-mastering-the-a-msrw8xu0.web.app</a> 
-<a href="https://ls-mastering-the-a-msrwm65h.firebaseapp.com/">ls-mastering-the-a-msrwm65h.firebaseapp.com</a> 

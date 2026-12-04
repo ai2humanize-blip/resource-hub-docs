@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://madeleine-dore.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://madeleine-dore.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-2/">getting how to get the most out of online guides right 2</a> 
+<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-3/">getting how to get the most out of online guides right 3</a> 
+<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://madeleine-dore.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right-2/">getting how to tell if a website is trustworthy right 2</a> 
+<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
 <a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://madeleine-dore.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
 <a href="https://madeleine-dore.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
@@ -645,7 +660,9 @@
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-2/">web tech content 50 resources worth bookmarking 108 6 2</a> 
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-3/">web tech content 50 resources worth bookmarking 108 6 3</a> 
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6/">web tech content 50 resources worth bookmarking 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-reading-108-6/">web tech content a practical guide to online reading 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-research-108-6/">web tech content a practical guide to online research 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-online-108-6-2/">web tech content a practical guide to reading online 108 6 2</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-online-108-6/">web tech content a practical guide to reading online 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-smarter-108-6-2/">web tech content a practical guide to reading smarter 108 6 </a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-smarter-108-6/">web tech content a practical guide to reading smarter 108 6</a> 
@@ -654,6 +671,7 @@
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-crypto-and-news-108-6/">web tech content a smarter guide to crypto and news 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-news-guides-research-108-6/">web tech content a smarter guide to news guides research 108</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6-2/">web tech content a smarter guide to online research 108 6 2</a> 
+<a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6-3/">web tech content a smarter guide to online research 108 6 3</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6/">web tech content a smarter guide to online research 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-reading-online-108-6/">web tech content a smarter guide to reading online 108 6</a> 
 <a href="https://marketingslave.com/what-makes-a-website-easy-and-pleasant-to-read/">what makes a website easy and pleasant to read</a> 
@@ -784,21 +802,3 @@
 <a href="https://marlonwayansnetworth.com/exploring-essential-digital-tools-online-resources-for-moder-109-9/">exploring essential digital tools online resources for moder</a> 
 <a href="https://marlonwayansnetworth.com/exploring-the-best-in-web-tech-content-a-comprehensive-round-109-10/">exploring the best in web tech content a comprehensive round</a> 
 <a href="https://marlonwayansnetworth.com/exploring-the-digital-frontier-web-tech-content-insights-109-10/">exploring the digital frontier web tech content insights 109</a> 
-<a href="https://marlonwayansnetworth.com/exploring-the-intersection-of-business-finance-and-productiv-109-3/">exploring the intersection of business finance and productiv</a> 
-<a href="https://marlonwayansnetworth.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-109-10/">exploring the intersection of web tech and content a compreh</a> 
-<a href="https://marlonwayansnetworth.com/exploring-the-intersection-of-web-tech-and-content-in-the-mo-109-10/">exploring the intersection of web tech and content in the mo</a> 
-<a href="https://marlonwayansnetworth.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
-<a href="https://marlonwayansnetworth.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://marlonwayansnetworth.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://marlonwayansnetworth.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
-<a href="https://marlonwayansnetworth.com/getting-how-to-use-the-web-to-learn-a-new-skill-right-2/">getting how to use the web to learn a new skill right 2</a> 
-<a href="https://marlonwayansnetworth.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
-<a href="https://marlonwayansnetworth.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://marlonwayansnetworth.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
-<a href="https://marlonwayansnetworth.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
-<a href="https://marlonwayansnetworth.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-navigating-online-casinos-and-crypto-109-1/">guides reviews how tos navigating online casinos and crypto </a> 
-<a href="https://marlonwayansnetworth.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-is-revolutionizing-news-reporting-current-trends-and/">how ai is revolutionizing news reporting current trends and</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-revolutionizing-daily-life-and-work/">how ai powered apps are revolutionizing daily life and work</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 

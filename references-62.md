@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-mastering-personal-finance-a-strategic-appr-ms-imncw2y54a-uc.a.run.app">ls-mastering-personal-finance-a-strategic-appr-ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-mastering-personal-finance-a-strategic-approach-to-.ai2hmnz-rhub.workers.dev/">ls-mastering-personal-finance-a-strategic-approach-to-.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-mastering-personal-finance-and-marketing-for-small-.ai2hmnz-rhub.workers.dev/">ls-mastering-personal-finance-and-marketing-for-small-.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-mastering-the-a-msrlh6xs.firebaseapp.com/">ls-mastering-the-a-msrlh6xs.firebaseapp.com</a> 
+<a href="https://ls-mastering-the-a-msrlh6xs.web.app/">ls-mastering-the-a-msrlh6xs.web.app</a> 
+<a href="https://ls-mastering-the-a-msrsgg7z.firebaseapp.com/">ls-mastering-the-a-msrsgg7z.firebaseapp.com</a> 
+<a href="https://ls-mastering-the-a-msrsgg7z.web.app/">ls-mastering-the-a-msrsgg7z.web.app</a> 
+<a href="https://ls-mastering-the-a-msrvmtrz.firebaseapp.com/">ls-mastering-the-a-msrvmtrz.firebaseapp.com</a> 
+<a href="https://ls-mastering-the-a-msrvmtrz.web.app/">ls-mastering-the-a-msrvmtrz.web.app</a> 
+<a href="https://ls-mastering-the-a-msrw8xu0.firebaseapp.com/">ls-mastering-the-a-msrw8xu0.firebaseapp.com</a> 
+<a href="https://ls-mastering-the-a-msrw8xu0.web.app/">ls-mastering-the-a-msrw8xu0.web.app</a> 
+<a href="https://ls-mastering-the-a-msrwm65h.firebaseapp.com/">ls-mastering-the-a-msrwm65h.firebaseapp.com</a> 
 <a href="https://ls-mastering-the-a-msrwm65h.web.app/">ls-mastering-the-a-msrwm65h.web.app</a> 
 <a href="https://ls-mastering-the-a-msrwycf8.firebaseapp.com/">ls-mastering-the-a-msrwycf8.firebaseapp.com</a> 
 <a href="https://ls-mastering-the-a-msrwycf8.web.app/">ls-mastering-the-a-msrwycf8.web.app</a> 
@@ -710,6 +722,7 @@
 <a href="https://madeleine-dore.com/business-finance-productivity-50-resources-worth-bookmarking-107-5-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-50-resources-worth-bookmarking-107-5/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-beginner-s-crypto-guide-107-10/">business finance productivity a beginner s crypto guide 107 </a> 
+<a href="https://madeleine-dore.com/business-finance-productivity-a-better-online-reading-guide-107-5/">business finance productivity a better online reading guide </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-browser-games-roundup-107-10/">business finance productivity a browser games roundup 107 10</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-guide-to-reading-online-107-5/">business finance productivity a guide to reading online 107 </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-a-smarter-digital-guide-107-5/">business finance productivity a smarter digital guide 107 5</a> 
@@ -725,6 +738,7 @@
 <a href="https://madeleine-dore.com/business-finance-productivity-read-online-sources-smarter-107-5/">business finance productivity read online sources smarter 10</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-roundup-resources-for-2026-107-10/">business finance productivity roundup resources for 2026 107</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-safe-apps-wallets-security-107-10/">business finance productivity safe apps wallets security 107</a> 
+<a href="https://madeleine-dore.com/business-finance-productivity-smarter-online-research-107-5/">business finance productivity smarter online research 107 5</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-the-2026-resource-roundup-107-10/">business finance productivity the 2026 resource roundup 107 </a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-the-smart-online-reading-guide-107-5/">business finance productivity the smart online reading guide</a> 
 <a href="https://madeleine-dore.com/business-finance-productivity-the-smart-web-reader-s-guide-107-5/">business finance productivity the smart web reader s guide 1</a> 
@@ -763,6 +777,7 @@
 <a href="https://madeleine-dore.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-beginne-107-7/">demystifying cryptocurrency bitcoin and blockchain a beginne</a> 
 <a href="https://madeleine-dore.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-compreh-107-7/">demystifying cryptocurrency bitcoin and blockchain a compreh</a> 
 <a href="https://madeleine-dore.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-fresh-g-107-7/">demystifying cryptocurrency bitcoin and blockchain a fresh g</a> 
+<a href="https://madeleine-dore.com/digital-literacy-read-smarter-for-business-productivity-107-5/">digital literacy read smarter for business productivity 107 </a> 
 <a href="https://madeleine-dore.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
@@ -787,18 +802,3 @@
 <a href="https://madeleine-dore.com/exploring-the-intersection-of-business-finance-productivity-107-10/">exploring the intersection of business finance productivity </a> 
 <a href="https://madeleine-dore.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
 <a href="https://madeleine-dore.com/exploring-the-world-of-guides-reviews-how-tos-from-coffee-to-107-8/">exploring the world of guides reviews how tos from coffee to</a> 
-<a href="https://madeleine-dore.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
-<a href="https://madeleine-dore.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-2/">getting how to get the most out of online guides right 2</a> 
-<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-3/">getting how to get the most out of online guides right 3</a> 
-<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
-<a href="https://madeleine-dore.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right-2/">getting how to tell if a website is trustworthy right 2</a> 
-<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
-<a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
