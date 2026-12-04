@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://host.io/cryptocardscout.com">cryptocardscout.com</a> 
+<a href="https://host.io/cryptocirclex.com">cryptocirclex.com</a> 
+<a href="https://host.io/cryptocomman.com">cryptocomman.com</a> 
 <a href="https://host.io/cryptocurrencyminers.net">cryptocurrencyminers.net</a> 
 <a href="https://host.io/cryptonews.co.bz">cryptonews.co.bz</a> 
 <a href="https://host.io/cryptonewsus.com">cryptonewsus.com</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-discord-cache-vine-and-apis-102-8/">guides reviews how tos discord cache vine and apis 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-discord-spotify-iphone-vine-102-8/">guides reviews how tos discord spotify iphone vine 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-economia-facts-privacy-explained-102-8/">guides reviews how tos economia facts privacy explained 102 </a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-essential-tools-and-crypto-roundup-102-8/">guides reviews how tos essential tools and crypto roundup 10</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-fix-phone-speaker-problems-102-8/">guides reviews how tos fix phone speaker problems 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-for-ai-art-decor-and-betting-102-8/">guides reviews how tos for ai art decor and betting 102 8</a> 

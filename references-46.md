@@ -760,6 +760,7 @@
 <a href="https://homaryreviews.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://homaryreviews.com/building-a-healthy-daily-reading-habit/">building a healthy daily reading habit</a> 
 <a href="https://homaryreviews.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6-3/">business finance productivity 50 resources worth bookmarking</a> 
@@ -769,6 +770,8 @@
 <a href="https://homaryreviews.com/business-finance-productivity-a-practical-roundup-101-1/">business finance productivity a practical roundup 101 1</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-decision-guide-101-6/">business finance productivity a smarter decision guide 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-guide-to-news-101-6/">business finance productivity a smarter guide to news 101 6</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-a-smarter-online-guide-101-1/">business finance productivity a smarter online guide 101 1</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-a-smarter-online-reading-guide-101-1/">business finance productivity a smarter online reading guide</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-reading-guide-101-6/">business finance productivity a smarter reading guide 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-better-online-research-101-1/">business finance productivity better online research 101 1</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-how-to-read-online-smarter-101-1/">business finance productivity how to read online smarter 101</a> 
@@ -799,6 +802,3 @@
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-13/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-14/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-15/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-16/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-17/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-18/">digital tools online resources 50 resources worth bookmarkin</a> 

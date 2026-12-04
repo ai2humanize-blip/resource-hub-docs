@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/the-basics-of-staying-safe-while-browsing-explained-simply/">the basics of staying safe while browsing explained simply</a> 
+<a href="https://jiurui9.com/the-crypto-terms-every-beginner-should-learn-first/">the crypto terms every beginner should learn first</a> 
+<a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-a-pr/">the difference between skimming and deep reading online a pr</a> 
+<a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-a-qu/">the difference between skimming and deep reading online a qu</a> 
+<a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-expl/">the difference between skimming and deep reading online expl</a> 
+<a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-the-2/">the difference between skimming and deep reading online the </a> 
+<a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
+<a href="https://jiurui9.com/the-value-of-slow-careful-reading-explained-simply/">the value of slow careful reading explained simply</a> 
+<a href="https://jiurui9.com/understanding-digital-literacy-a-practical-guide/">understanding digital literacy a practical guide</a> 
 <a href="https://jiurui9.com/understanding-digital-literacy-the-basics/">understanding digital literacy the basics</a> 
 <a href="https://jiurui9.com/understanding-how-search-engines-rank-pages-explained-simply/">understanding how search engines rank pages explained simply</a> 
 <a href="https://jiurui9.com/web3-and-blockchain-policy-what-everyday-investors-should-kn/">web3 and blockchain policy what everyday investors should kn</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-decisions-105-10/">guides reviews how tos for safer smarter decisions 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-online-decisions-105-10/">guides reviews how tos for safer smarter online decisions 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-online-reading-105-10/">guides reviews how tos for safer smarter online reading 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-secure-services-and-better-design-105-10/">guides reviews how tos for secure services and better design</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-career-choices-105-10/">guides reviews how tos for smarter career choices 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-everyday-decisions-105-10/">guides reviews how tos for smarter everyday decisions 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-internet-learning-105-10/">guides reviews how tos for smarter internet learning 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-internet-reading-105-10/">guides reviews how tos for smarter internet reading 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-news-and-public-life-105-10/">guides reviews how tos for smarter news and public life 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-online-decisions-105-10-2/">guides reviews how tos for smarter online decisions 105 10 2</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-online-decisions-105-10-3/">guides reviews how tos for smarter online decisions 105 10 3</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-smarter-online-decisions-105-10/">guides reviews how tos for smarter online decisions 105 10</a> 
