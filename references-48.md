@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://host.io/crunchbanglinux.org">crunchbanglinux.org</a> 
+<a href="https://host.io/crypto-house.net">crypto house.net</a> 
+<a href="https://host.io/cryptocardhub.com">cryptocardhub.com</a> 
 <a href="https://host.io/cryptocardscout.com">cryptocardscout.com</a> 
 <a href="https://host.io/cryptocirclex.com">cryptocirclex.com</a> 
 <a href="https://host.io/cryptocomman.com">cryptocomman.com</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-crypto-cards-coretax-urus-id-102-8/">guides reviews how tos crypto cards coretax urus id 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-crypto-signals-and-fund-review-102-8/">guides reviews how tos crypto signals and fund review 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-daily-aqi-for-four-indian-cities-102-8/">guides reviews how tos daily aqi for four indian cities 102 </a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-discord-cache-vine-and-apis-102-8/">guides reviews how tos discord cache vine and apis 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-discord-spotify-iphone-vine-102-8/">guides reviews how tos discord spotify iphone vine 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-economia-facts-privacy-explained-102-8/">guides reviews how tos economia facts privacy explained 102 </a> 

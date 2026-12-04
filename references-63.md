@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-3/">how ai powered apps are transforming daily life and work 3</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-4/">how ai powered apps are transforming daily life and work 4</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-our-daily-digital-inter/">how ai powered apps are transforming our daily digital inter</a> 
+<a href="https://madeleine-dore.com/how-popular-baby-names-change-over-the-decades-explained-sim/">how popular baby names change over the decades explained sim</a> 
+<a href="https://madeleine-dore.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://madeleine-dore.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matters/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl-2/">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
+<a href="https://madeleine-dore.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-practical-guide/">how to compare sources on the same story a practical guide</a> 
 <a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
@@ -616,8 +631,11 @@
 <a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6/">web tech content 50 resources worth bookmarking 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-research-108-6/">web tech content a practical guide to online research 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-online-108-6/">web tech content a practical guide to reading online 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-reading-smarter-108-6/">web tech content a practical guide to reading smarter 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-researching-online-108-6/">web tech content a practical guide to researching online 108</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-crypto-and-news-108-6/">web tech content a smarter guide to crypto and news 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-news-guides-research-108-6/">web tech content a smarter guide to news guides research 108</a> 
+<a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6-2/">web tech content a smarter guide to online research 108 6 2</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-online-research-108-6/">web tech content a smarter guide to online research 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-reading-online-108-6/">web tech content a smarter guide to reading online 108 6</a> 
 <a href="https://marketingslave.com/what-makes-a-website-easy-and-pleasant-to-read/">what makes a website easy and pleasant to read</a> 
@@ -784,21 +802,3 @@
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
 <a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
 <a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guide/">how to fact check something in five minutes a practical guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-balanced-coverage-of-a-topic-2/">how to find balanced coverage of a topic 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-explained-simply/">how to find reliable how to guides explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://marlonwayansnetworth.com/how-to-get-the-most-out-of-online-guides-a-practical-guide/">how to get the most out of online guides a practical guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-keep-an-older-laptop-running-smoothly-for-longer/">how to keep an older laptop running smoothly for longer</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-the-basics/">how to organize the information you find online the basics</a> 

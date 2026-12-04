@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/is-there-an-official-aavot-app-to-download-yet/">is there an official aavot app to download yet</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/mastering-personal-finance-for-business-growth-a-marketing-p/">mastering personal finance for business growth a marketing p</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/navigating-the-future-cryptocurrency-bitcoin-and-blockchain/">navigating the future cryptocurrency bitcoin and blockchain</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/programmes-et-types-de-paris-pmu-bien-s-y-retrouver/">programmes et types de paris pmu bien s y retrouver</a> 
+<a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/recognizing-credible-experts-online-a-practical-guide/">recognizing credible experts online a practical guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 
 <a href="https://ls-discover-the-be-msrom6eg.firebaseapp.com/simple-habits-of-a-smart-internet-reader-the-basics/">simple habits of a smart internet reader the basics</a> 
@@ -790,15 +802,3 @@
 <a href="https://ls-mastering-your-digital-life-top-apps-for-pr-ms-imncw2y54a-uc.a.run.app">ls-mastering-your-digital-life-top-apps-for-pr-ms-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-micannamarketing-muz147wc-imncw2y54a-uc.a.run.app">ls-micannamarketing-muz147wc-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-m6-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-m6-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-m7-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-m7-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-ma-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-ma-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-ml-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-ml-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-mu-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-mu-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-mount-airy-casino-resort-luxury-gaming-hote-mz-imncw2y54a-uc.a.run.app">ls-mount-airy-casino-resort-luxury-gaming-hote-mz-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxiatjq-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxiatjq-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxib4uf-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxib4uf-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxibox9-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxibox9-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxicphc-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxicphc-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxicxwn-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxicxwn-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-names-that-mean-sky-muxidmsc-imncw2y54a-uc.a.run.app">ls-names-that-mean-sky-muxidmsc-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-navigating-career-changes-strategies-for-a-smooth-t.ai2hmnz-rhub.workers.dev/">ls-navigating-career-changes-strategies-for-a-smooth-t.ai2hmnz-rhub.workers.dev</a> 

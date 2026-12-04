@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
+<a href="https://jiurui9.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
+<a href="https://jiurui9.com/is-there-an-official-aavot-app-to-download-yet/">is there an official aavot app to download yet</a> 
+<a href="https://jiurui9.com/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
+<a href="https://jiurui9.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
+<a href="https://jiurui9.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
+<a href="https://jiurui9.com/recognizing-credible-experts-online-a-quick-guide/">recognizing credible experts online a quick guide</a> 
+<a href="https://jiurui9.com/recognizing-credible-experts-online-explained-simply/">recognizing credible experts online explained simply</a> 
+<a href="https://jiurui9.com/simple-habits-of-a-smart-internet-reader-the-basics/">simple habits of a smart internet reader the basics</a> 
 <a href="https://jiurui9.com/the-basics-of-staying-safe-while-browsing-explained-simply/">the basics of staying safe while browsing explained simply</a> 
 <a href="https://jiurui9.com/the-crypto-terms-every-beginner-should-learn-first/">the crypto terms every beginner should learn first</a> 
 <a href="https://jiurui9.com/the-difference-between-skimming-and-deep-reading-online-a-pr/">the difference between skimming and deep reading online a pr</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-confident-online-learning-105-10/">guides reviews how tos for confident online learning 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-daily-namaz-and-hijri-dates-105-5-2/">guides reviews how tos for daily namaz and hijri dates 105 5</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-for-daily-namaz-and-hijri-dates-105-5/">guides reviews how tos for daily namaz and hijri dates 105 5</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-digital-life-news-music-105-10/">guides reviews how tos for digital life news music 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-genuine-cheap-flight-deals-105-10/">guides reviews how tos for genuine cheap flight deals 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-government-services-105-10/">guides reviews how tos for government services 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-learning-work-and-tech-105-10/">guides reviews how tos for learning work and tech 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-racing-and-flight-choices-105-10/">guides reviews how tos for racing and flight choices 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-reading-design-and-blockchain-105-10/">guides reviews how tos for reading design and blockchain 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-decisions-105-10/">guides reviews how tos for safer smarter decisions 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-online-decisions-105-10/">guides reviews how tos for safer smarter online decisions 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-for-safer-smarter-online-reading-105-10/">guides reviews how tos for safer smarter online reading 105 </a> 

@@ -766,8 +766,11 @@
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-better-online-research-guide-101-6/">business finance productivity a better online research guide</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-a-practical-market-roundup-101-1/">business finance productivity a practical market roundup 101</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-practical-online-playbook-101-6/">business finance productivity a practical online playbook 10</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-a-practical-reader-roundup-101-1/">business finance productivity a practical reader roundup 101</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-practical-roundup-101-1/">business finance productivity a practical roundup 101 1</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-a-practical-topic-roundup-101-1/">business finance productivity a practical topic roundup 101 </a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-decision-guide-101-6/">business finance productivity a smarter decision guide 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-guide-to-news-101-6/">business finance productivity a smarter guide to news 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-online-guide-101-1/">business finance productivity a smarter online guide 101 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-12/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-13/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-14/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-15/">digital tools online resources 50 resources worth bookmarkin</a> 
