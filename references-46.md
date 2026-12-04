@@ -354,6 +354,7 @@
 <a href="https://hedaroibergroup.com/marketing-seo-growth-the-smart-online-research-guide-100-6/">marketing seo growth the smart online research guide 100 6</a> 
 <a href="https://hedaroibergroup.com/marketing-seo-growth-the-smart-online-research-playbook-100-6/">marketing seo growth the smart online research playbook 100 </a> 
 <a href="https://hedaroibergroup.com/marketing-seo-growth-token-times-and-football-insights-100-6/">marketing seo growth token times and football insights 100 6</a> 
+<a href="https://hedaroibergroup.com/marketing-seo-growth-turning-search-queries-into-results-100-1/">marketing seo growth turning search queries into results 100</a> 
 <a href="https://hedaroibergroup.com/master-guides-reviews-how-tos-your-ultimate-resource-for-lea-100-10/">master guides reviews how tos your ultimate resource for lea</a> 
 <a href="https://hedaroibergroup.com/master-marketing-seo-growth-your-guide-to-online-success-100-1/">master marketing seo growth your guide to online success 100</a> 
 <a href="https://hedaroibergroup.com/master-smart-reading-guides-reviews-how-tos-for-savvy-intern-100-10/">master smart reading guides reviews how tos for savvy intern</a> 
@@ -767,6 +768,8 @@
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-decision-guide-101-6/">business finance productivity a smarter decision guide 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-guide-to-news-101-6/">business finance productivity a smarter guide to news 101 6</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-a-smarter-reading-guide-101-6/">business finance productivity a smarter reading guide 101 6</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-better-online-research-101-1/">business finance productivity better online research 101 1</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-how-to-read-online-smarter-101-1/">business finance productivity how to read online smarter 101</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-navigating-modern-tools-and-tr-101-1/">business finance productivity navigating modern tools and tr</a> 
 <a href="https://homaryreviews.com/casual-puzzle-and-arcade-games-for-all-ages-2/">casual puzzle and arcade games for all ages 2</a> 
 <a href="https://homaryreviews.com/casual-puzzle-and-arcade-games-for-all-ages/">casual puzzle and arcade games for all ages</a> 
@@ -799,6 +802,3 @@
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-19/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-20/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-21/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-22/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://homaryreviews.com/digital-tools-online-resources-50-resources-worth-bookmarkin-101-7-23/">digital tools online resources 50 resources worth bookmarkin</a> 
