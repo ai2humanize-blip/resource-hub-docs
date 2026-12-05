@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://madeleine-dore.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
+<a href="https://madeleine-dore.com/a-practical-guide-to-seasonal-style-transitions/">a practical guide to seasonal style transitions</a> 
+<a href="https://madeleine-dore.com/a-practical-guide-to-understanding-off-page-seo/">a practical guide to understanding off page seo</a> 
+<a href="https://madeleine-dore.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://madeleine-dore.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://madeleine-dore.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://madeleine-dore.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
+<a href="https://madeleine-dore.com/a-simple-framework-for-researching-any-topic-online-the-basi-2/">a simple framework for researching any topic online the basi</a> 
+<a href="https://madeleine-dore.com/a-simple-framework-for-researching-any-topic-online-the-basi-3/">a simple framework for researching any topic online the basi</a> 
 <a href="https://madeleine-dore.com/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
 <a href="https://madeleine-dore.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
 <a href="https://madeleine-dore.com/an-overview-of-the-uk-electronic-travel-authorisation-eta/">an overview of the uk electronic travel authorisation eta</a> 
@@ -209,6 +218,7 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-guide-to-better-online-research-107-4/">marketing seo growth a guide to better online research 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-guide-to-trusted-online-research-107-4/">marketing seo growth a guide to trusted online research 107 </a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-2026-resource-roundup-107-9/">marketing seo growth a practical 2026 resource roundup 107 9</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-guide-to-better-content-107-4/">marketing seo growth a practical guide to better content 107</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-guide-to-better-decisions-107-4/">marketing seo growth a practical guide to better decisions 1</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-guide-to-better-research-107-4/">marketing seo growth a practical guide to better research 10</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-guide-to-online-learning-107-4/">marketing seo growth a practical guide to online learning 10</a> 
@@ -218,10 +228,12 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-resource-roundup-107-9/">marketing seo growth a practical resource roundup 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practitioner-s-guide-to-thinking-clea-107-4/">marketing seo growth a practitioner s guide to thinking clea</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-smarter-online-research-guide-107-4/">marketing seo growth a smarter online research guide 107 4</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-a-trustworthy-content-playbook-107-4/">marketing seo growth a trustworthy content playbook 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-essential-online-reading-skills-107-4/">marketing seo growth essential online reading skills 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-independent-resources-to-bookmark-107-9/">marketing seo growth independent resources to bookmark 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-independent-resources-to-explore-107-9/">marketing seo growth independent resources to explore 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-le-guide-turf-pour-bien-commencer-107-9/">marketing seo growth le guide turf pour bien commencer 107 9</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-the-guide-to-smarter-online-research-107-4/">marketing seo growth the guide to smarter online research 10</a> 
 <a href="https://madeleine-dore.com/master-the-art-of-online-growth-guides-reviews-and-how-tos-f-107-8/">master the art of online growth guides reviews and how tos f</a> 
 <a href="https://madeleine-dore.com/mastering-business-and-personal-finance-a-marketing-centric/">mastering business and personal finance a marketing centric</a> 
 <a href="https://madeleine-dore.com/mastering-business-finance-and-productivity-with-the-digital-107-10/">mastering business finance and productivity with the digital</a> 
@@ -531,13 +543,16 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-5/">digital tools online resources a practical roundup 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-for-reade-108-10/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-learning-guide-108-5/">digital tools online resources a smarter learning guide 108 </a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-reading-guide-108-5-2/">digital tools online resources a smarter reading guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-reading-guide-108-5/">digital tools online resources a smarter reading guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-way-to-learn-108-5/">digital tools online resources a smarter way to learn 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-crypto-bitcoin-casino-guides-108-10/">digital tools online resources crypto bitcoin casino guides </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-news-habits-108-10/">digital tools online resources for better news habits 108 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-reading-108-5/">digital tools online resources for better online reading 108</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-reading-108-5/">digital tools online resources for smarter news reading 108 </a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-reading-108-5/">digital tools online resources for smarter reading 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-research-108-5/">digital tools online resources for smarter research 108 5</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-how-to-research-smarter-108-5/">digital tools online resources how to research smarter 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-read-verify-learn-108-5/">digital tools online resources read verify learn 108 5</a> 
 <a href="https://marketingslave.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
 <a href="https://marketingslave.com/discover-the-art-of-mindful-eating-transform-your-relationsh/">discover the art of mindful eating transform your relationsh</a> 
@@ -787,18 +802,3 @@
 <a href="https://marketingslave.com/unleashing-the-ultimate-event-planning-guide-creative-ideas-108-9/">unleashing the ultimate event planning guide creative ideas </a> 
 <a href="https://marketingslave.com/unlocking-creativity-how-ai-powered-apps-are-revolutionizing/">unlocking creativity how ai powered apps are revolutionizing</a> 
 <a href="https://marketingslave.com/unlocking-growth-mastering-marketing-seo-and-beyond-108-8/">unlocking growth mastering marketing seo and beyond 108 8</a> 
-<a href="https://marketingslave.com/unlocking-the-future-how-ai-driven-apps-are-transforming-our/">unlocking the future how ai driven apps are transforming our</a> 
-<a href="https://marketingslave.com/unlocking-the-power-of-social-media-for-small-business-growt/">unlocking the power of social media for small business growt</a> 
-<a href="https://marketingslave.com/unpacking-the-latest-news-cycle-expert-analysis-and-emerging/">unpacking the latest news cycle expert analysis and emerging</a> 
-<a href="https://marketingslave.com/unpacking-the-latest-news-in-depth-analysis-and-expert-insig/">unpacking the latest news in depth analysis and expert insig</a> 
-<a href="https://marketingslave.com/unpacking-the-latest-trends-in-news-consumption-a-deep-dive/">unpacking the latest trends in news consumption a deep dive</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-2/">web tech content 50 resources worth bookmarking 108 6 2</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-3/">web tech content 50 resources worth bookmarking 108 6 3</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-4/">web tech content 50 resources worth bookmarking 108 6 4</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-5/">web tech content 50 resources worth bookmarking 108 6 5</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-6/">web tech content 50 resources worth bookmarking 108 6 6</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6-7/">web tech content 50 resources worth bookmarking 108 6 7</a> 
-<a href="https://marketingslave.com/web-tech-content-50-resources-worth-bookmarking-108-6/">web tech content 50 resources worth bookmarking 108 6</a> 
-<a href="https://marketingslave.com/web-tech-content-a-guide-to-reading-online-smarter-108-6/">web tech content a guide to reading online smarter 108 6</a> 
-<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-digital-life-108-6/">web tech content a practical guide to better digital life 10</a> 
-<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-online-reading-108-6/">web tech content a practical guide to better online reading </a> 
