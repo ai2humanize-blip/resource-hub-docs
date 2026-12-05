@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/08/011747.html">011747</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/013052.html">013052</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/013053.html">013053</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/013138.html">013138</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/013151.html">013151</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/013156.html">013156</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/014455.html">014455</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/014502.html">014502</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/014520.html">014520</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/014528.html">014528</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/014531.html">014531</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/015900.html">015900</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-habits-and-32-10/">mastering business finance productivity essential habits and</a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-rea-32-10/">mastering business finance productivity essential online rea</a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-ski-32-10/">mastering business finance productivity essential online ski</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-str-32-10-2/">mastering business finance productivity essential online str</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-str-32-10-3/">mastering business finance productivity essential online str</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-str-32-10-4/">mastering business finance productivity essential online str</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-str-32-10/">mastering business finance productivity essential online str</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-reading-an-32-10-2/">mastering business finance productivity essential reading an</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-reading-an-32-10/">mastering business finance productivity essential reading an</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-resources-32-10/">mastering business finance productivity essential resources </a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-skills-for-32-10-2/">mastering business finance productivity essential skills for</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-skills-for-32-10-3/">mastering business finance productivity essential skills for</a> 
