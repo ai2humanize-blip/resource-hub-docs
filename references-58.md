@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/08/004934.html">004934</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/010314.html">010314</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/010316.html">010316</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/010318.html">010318</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/010349.html">010349</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/010407.html">010407</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/011704.html">011704</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/011705.html">011705</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/011713.html">011713</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/011747.html">011747</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/013052.html">013052</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/013053.html">013053</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-guid-32-10/">mastering business finance productivity a comprehensive guid</a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-guid-32-5/">mastering business finance productivity a comprehensive guid</a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-read-32-10-2/">mastering business finance productivity a comprehensive read</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-read-32-10/">mastering business finance productivity a comprehensive read</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-roun-32-10-2/">mastering business finance productivity a comprehensive roun</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-roun-32-10-3/">mastering business finance productivity a comprehensive roun</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-a-comprehensive-roun-32-10/">mastering business finance productivity a comprehensive roun</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-a-deep-dive-into-hin-32-10/">mastering business finance productivity a deep dive into hin</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-guides-and-32-10/">mastering business finance productivity essential guides and</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-habits-and-32-10/">mastering business finance productivity essential habits and</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-rea-32-10/">mastering business finance productivity essential online rea</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-online-ski-32-10/">mastering business finance productivity essential online ski</a> 
