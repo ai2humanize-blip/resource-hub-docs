@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/what-ai-writing-and-image-tools-can-and-cannot-do/">what ai writing and image tools can and cannot do</a> 
+<a href="https://jiliparty1.xyz/what-makes-an-explainer-article-genuinely-useful-and-why-it/">what makes an explainer article genuinely useful and why it</a> 
+<a href="https://jiliparty1.xyz/what-to-know-about-how-to-compare-sources-on-the-same-story/">what to know about how to compare sources on the same story</a> 
+<a href="https://jiliparty1.xyz/what-to-look-for-when-evaluating-a-link-building-service/">what to look for when evaluating a link building service</a> 
+<a href="https://jiliparty1.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
+<a href="https://jiliparty1.xyz/why-context-matters-when-reading-online-a-practical-guide/">why context matters when reading online a practical guide</a> 
+<a href="https://jiliparty1.xyz/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
+<a href="https://jiliparty1.xyz/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-build-a-personal-reading-list-2/">a closer look at how to build a personal reading list 2</a> 
 <a href="https://jiurui9.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
 <a href="https://jiurui9.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
 <a href="https://jiurui9.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-map-of-useful-web-resources-105-10/">guides reviews how tos a map of useful web resources 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-15-site-roundup-105-10/">guides reviews how tos a practical 15 site roundup 105 10</a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-decision-guide-105-10/">guides reviews how tos a practical decision guide 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-digital-literacy-guide-105-10/">guides reviews how tos a practical digital literacy guide 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-digital-reading-guide-105-10/">guides reviews how tos a practical digital reading guide 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-better-sources-105-10/">guides reviews how tos a practical guide to better sources 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-reading-online-105-10-2/">guides reviews how tos a practical guide to reading online 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-reading-online-105-10/">guides reviews how tos a practical guide to reading online 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-reading-smarter-105-10/">guides reviews how tos a practical guide to reading smarter </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-smarter-reading-105-10/">guides reviews how tos a practical guide to smarter reading </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-trusted-sources-105-10/">guides reviews how tos a practical guide to trusted sources </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-map-of-the-useful-web-105-10-2/">guides reviews how tos a practical map of the useful web 105</a> 

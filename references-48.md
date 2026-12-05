@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://host.io/bitcoindigital.info">bitcoindigital.info</a> 
+<a href="https://host.io/bitcoinlogical.com">bitcoinlogical.com</a> 
+<a href="https://host.io/bitcoinprime.info">bitcoinprime.info</a> 
 <a href="https://host.io/bitcointalk.co.bz">bitcointalk.co.bz</a> 
 <a href="https://host.io/blackpearlbitcoin.com">blackpearlbitcoin.com</a> 
 <a href="https://host.io/blocklist.co.kr">blocklist.co.kr</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-reader-s-guide-to-rob-the-coins-102-8/">guides reviews how tos a reader s guide to rob the coins 102</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-round-up-worth-bookmarking-102-8/">guides reviews how tos a round up worth bookmarking 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-smart-currencynews-roundup-102-8-2/">guides reviews how tos a smart currencynews roundup 102 8 2</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smart-currencynews-roundup-102-8/">guides reviews how tos a smart currencynews roundup 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-102-8/">guides reviews how tos a smart reader s practical roundup 10</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-crypto-decision-toolkit-102-8/">guides reviews how tos a smarter crypto decision toolkit 102</a> 

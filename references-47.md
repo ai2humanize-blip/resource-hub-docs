@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-48.md) · [‹ prev](references-46.md)
 
+<a href="https://homaryreviews.com/casual-puzzle-and-arcade-games-for-all-ages/">casual puzzle and arcade games for all ages</a> 
+<a href="https://homaryreviews.com/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
+<a href="https://homaryreviews.com/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
 <a href="https://homaryreviews.com/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
 <a href="https://homaryreviews.com/comprehensive-guide-to-staying-safe-from-online-scams-in-ind-101-1/">comprehensive guide to staying safe from online scams in ind</a> 
 <a href="https://homaryreviews.com/comprehensive-guides-reviews-and-how-tos-for-modern-needs-101-4/">comprehensive guides reviews and how tos for modern needs 10</a> 
@@ -799,6 +802,3 @@
 <a href="https://host.io/bettingagescom.net">bettingagescom.net</a> 
 <a href="https://host.io/bitadvent.com">bitadvent.com</a> 
 <a href="https://host.io/bitcoincasinosnews.com">bitcoincasinosnews.com</a> 
-<a href="https://host.io/bitcoindigital.info">bitcoindigital.info</a> 
-<a href="https://host.io/bitcoinlogical.com">bitcoinlogical.com</a> 
-<a href="https://host.io/bitcoinprime.info">bitcoinprime.info</a> 
