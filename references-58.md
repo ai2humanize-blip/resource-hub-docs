@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/08/014528.html">014528</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/014531.html">014531</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/015900.html">015900</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/015902.html">015902</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/015920.html">015920</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/015924.html">015924</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/015930.html">015930</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/021329.html">021329</a> 
+<a href="https://livejournal.micro.blog/2026/10/08/021334.html">021334</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/021400.html">021400</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/021429.html">021429</a> 
 <a href="https://livejournal.micro.blog/2026/10/08/022519.html">022519</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-resources-32-10/">mastering business finance productivity essential resources </a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-skills-for-32-10-2/">mastering business finance productivity essential skills for</a> 
 <a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-skills-for-32-10-3/">mastering business finance productivity essential skills for</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-skills-for-32-10/">mastering business finance productivity essential skills for</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-tech-tips-32-10/">mastering business finance productivity essential tech tips </a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-essential-web-skills-32-10/">mastering business finance productivity essential web skills</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-expert-strategies-fo-32-10/">mastering business finance productivity expert strategies fo</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-in-the-digital-age-32-10-10/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-in-the-digital-age-32-10-2/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-in-the-digital-age-32-10-3/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-in-the-digital-age-32-10-4/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://llmseoservices.org/mastering-business-finance-productivity-in-the-digital-age-32-10-5/">mastering business finance productivity in the digital age 3</a> 
