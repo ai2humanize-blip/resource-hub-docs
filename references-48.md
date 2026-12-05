@@ -704,9 +704,12 @@
 <a href="https://insurance-thai.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-50-resources-worth-bookmarkin-102-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-50-resources-worth-bookmarkin-102-1/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-digital-toolkit-102-1/">digital tools online resources a practical digital toolkit 1</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-guide-102-1/">digital tools online resources a practical roundup guide 102</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smart-practical-roundup-102-1/">digital tools online resources a smart practical roundup 102</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-everyday-guide-102-6/">digital tools online resources a smarter everyday guide 102 </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-6/">digital tools online resources a smarter reading guide 102 6</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-crypto-privacy-marketing-102-1/">digital tools online resources crypto privacy marketing 102 </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-better-online-decisions-102-1/">digital tools online resources for better online decisions 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-casino-entertainment-102-6/">digital tools online resources for casino entertainment 102 </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-crypto-and-seo-success-102-1/">digital tools online resources for crypto and seo success 10</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-informer-roundup-102-8/">guides reviews how tos a practical informer roundup 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-janibd-roundup-102-8/">guides reviews how tos a practical janibd roundup 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-reader-s-roundup-102-8/">guides reviews how tos a practical reader s roundup 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-resource-roundup-102-8-2/">guides reviews how tos a practical resource roundup 102 8 2</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-resource-roundup-102-8-3/">guides reviews how tos a practical resource roundup 102 8 3</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-practical-resource-roundup-102-8/">guides reviews how tos a practical resource roundup 102 8</a> 

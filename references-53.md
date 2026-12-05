@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-54.md) · [‹ prev](references-52.md)
 
+<a href="https://lapzoocom.it.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://lapzoocom.it.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
+<a href="https://lapzoocom.it.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://lapzoocom.it.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://lapzoocom.it.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
+<a href="https://lapzoocom.it.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://lapzoocom.it.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://lapzoocom.it.com/getting-how-to-tell-explainer-journalism-from-opinion-right/">getting how to tell explainer journalism from opinion right</a> 
+<a href="https://lapzoocom.it.com/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
 <a href="https://lapzoocom.it.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://lapzoocom.it.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
 <a href="https://lapzoocom.it.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
@@ -793,12 +802,3 @@
 <a href="https://linkstack-7cg.pages.dev/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy">a closer look at how to tell if a website is trustworthy</a> 
 <a href="https://linkstack-7cg.pages.dev/a-closer-look-at-simple-habits-of-a-smart-internet-reader">a closer look at simple habits of a smart internet reader</a> 
 <a href="https://linkstack-7cg.pages.dev/a-closer-look-at-what-to-look-for-in-a-good-news-website">a closer look at what to look for in a good news website</a> 
-<a href="https://linkstack-7cg.pages.dev/a-closer-look-at-why-context-matters-when-reading-online">a closer look at why context matters when reading online</a> 
-<a href="https://linkstack-7cg.pages.dev/a-simple-framework-for-researching-any-topic-online-a-quick-">a simple framework for researching any topic online a quick</a> 
-<a href="https://linkstack-7cg.pages.dev/aavot-app-the-honest-current-status">aavot app the honest current status</a> 
-<a href="https://linkstack-7cg.pages.dev/abcyapi">abcyapi</a> 
-<a href="https://linkstack-7cg.pages.dev/about">about</a> 
-<a href="https://linkstack-7cg.pages.dev/about-us">about us</a> 
-<a href="https://linkstack-7cg.pages.dev/affiliate-disclosure">affiliate disclosure</a> 
-<a href="https://linkstack-7cg.pages.dev/afternoon-tiredness">afternoon tiredness</a> 
-<a href="https://linkstack-7cg.pages.dev/agartala">agartala</a> 
