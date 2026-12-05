@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-find-reliable-how-to-guides/">a closer look at how to find reliable how to guides</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://jiurui9.com/a-closer-look-at-how-to-use-the-web-to-learn-a-new-skill/">a closer look at how to use the web to learn a new skill</a> 
 <a href="https://jiurui9.com/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
 <a href="https://jiurui9.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://jiurui9.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-smarter-reading-105-10/">guides reviews how tos a practical guide to smarter reading </a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-guide-to-trusted-sources-105-10/">guides reviews how tos a practical guide to trusted sources </a> 
 <a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-map-of-the-useful-web-105-10-2/">guides reviews how tos a practical map of the useful web 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-map-of-the-useful-web-105-10/">guides reviews how tos a practical map of the useful web 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-map-of-the-web-105-10/">guides reviews how tos a practical map of the web 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-media-literacy-guide-105-10/">guides reviews how tos a practical media literacy guide 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-online-reading-guide-105-10/">guides reviews how tos a practical online reading guide 105 </a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-online-research-guide-105-10/">guides reviews how tos a practical online research guide 105</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-reader-s-map-of-the-web-105-10/">guides reviews how tos a practical reader s map of the web 1</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-research-roundup-105-10/">guides reviews how tos a practical research roundup 105 10</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-resource-roundup-105-10-2/">guides reviews how tos a practical resource roundup 105 10 2</a> 
-<a href="https://landscape-paintings.net/guides-reviews-how-tos-a-practical-resource-roundup-105-10-3/">guides reviews how tos a practical resource roundup 105 10 3</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-48.md) · [‹ prev](references-46.md)
 
+<a href="https://homaryreviews.com/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
+<a href="https://homaryreviews.com/comprehensive-guide-to-staying-safe-from-online-scams-in-ind-101-1/">comprehensive guide to staying safe from online scams in ind</a> 
+<a href="https://homaryreviews.com/comprehensive-guides-reviews-and-how-tos-for-modern-needs-101-4/">comprehensive guides reviews and how tos for modern needs 10</a> 
 <a href="https://homaryreviews.com/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
 <a href="https://homaryreviews.com/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
 <a href="https://homaryreviews.com/decentralized-autonomous-organizations-daos-explained-simply/">decentralized autonomous organizations daos explained simply</a> 
@@ -799,6 +802,3 @@
 <a href="https://host.io/bitcoindigital.info">bitcoindigital.info</a> 
 <a href="https://host.io/bitcoinlogical.com">bitcoinlogical.com</a> 
 <a href="https://host.io/bitcoinprime.info">bitcoinprime.info</a> 
-<a href="https://host.io/bitcointalk.co.bz">bitcointalk.co.bz</a> 
-<a href="https://host.io/blackpearlbitcoin.com">blackpearlbitcoin.com</a> 
-<a href="https://host.io/blocklist.co.kr">blocklist.co.kr</a> 
