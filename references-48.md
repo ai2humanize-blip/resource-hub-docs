@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://host.io/blueflamepublishingblog.xyz">blueflamepublishingblog.xyz</a> 
+<a href="https://host.io/boostelearning.com">boostelearning.com</a> 
+<a href="https://host.io/brightstartnews.com">brightstartnews.com</a> 
 <a href="https://host.io/btccasinonews.com">btccasinonews.com</a> 
 <a href="https://host.io/camocryptcom.org">camocryptcom.org</a> 
 <a href="https://host.io/carmannews.co">carmannews.co</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-crypto-news-playbook-102-8/">guides reviews how tos a smarter crypto news playbook 102 8</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-learning-and-buying-path-102-8/">guides reviews how tos a smarter learning and buying path 10</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-learning-roundup-102-8/">guides reviews how tos a smarter learning roundup 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-practical-roundup-102-8/">guides reviews how tos a smarter practical roundup 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-resource-roundup-102-8/">guides reviews how tos a smarter resource roundup 102 8</a> 
-<a href="https://insurance-thai.com/guides-reviews-how-tos-a-smarter-scenefordummies-roundup-102-8/">guides reviews how tos a smarter scenefordummies roundup 102</a> 

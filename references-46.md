@@ -762,6 +762,7 @@
 <a href="https://homaryreviews.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1-3/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-1/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-50-resources-worth-bookmarking-101-6-3/">business finance productivity 50 resources worth bookmarking</a> 
@@ -791,6 +792,8 @@
 <a href="https://homaryreviews.com/business-finance-productivity-how-to-read-online-smarter-101-1/">business finance productivity how to read online smarter 101</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-navigating-modern-tools-and-tr-101-1/">business finance productivity navigating modern tools and tr</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-practical-wins-for-every-week-101-1/">business finance productivity practical wins for every week </a> 
+<a href="https://homaryreviews.com/business-finance-productivity-read-smarter-online-101-1/">business finance productivity read smarter online 101 1</a> 
+<a href="https://homaryreviews.com/business-finance-productivity-tech-meaning-and-workflows-101-1/">business finance productivity tech meaning and workflows 101</a> 
 <a href="https://homaryreviews.com/business-finance-productivity-tools-and-market-risk-guide-101-1/">business finance productivity tools and market risk guide 10</a> 
 <a href="https://homaryreviews.com/casual-puzzle-and-arcade-games-for-all-ages-2/">casual puzzle and arcade games for all ages 2</a> 
 <a href="https://homaryreviews.com/casual-puzzle-and-arcade-games-for-all-ages/">casual puzzle and arcade games for all ages</a> 
@@ -799,6 +802,3 @@
 <a href="https://homaryreviews.com/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
 <a href="https://homaryreviews.com/comprehensive-guide-to-staying-safe-from-online-scams-in-ind-101-1/">comprehensive guide to staying safe from online scams in ind</a> 
 <a href="https://homaryreviews.com/comprehensive-guides-reviews-and-how-tos-for-modern-needs-101-4/">comprehensive guides reviews and how tos for modern needs 10</a> 
-<a href="https://homaryreviews.com/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://homaryreviews.com/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
-<a href="https://homaryreviews.com/decentralized-autonomous-organizations-daos-explained-simply/">decentralized autonomous organizations daos explained simply</a> 
