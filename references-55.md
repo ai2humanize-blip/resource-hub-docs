@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-56.md) · [‹ prev](references-54.md)
 
+<a href="https://linkstack-pages-80478vsst-nkjs-projects-26508797.vercel.app/palette-press.html">palette press</a> 
+<a href="https://linkstack-pages-81wl36qa2-nkjs-projects-26508797.vercel.app/sona-ki-zakat.html">sona ki zakat</a> 
+<a href="https://linkstack-pages-840ll32fx-nkjs-projects-26508797.vercel.app/cardi-father.html">cardi father</a> 
+<a href="https://linkstack-pages-847fttfsr-nkjs-projects-26508797.vercel.app/how-to-use-chatgpt-for-coding-practical-step.html">how to use chatgpt for coding practical step</a> 
+<a href="https://linkstack-pages-8edbkcb85-nkjs-projects-26508797.vercel.app/how-to-bookmark-and-revisit-useful-resources-explained-simpl.html">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://linkstack-pages-8eqlthegs-nkjs-projects-26508797.vercel.app/palette-press.html">palette press</a> 
+<a href="https://linkstack-pages-8eyd5d4a1-nkjs-projects-26508797.vercel.app/how-to-buy-your-first-crypto.html">how to buy your first crypto</a> 
+<a href="https://linkstack-pages-8fwf06cgh-nkjs-projects-26508797.vercel.app/the-value-of-slow-careful-reading-and-why-it-matters.html">the value of slow careful reading and why it matters</a> 
+<a href="https://linkstack-pages-8gdx59zs7-nkjs-projects-26508797.vercel.app/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
 <a href="https://linkstack-pages-8mkm5bvty-nkjs-projects-26508797.vercel.app/names-that-mean.html">names that mean</a> 
 <a href="https://linkstack-pages-8nk9bwv0r-nkjs-projects-26508797.vercel.app/factsreadercom.html">factsreadercom</a> 
 <a href="https://linkstack-pages-8ogyqqifv-nkjs-projects-26508797.vercel.app/a-closer-look-at-how-to-avoid-misinformation-and-hype.html">a closer look at how to avoid misinformation and hype</a> 
@@ -793,12 +802,3 @@
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-the-commercial-aerospace-supply-chain-works.html">how the commercial aerospace supply chain works</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-the-specialty-chemicals-value-chain-works.html">how the specialty chemicals value chain works</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-a-practical-guide.html">how to avoid misinformation and hype a practical guide</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-and-why-it-matters.html">how to avoid misinformation and hype and why it matters</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-the-basics.html">how to avoid misinformation and hype the basics</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-bookmark-and-revisit-useful-resources-explained-simpl.html">how to bookmark and revisit useful resources explained simpl</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-bookmark-and-revisit-useful-resources-the-basics.html">how to bookmark and revisit useful resources the basics</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-build-a-personal-reading-list-and-why-it-matters.html">how to build a personal reading list and why it matters</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-build-a-personal-reading-list.html">how to build a personal reading list</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-build-real-digital-skills-with-online-courses.html">how to build real digital skills with online courses</a> 
-<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-build-smart-home-without-giving-up.html">how to build smart home without giving up</a> 
