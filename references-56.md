@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-fact-check-something-in-five-minutes-a-practical-guid.html">how to fact check something in five minutes a practical guid</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-fact-check-something-in-five-minutes-a-quick-guide.html">how to fact check something in five minutes a quick guide</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-fact-check-something-in-five-minutes-and-why-it-matte.html">how to fact check something in five minutes and why it matte</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-fact-check-something-in-five-minutes-explained-simply.html">how to fact check something in five minutes explained simply</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-fact-check-something-in-five-minutes-the-basics.html">how to fact check something in five minutes the basics</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-balanced-coverage-of-a-topic-a-practical-guide.html">how to find balanced coverage of a topic a practical guide</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-balanced-coverage-of-a-topic-and-why-it-matters.html">how to find balanced coverage of a topic and why it matters</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-balanced-coverage-of-a-topic-explained-simply.html">how to find balanced coverage of a topic explained simply</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-genuinely-cheap-flights-without-falling-for-fake.html">how to find genuinely cheap flights without falling for fake</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-genuinely-cheap-flights.html">how to find genuinely cheap flights</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-reliable-how-to-guides-the-basics.html">how to find reliable how to guides the basics</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-find-something-good-to-watch-tonight.html">how to find something good to watch tonight</a> 
@@ -793,12 +802,3 @@
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-transfer-photos-from-iphone-to-laptop.html">how to transfer photos from iphone to laptop</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-unclog-drain.html">how to unclog drain</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide.html">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-use-the-web-to-learn-a-new-skill-the-basics.html">how to use the web to learn a new skill the basics</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-use-the-web-to-learn-a-new-skill.html">how to use the web to learn a new skill</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/hypepresss-com.html">hypepresss com</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/idiom-insider.html">idiom insider</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/illicitlabel-com-underground-music-authority.html">illicitlabel com underground music authority</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/inewshuman.html">inewshuman</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/inkwell/index.html">index</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/innovative-event-planning-unique-ideas-and-activities-for-ev.html">innovative event planning unique ideas and activities for ev</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/internetchicks.html">internetchicks</a> 

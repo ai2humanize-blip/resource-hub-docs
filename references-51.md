@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
+<a href="https://jiliparty1.xyz/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
+<a href="https://jiliparty1.xyz/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
+<a href="https://jiliparty1.xyz/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
+<a href="https://jiliparty1.xyz/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
+<a href="https://jiliparty1.xyz/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
 <a href="https://jiliparty1.xyz/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
 <a href="https://jiliparty1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://jiliparty1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
@@ -775,7 +781,10 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-user-guide-105-3/">digital tools online resources a practical user guide 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-smarter-2026-guide-105-8/">digital tools online resources a smarter 2026 guide 105 8</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-smarter-everyday-toolkit-105-3/">digital tools online resources a smarter everyday toolkit 10</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-casino-entertainment-guide-105-3/">digital tools online resources casino entertainment guide 10</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-essential-online-roundup-105-3/">digital tools online resources essential online roundup 105 </a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-better-everyday-decisions-105-3/">digital tools online resources for better everyday decisions</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-betting-and-ai-policy-105-3/">digital tools online resources for betting and ai policy 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-npwp-and-namaz-105-3/">digital tools online resources for crypto npwp and namaz 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-names-and-translation-105-8/">digital tools online resources for names and translation 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-smarter-crypto-research-105-3/">digital tools online resources for smarter crypto research 1</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/exploring-the-best-in-web-tech-content-a-comprehensive-round-105-9/">exploring the best in web tech content a comprehensive round</a> 
 <a href="https://landscape-paintings.net/exploring-the-future-of-news-ai-trends-and-reliable-sources-105-5/">exploring the future of news ai trends and reliable sources </a> 
 <a href="https://landscape-paintings.net/exploring-the-intersection-of-web-tech-and-content-a-compreh-105-4/">exploring the intersection of web tech and content a compreh</a> 
-<a href="https://landscape-paintings.net/exploring-the-intersection-of-web-tech-and-content-in-the-di-105-4/">exploring the intersection of web tech and content in the di</a> 
-<a href="https://landscape-paintings.net/exploring-the-latest-trends-in-online-gambling-and-cryptocur-105-5/">exploring the latest trends in online gambling and cryptocur</a> 
-<a href="https://landscape-paintings.net/exploring-the-latest-trends-in-web-tech-and-content-for-a-sm-105-4/">exploring the latest trends in web tech and content for a sm</a> 
-<a href="https://landscape-paintings.net/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
-<a href="https://landscape-paintings.net/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
-<a href="https://landscape-paintings.net/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://landscape-paintings.net/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
-<a href="https://landscape-paintings.net/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
-<a href="https://landscape-paintings.net/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 

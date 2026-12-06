@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-build-a-personal-reading-list-2/">a closer look at how to build a personal reading list 2</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh-2/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://madeleine-dore.com/a-closer-look-at-simple-habits-of-a-smart-internet-reader/">a closer look at simple habits of a smart internet reader</a> 
 <a href="https://madeleine-dore.com/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
 <a href="https://madeleine-dore.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
 <a href="https://madeleine-dore.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
@@ -221,6 +230,8 @@
 <a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
 <a href="https://madeleine-dore.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-2/">marketing seo growth 50 resources worth bookmarking 107 4 2</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-3/">marketing seo growth 50 resources worth bookmarking 107 4 3</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-4/">marketing seo growth 50 resources worth bookmarking 107 4 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4/">marketing seo growth 50 resources worth bookmarking 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-9-2/">marketing seo growth 50 resources worth bookmarking 107 9 2</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-9/">marketing seo growth 50 resources worth bookmarking 107 9</a> 
@@ -246,6 +257,7 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-independent-resources-to-explore-107-9/">marketing seo growth independent resources to explore 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-le-guide-turf-pour-bien-commencer-107-9/">marketing seo growth le guide turf pour bien commencer 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-the-guide-to-smarter-online-research-107-4/">marketing seo growth the guide to smarter online research 10</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-the-smart-online-reader-s-playbook-107-4/">marketing seo growth the smart online reader s playbook 107 </a> 
 <a href="https://madeleine-dore.com/master-the-art-of-online-growth-guides-reviews-and-how-tos-f-107-8/">master the art of online growth guides reviews and how tos f</a> 
 <a href="https://madeleine-dore.com/mastering-business-and-personal-finance-a-marketing-centric/">mastering business and personal finance a marketing centric</a> 
 <a href="https://madeleine-dore.com/mastering-business-finance-and-productivity-with-the-digital-107-10/">mastering business finance and productivity with the digital</a> 
@@ -547,6 +559,7 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-10-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-2/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-2026-guide-108-10/">digital tools online resources a practical 2026 guide 108 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-research-guide-108-5/">digital tools online resources a practical research guide 10</a> 
@@ -559,12 +572,14 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-online-guide-108-5/">digital tools online resources a smarter online guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-reading-guide-108-5-2/">digital tools online resources a smarter reading guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-reading-guide-108-5/">digital tools online resources a smarter reading guide 108 5</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-research-guide-108-5/">digital tools online resources a smarter research guide 108 </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-way-to-learn-108-5/">digital tools online resources a smarter way to learn 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-web-guide-108-5/">digital tools online resources a smarter web guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-crypto-bitcoin-casino-guides-108-10/">digital tools online resources crypto bitcoin casino guides </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-news-habits-108-10/">digital tools online resources for better news habits 108 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-reading-108-5/">digital tools online resources for better online reading 108</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-reading-108-5/">digital tools online resources for smarter news reading 108 </a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-online-learning-108-5/">digital tools online resources for smarter online learning 1</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-reading-108-5/">digital tools online resources for smarter reading 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-research-108-5/">digital tools online resources for smarter research 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-how-to-research-smarter-108-5/">digital tools online resources how to research smarter 108 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-13/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-14/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-15/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-16/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-17/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-18/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-19/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-2/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-5/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-6/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-7/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-8/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-practi-2/">understanding cryptocurrency bitcoin and blockchain a practi</a> 
-<a href="https://marketingslave.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-practi/">understanding cryptocurrency bitcoin and blockchain a practi</a> 
-<a href="https://marketingslave.com/understanding-daily-result-charts-and-staying-up-to-date/">understanding daily result charts and staying up to date</a> 
-<a href="https://marketingslave.com/understanding-digital-literacy-and-why-it-matters-2/">understanding digital literacy and why it matters 2</a> 
-<a href="https://marketingslave.com/understanding-digital-literacy-and-why-it-matters-3/">understanding digital literacy and why it matters 3</a> 
