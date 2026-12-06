@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/hello-world.html">hello world</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/hester-peirce-exits-sec-regent-law-november-shifting.html">hester peirce exits sec regent law november shifting</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/hijri-date.html">hijri date</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/housepainter.html">housepainter</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-blockchain-actually-works-in-plain-terms.html">how blockchain actually works in plain terms</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-package-signing-works.html">how package signing works</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-the-commercial-aerospace-supply-chain-works.html">how the commercial aerospace supply chain works</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-the-specialty-chemicals-value-chain-works.html">how the specialty chemicals value chain works</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-a-practical-guide.html">how to avoid misinformation and hype a practical guide</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-and-why-it-matters.html">how to avoid misinformation and hype and why it matters</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-avoid-misinformation-and-hype-the-basics.html">how to avoid misinformation and hype the basics</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/how-to-bookmark-and-revisit-useful-resources-explained-simpl.html">how to bookmark and revisit useful resources explained simpl</a> 
@@ -793,12 +802,3 @@
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-find-reliable-how-to-guides-explained-simply.html">how to find reliable how to guides explained simply</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-find-reliable-how-to-guides.html">how to find reliable how to guides</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-fix-screen-flickering.html">how to fix screen flickering</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-fix-windows-update-error.html">how to fix windows update error</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-get-the-most-out-of-online-guides-a-quick-guide.html">how to get the most out of online guides a quick guide</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters.html">how to get the most out of online guides and why it matters</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-get-the-most-out-of-online-guides-explained-simply.html">how to get the most out of online guides explained simply</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-get-the-most-out-of-online-guides.html">how to get the most out of online guides</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-get-water-out-of-phone-speaker.html">how to get water out of phone speaker</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-minify-json-and-when.html">how to minify json and when</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-navigate-job-transitions-smoothly-and-land-your-dream.html">how to navigate job transitions smoothly and land your dream</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-navigate-the-latest-news-landscape-for-informed-decis.html">how to navigate the latest news landscape for informed decis</a> 
