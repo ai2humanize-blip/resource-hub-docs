@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ireplicadealers.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
+<a href="https://ireplicadealers.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://ireplicadealers.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://ireplicadealers.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://ireplicadealers.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
 <a href="https://ireplicadealers.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
@@ -385,7 +388,9 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-better-coinnews-de-com-roundup-103-7/">guides reviews how tos a better coinnews de com roundup 103 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-casino-guide-for-smart-choices-103-2/">guides reviews how tos a casino guide for smart choices 103 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-bitcoin-roundup-103-2/">guides reviews how tos a practical bitcoin roundup 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-reader-s-roundup-103-2/">guides reviews how tos a practical reader s roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-resource-roundup-103-7/">guides reviews how tos a practical resource roundup 103 7</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-roundup-for-readers-103-2/">guides reviews how tos a practical roundup for readers 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-decision-roundup-103-2/">guides reviews how tos a smarter crypto decision roundup 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-guide-roundup-103-2/">guides reviews how tos a smarter crypto guide roundup 103 2</a> 
@@ -407,6 +412,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-decisions-103-2-6/">guides reviews how tos for smarter crypto decisions 103 2 6</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-decisions-103-2/">guides reviews how tos for smarter crypto decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-3/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-decisions-103-2/">guides reviews how tos for smarter safer decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-xrp-crypto-and-bitcoin-etfs-103-7/">guides reviews how tos for xrp crypto and bitcoin etfs 103 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliparty1.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
 <a href="https://jiliparty1.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
 <a href="https://jiliparty1.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://jiliparty1.xyz/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
-<a href="https://jiliparty1.xyz/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
-<a href="https://jiliparty1.xyz/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right-2/">getting recognizing credible experts online right 2</a> 
-<a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
-<a href="https://jiliparty1.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
