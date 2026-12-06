@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/footyntel.html">footyntel</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/free-audit.html">free audit</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/free-fire-max-12-settings-that-genuinely-improve.html">free fire max 12 settings that genuinely improve</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/get-a-digital-tin-id.html">get a digital tin id</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/getgabay.html">getgabay</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/getting-how-to-compare-sources-on-the-same-story-right.html">getting how to compare sources on the same story right</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/getting-how-to-fact-check-something-in-five-minutes-right.html">getting how to fact check something in five minutes right</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/getting-how-to-organize-the-information-you-find-online-righ.html">getting how to organize the information you find online righ</a> 
+<a href="https://linkstackaiteam.blob.core.windows.net/links/getting-how-to-spot-low-quality-content-online-right.html">getting how to spot low quality content online right</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/getting-making-sense-of-complex-topics-online-right.html">getting making sense of complex topics online right</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/getting-the-basics-of-staying-safe-while-browsing-right.html">getting the basics of staying safe while browsing right</a> 
 <a href="https://linkstackaiteam.blob.core.windows.net/links/getting-the-value-of-slow-careful-reading-right.html">getting the value of slow careful reading right</a> 
@@ -793,12 +802,3 @@
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-compare-sources-on-the-same-story-the-basics.html">how to compare sources on the same story the basics</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-evaluate-20-minimum-deposit-casinos-before.html">how to evaluate 20 minimum deposit casinos before</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-evaluate-a-casino-without-spelpaus-licensing-payments.html">how to evaluate a casino without spelpaus licensing payments</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-evaluate-a-cryptocurrency-before-you-invest.html">how to evaluate a cryptocurrency before you invest</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i.html">how to evaluate online reviews and recommendations and why i</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-evaluate-online-reviews-and-recommendations-the-basic.html">how to evaluate online reviews and recommendations the basic</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-fact-check-something-in-five-minutes-a-practical-guid.html">how to fact check something in five minutes a practical guid</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-fact-check-something-in-five-minutes.html">how to fact check something in five minutes</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-factory-reset-macbook-air.html">how to factory reset macbook air</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide.html">how to find balanced coverage of a topic a practical guide</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-find-balanced-coverage-of-a-topic-a-quick-guide.html">how to find balanced coverage of a topic a quick guide</a> 
-<a href="https://linkstacks.sfo3.digitaloceanspaces.com/how-to-find-balanced-coverage-of-a-topic-explained-simply.html">how to find balanced coverage of a topic explained simply</a> 

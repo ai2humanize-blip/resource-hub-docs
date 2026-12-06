@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
+<a href="https://jiliparty1.xyz/how-classic-card-games-are-played/">how classic card games are played</a> 
+<a href="https://jiliparty1.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
+<a href="https://jiliparty1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://jiliparty1.xyz/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
+<a href="https://jiliparty1.xyz/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
 <a href="https://jiliparty1.xyz/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
 <a href="https://jiliparty1.xyz/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://jiliparty1.xyz/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
@@ -786,6 +792,7 @@
 <a href="https://landscape-paintings.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
 <a href="https://landscape-paintings.net/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://landscape-paintings.net/digital-tools-and-online-resources-a-practical-roundup-105-8/">digital tools and online resources a practical roundup 105 8</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -795,10 +802,3 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-8/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-8/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-free-audit-roundup-105-3/">digital tools online resources a free audit roundup 105 3</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-netflix-viewing-roundup-105-3/">digital tools online resources a netflix viewing roundup 105</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-newsgiga-roundup-105-8-2/">digital tools online resources a practical newsgiga roundup </a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-newsgiga-roundup-105-8/">digital tools online resources a practical newsgiga roundup </a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-roundup-105-3-2/">digital tools online resources a practical roundup 105 3 2</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-roundup-105-3-3/">digital tools online resources a practical roundup 105 3 3</a> 

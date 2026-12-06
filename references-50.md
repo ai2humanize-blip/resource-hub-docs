@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ireplicadealers.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://ireplicadealers.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
+<a href="https://ireplicadealers.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
 <a href="https://ireplicadealers.com/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
 <a href="https://ireplicadealers.com/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
 <a href="https://ireplicadealers.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
@@ -385,12 +388,14 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-resource-roundup-103-7/">guides reviews how tos a practical resource roundup 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-decision-roundup-103-2/">guides reviews how tos a smarter crypto decision roundup 103</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-guide-roundup-103-2/">guides reviews how tos a smarter crypto guide roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-bitcoin-etf-flow-guide-103-2/">guides reviews how tos bitcoin etf flow guide 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-fintech-essentials-103-2/">guides reviews how tos crypto and fintech essentials 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-signals-and-stock-checks-103-2/">guides reviews how tos crypto signals and stock checks 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-explore-etherelysium-resources-103-2/">guides reviews how tos explore etherelysium resources 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-better-online-research-103-7/">guides reviews how tos for better online research 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-a-practical-roundup-103-2/">guides reviews how tos for crypto a practical roundup 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-blockchain-markets-103-2/">guides reviews how tos for crypto and blockchain markets 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-stock-analysis-103-7/">guides reviews how tos for crypto and stock analysis 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-prices-and-market-insights-103-2/">guides reviews how tos for crypto prices and market insights</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-policy-markets-and-crypto-103-2/">guides reviews how tos for policy markets and crypto 103 2</a> 
@@ -409,6 +414,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-json-base64-and-blockchain-103-2/">guides reviews how tos json base64 and blockchain 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-kerala-lottery-xrp-and-bitcoin-103-2/">guides reviews how tos kerala lottery xrp and bitcoin 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-your-practical-resource-roundup-103-2/">guides reviews how tos your practical resource roundup 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-your-roadmap-to-better-decisions-103-2/">guides reviews how tos your roadmap to better decisions 103 </a> 
 <a href="https://ireplicadealers.com/how-ai-is-transforming-news-consumption-and-journalism/">how ai is transforming news consumption and journalism</a> 
 <a href="https://ireplicadealers.com/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
 <a href="https://ireplicadealers.com/how-blockchain-actually-works-in-plain-terms/">how blockchain actually works in plain terms</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right-2/">getting recognizing credible experts online right 2</a> 
 <a href="https://jiliparty1.xyz/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
 <a href="https://jiliparty1.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
-<a href="https://jiliparty1.xyz/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://jiliparty1.xyz/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://jiliparty1.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
-<a href="https://jiliparty1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://jiliparty1.xyz/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
-<a href="https://jiliparty1.xyz/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
