@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
+<a href="https://jiliparty1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://jiliparty1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
+<a href="https://jiliparty1.xyz/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
+<a href="https://jiliparty1.xyz/no-kyc-and-prepaid-crypto-cards-what-to-understand-first/">no kyc and prepaid crypto cards what to understand first</a> 
+<a href="https://jiliparty1.xyz/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
 <a href="https://jiliparty1.xyz/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
 <a href="https://jiliparty1.xyz/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
 <a href="https://jiliparty1.xyz/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
@@ -754,8 +760,10 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-5/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-8/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-a-netflix-viewing-roundup-105-3/">digital tools online resources a netflix viewing roundup 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-newsgiga-roundup-105-8-2/">digital tools online resources a practical newsgiga roundup </a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-newsgiga-roundup-105-8/">digital tools online resources a practical newsgiga roundup </a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-practical-roundup-105-3-2/">digital tools online resources a practical roundup 105 3 2</a> 
@@ -770,6 +778,7 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-better-everyday-decisions-105-3/">digital tools online resources for better everyday decisions</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-npwp-and-namaz-105-3/">digital tools online resources for crypto npwp and namaz 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-names-and-translation-105-8/">digital tools online resources for names and translation 105</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-smarter-crypto-research-105-3/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-serpinsight-workflows-105-3/">digital tools online resources serpinsight workflows 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-the-newzcryptos-roundup-105-3/">digital tools online resources the newzcryptos roundup 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-to-track-every-new-release-105-8/">digital tools online resources to track every new release 10</a> 
@@ -793,12 +802,3 @@
 <a href="https://landscape-paintings.net/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
 <a href="https://landscape-paintings.net/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
 <a href="https://landscape-paintings.net/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://landscape-paintings.net/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://landscape-paintings.net/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://landscape-paintings.net/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
-<a href="https://landscape-paintings.net/getting-how-to-compare-sources-on-the-same-story-right-2/">getting how to compare sources on the same story right 2</a> 
-<a href="https://landscape-paintings.net/getting-how-to-compare-sources-on-the-same-story-right-3/">getting how to compare sources on the same story right 3</a> 
-<a href="https://landscape-paintings.net/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
-<a href="https://landscape-paintings.net/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
-<a href="https://landscape-paintings.net/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://landscape-paintings.net/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
