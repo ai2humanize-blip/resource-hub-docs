@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/how-to-read-the-news-without-getting-overwhelmed-and-why-it/">how to read the news without getting overwhelmed and why it</a> 
+<a href="https://jiliparty1.xyz/how-to-spot-low-quality-content-online-the-basics-2/">how to spot low quality content online the basics 2</a> 
+<a href="https://jiliparty1.xyz/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://jiliparty1.xyz/how-to-tell-explainer-journalism-from-opinion-a-practical-guide/">how to tell explainer journalism from opinion a practical gu</a> 
+<a href="https://jiliparty1.xyz/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
+<a href="https://jiliparty1.xyz/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://jiliparty1.xyz/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
 <a href="https://jiliparty1.xyz/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
 <a href="https://jiliparty1.xyz/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
@@ -783,22 +789,16 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-smarter-everyday-toolkit-105-3/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-casino-entertainment-guide-105-3/">digital tools online resources casino entertainment guide 10</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-essential-online-roundup-105-3/">digital tools online resources essential online roundup 105 </a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-better-casino-play-105-3/">digital tools online resources for better casino play 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-better-everyday-decisions-105-3/">digital tools online resources for better everyday decisions</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-betting-and-ai-policy-105-3/">digital tools online resources for betting and ai policy 105</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-decisions-105-3/">digital tools online resources for crypto decisions 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-npwp-and-namaz-105-3/">digital tools online resources for crypto npwp and namaz 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-names-and-translation-105-8/">digital tools online resources for names and translation 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-smarter-crypto-research-105-3/">digital tools online resources for smarter crypto research 1</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-xrp-and-bitcoin-research-105-3/">digital tools online resources for xrp and bitcoin research </a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-serpinsight-workflows-105-3/">digital tools online resources serpinsight workflows 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-the-newzcryptos-roundup-105-3/">digital tools online resources the newzcryptos roundup 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-to-track-every-new-release-105-8/">digital tools online resources to track every new release 10</a> 
 <a href="https://landscape-paintings.net/discovering-the-hidden-gems-of-asian-cuisine-a-culinary-jour/">discovering the hidden gems of asian cuisine a culinary jour</a> 
 <a href="https://landscape-paintings.net/diversification-in-investing-what-it-means-and-why-it-matter/">diversification in investing what it means and why it matter</a> 
-<a href="https://landscape-paintings.net/essential-digital-tools-online-resources-for-informed-living-105-8/">essential digital tools online resources for informed living</a> 
-<a href="https://landscape-paintings.net/essential-digital-tools-online-resources-for-modern-needs-105-8/">essential digital tools online resources for modern needs 10</a> 
-<a href="https://landscape-paintings.net/essential-digital-tools-online-resources-for-modern-professi-105-8/">essential digital tools online resources for modern professi</a> 
-<a href="https://landscape-paintings.net/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://landscape-paintings.net/exploring-cryptocurrency-bitcoin-and-blockchain-guides-revie-105-5/">exploring cryptocurrency bitcoin and blockchain guides revie</a> 
-<a href="https://landscape-paintings.net/exploring-essential-digital-tools-online-resources-for-moder-105-8/">exploring essential digital tools online resources for moder</a> 
-<a href="https://landscape-paintings.net/exploring-the-best-in-web-tech-content-a-comprehensive-round-105-9/">exploring the best in web tech content a comprehensive round</a> 
-<a href="https://landscape-paintings.net/exploring-the-future-of-news-ai-trends-and-reliable-sources-105-5/">exploring the future of news ai trends and reliable sources </a> 
-<a href="https://landscape-paintings.net/exploring-the-intersection-of-web-tech-and-content-a-compreh-105-4/">exploring the intersection of web tech and content a compreh</a> 
