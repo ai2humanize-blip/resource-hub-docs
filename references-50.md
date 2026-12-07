@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ireplicadealers.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://ireplicadealers.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
+<a href="https://ireplicadealers.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find/">a closer look at why primary sources matter and how to find</a> 
 <a href="https://ireplicadealers.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
 <a href="https://ireplicadealers.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
@@ -420,11 +423,14 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-3/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-sports-103-2/">guides reviews how tos for smarter news and sports 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-decisions-103-2/">guides reviews how tos for smarter safer decisions 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-tech-choices-103-2/">guides reviews how tos for smarter safer tech choices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-xrp-crypto-and-bitcoin-etfs-103-7/">guides reviews how tos for xrp crypto and bitcoin etfs 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-gme-hbar-and-ondo-insights-103-7/">guides reviews how tos gme hbar and ondo insights 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-json-base64-and-blockchain-103-2/">guides reviews how tos json base64 and blockchain 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-kerala-lottery-xrp-and-bitcoin-103-2/">guides reviews how tos kerala lottery xrp and bitcoin 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-smart-choices-for-modern-life-103-2/">guides reviews how tos smart choices for modern life 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-your-practical-resource-roundup-103-2/">guides reviews how tos your practical resource roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-your-roadmap-to-better-decisions-103-2/">guides reviews how tos your roadmap to better decisions 103 </a> 
 <a href="https://ireplicadealers.com/how-ai-is-transforming-news-consumption-and-journalism/">how ai is transforming news consumption and journalism</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliparty1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://jiliparty1.xyz/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
 <a href="https://jiliparty1.xyz/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
-<a href="https://jiliparty1.xyz/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
-<a href="https://jiliparty1.xyz/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://jiliparty1.xyz/consider-the-meaning-and-origin/">consider the meaning and origin</a> 
-<a href="https://jiliparty1.xyz/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://jiliparty1.xyz/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
-<a href="https://jiliparty1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
