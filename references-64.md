@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://marketingslave.com/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
+<a href="https://marketingslave.com/getting-how-to-compare-sources-on-the-same-story-right-2/">getting how to compare sources on the same story right 2</a> 
+<a href="https://marketingslave.com/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
+<a href="https://marketingslave.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://marketingslave.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://marketingslave.com/getting-how-to-read-the-news-without-getting-overwhelmed-rig-2/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://marketingslave.com/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://marketingslave.com/getting-how-to-spot-low-quality-content-online-right-2/">getting how to spot low quality content online right 2</a> 
+<a href="https://marketingslave.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
+<a href="https://marketingslave.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
+<a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
+<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-editor-s-picks-worth-bookmarking-108-7/">guides reviews how tos editor s picks worth bookmarking 108 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-genuinely-cheap-flights-108-7/">guides reviews how tos for genuinely cheap flights 108 7</a> 
@@ -407,6 +422,7 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-reading-roundup-109-6/">guides reviews how tos a practical reading roundup 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-toolkit-for-readers-109-6/">guides reviews how tos a practical toolkit for readers 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-roundup-for-better-reading-online-109-6/">guides reviews how tos a roundup for better reading online 1</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-roundup-for-smarter-online-reading-109-6/">guides reviews how tos a roundup for smarter online reading </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-online-research-109-6/">guides reviews how tos a smarter guide to online research 10</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-reading-online-109-6/">guides reviews how tos a smarter guide to reading online 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-the-web-109-6/">guides reviews how tos a smarter guide to the web 109 6</a> 
@@ -439,11 +455,13 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-2/">guides reviews how tos for smarter online research 109 6 2</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-3/">guides reviews how tos for smarter online research 109 6 3</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-4/">guides reviews how tos for smarter online research 109 6 4</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-5/">guides reviews how tos for smarter online research 109 6 5</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6/">guides reviews how tos for smarter online research 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-reading-109-6/">guides reviews how tos for smarter safer online reading 109 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-research-109-6-2/">guides reviews how tos for smarter safer online research 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-research-109-6/">guides reviews how tos for smarter safer online research 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-navigating-online-casinos-and-crypto-109-1/">guides reviews how tos navigating online casinos and crypto </a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-compare-and-browse-smarter-109-6/">guides reviews how tos read compare and browse smarter 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-compare-and-learn-online-109-6/">guides reviews how tos read compare and learn online 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-content-better-109-6/">guides reviews how tos read online content better 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-with-confidence-109-6/">guides reviews how tos read online with confidence 109 6</a> 
@@ -784,21 +802,3 @@
 <a href="https://metromsk.se.net/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
 <a href="https://metromsk.se.net/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
 <a href="https://metromsk.se.net/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://metromsk.se.net/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
-<a href="https://metromsk.se.net/decentralized-autonomous-organizations-daos-explained-simply/">decentralized autonomous organizations daos explained simply</a> 
-<a href="https://metromsk.se.net/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://metromsk.se.net/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://metromsk.se.net/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
-<a href="https://metromsk.se.net/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://metromsk.se.net/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
-<a href="https://metromsk.se.net/garbage-disposal-troubleshooting-the-basics-every-homeowner/">garbage disposal troubleshooting the basics every homeowner</a> 
-<a href="https://metromsk.se.net/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://metromsk.se.net/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://metromsk.se.net/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://metromsk.se.net/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
-<a href="https://metromsk.se.net/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
-<a href="https://metromsk.se.net/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
-<a href="https://metromsk.se.net/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
-<a href="https://metromsk.se.net/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
-<a href="https://metromsk.se.net/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
-<a href="https://metromsk.se.net/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
