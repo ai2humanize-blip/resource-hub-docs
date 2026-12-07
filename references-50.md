@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ireplicadealers.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://ireplicadealers.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://ireplicadealers.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh-2/">a closer look at how to read the news without getting overwh</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
@@ -409,6 +412,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-decision-roundup-103-2/">guides reviews how tos a smarter crypto decision roundup 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-guide-roundup-103-2/">guides reviews how tos a smarter crypto guide roundup 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-baginda168-and-litigationlawyer-103-2/">guides reviews how tos baginda168 and litigationlawyer 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-bitcoin-etf-flow-guide-103-2/">guides reviews how tos bitcoin etf flow guide 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-fintech-essentials-103-2/">guides reviews how tos crypto and fintech essentials 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-markets-news-roundup-103-2/">guides reviews how tos crypto and markets news roundup 103 2</a> 
@@ -421,6 +425,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-stock-analysis-103-7/">guides reviews how tos for crypto and stock analysis 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-prices-and-market-insights-103-2/">guides reviews how tos for crypto prices and market insights</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-itil-azure-and-ai-art-prompts-103-2/">guides reviews how tos for itil azure and ai art prompts 103</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-learning-and-wellness-103-2/">guides reviews how tos for learning and wellness 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-policy-markets-and-crypto-103-2/">guides reviews how tos for policy markets and crypto 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-safer-play-and-smarter-tech-103-2/">guides reviews how tos for safer play and smarter tech 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-casino-decisions-103-2/">guides reviews how tos for smarter casino decisions 103 2</a> 
@@ -434,6 +439,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-3/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-4/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-job-searches-in-india-103-2/">guides reviews how tos for smarter job searches in india 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-sports-103-2/">guides reviews how tos for smarter news and sports 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-decisions-103-2/">guides reviews how tos for smarter safer decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-tech-choices-103-2/">guides reviews how tos for smarter safer tech choices 103 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliparty1.xyz/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
 <a href="https://jiliparty1.xyz/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
 <a href="https://jiliparty1.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://jiliparty1.xyz/a-readers-guide-to-advertising-and-editorial-standards/">a readers guide to advertising and editorial standards</a> 
-<a href="https://jiliparty1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://jiliparty1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://jiliparty1.xyz/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
-<a href="https://jiliparty1.xyz/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
-<a href="https://jiliparty1.xyz/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 

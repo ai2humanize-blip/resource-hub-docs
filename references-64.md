@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://marketingslave.com/how-html5-made-browser-games-good-again/">how html5 made browser games good again</a> 
+<a href="https://marketingslave.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-a-quick-guide-2/">how to avoid misinformation and hype a quick guide 2</a> 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply-2/">how to avoid misinformation and hype explained simply 2</a> 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-a-practical-guide/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://marketingslave.com/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
+<a href="https://marketingslave.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
+<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
 <a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
 <a href="https://marketingslave.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
 <a href="https://marketingslave.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
@@ -382,6 +397,7 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-research-guide-109-6-2/">guides reviews how tos a smarter online research guide 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-research-guide-109-6/">guides reviews how tos a smarter online research guide 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-read-online-109-6-2/">guides reviews how tos a smarter way to read online 109 6 2</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-read-online-109-6-3/">guides reviews how tos a smarter way to read online 109 6 3</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-read-online-109-6/">guides reviews how tos a smarter way to read online 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-research-109-6/">guides reviews how tos a smarter way to research 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-research-online-109-6-2/">guides reviews how tos a smarter way to research online 109 </a> 
@@ -404,12 +420,14 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-reading-109-6/">guides reviews how tos for smarter online reading 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-2/">guides reviews how tos for smarter online research 109 6 2</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-3/">guides reviews how tos for smarter online research 109 6 3</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6-4/">guides reviews how tos for smarter online research 109 6 4</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-online-research-109-6/">guides reviews how tos for smarter online research 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-reading-109-6/">guides reviews how tos for smarter safer online reading 109 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-research-109-6-2/">guides reviews how tos for smarter safer online research 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-for-smarter-safer-online-research-109-6/">guides reviews how tos for smarter safer online research 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-navigating-online-casinos-and-crypto-109-1/">guides reviews how tos navigating online casinos and crypto </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-compare-and-learn-online-109-6/">guides reviews how tos read compare and learn online 109 6</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-content-better-109-6/">guides reviews how tos read online content better 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-with-confidence-109-6/">guides reviews how tos read online with confidence 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-with-more-confidence-109-6/">guides reviews how tos read online with more confidence 109 </a> 
 <a href="https://marlonwayansnetworth.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
@@ -784,21 +802,3 @@
 <a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
 <a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
-<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
-<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-explained-simply-2/">how to fact check something in five minutes explained simply</a> 
-<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
-<a href="https://metromsk.se.net/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
-<a href="https://metromsk.se.net/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
-<a href="https://metromsk.se.net/how-to-find-reliable-how-to-guides-and-why-it-matters-2/">how to find reliable how to guides and why it matters 2</a> 
-<a href="https://metromsk.se.net/how-to-find-reliable-how-to-guides-and-why-it-matters/">how to find reliable how to guides and why it matters</a> 
-<a href="https://metromsk.se.net/how-to-find-reliable-how-to-guides-explained-simply/">how to find reliable how to guides explained simply</a> 
-<a href="https://metromsk.se.net/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://metromsk.se.net/how-to-get-the-most-out-of-online-guides-and-why-it-matters-2/">how to get the most out of online guides and why it matters </a> 
-<a href="https://metromsk.se.net/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
-<a href="https://metromsk.se.net/how-to-get-the-most-out-of-online-guides-the-basics-2/">how to get the most out of online guides the basics 2</a> 
-<a href="https://metromsk.se.net/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
-<a href="https://metromsk.se.net/how-to-guides-for-bangladeshi-government-services-and-docume/">how to guides for bangladeshi government services and docume</a> 
-<a href="https://metromsk.se.net/how-to-guides-for-nigerian-government-services-ids-and-permi/">how to guides for nigerian government services ids and permi</a> 
-<a href="https://metromsk.se.net/how-to-guides-for-philippine-government-ids-and-public-servi/">how to guides for philippine government ids and public servi</a> 
-<a href="https://metromsk.se.net/how-to-guides-for-south-african-ids-grants-and-services-what/">how to guides for south african ids grants and services what</a> 
-<a href="https://metromsk.se.net/how-to-navigate-indonesian-public-services-online/">how to navigate indonesian public services online</a> 

@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/a-readers-guide-to-advertising-and-editorial-standards/">a readers guide to advertising and editorial standards</a> 
+<a href="https://jiliparty1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://jiliparty1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://jiliparty1.xyz/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
+<a href="https://jiliparty1.xyz/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
+<a href="https://jiliparty1.xyz/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
 <a href="https://jiliparty1.xyz/air-quality-in-delhi-what-drives-the-city-s-pollution-and-ho/">air quality in delhi what drives the city s pollution and ho</a> 
 <a href="https://jiliparty1.xyz/an-overview-of-the-uk-electronic-travel-authorisation-eta/">an overview of the uk electronic travel authorisation eta</a> 
 <a href="https://jiliparty1.xyz/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
@@ -796,9 +802,3 @@
 <a href="https://landscape-paintings.net/breaking-down-the-latest-sports-trends-and-analytics-for-inf/">breaking down the latest sports trends and analytics for inf</a> 
 <a href="https://landscape-paintings.net/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
 <a href="https://landscape-paintings.net/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
-<a href="https://landscape-paintings.net/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
-<a href="https://landscape-paintings.net/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
-<a href="https://landscape-paintings.net/building-a-healthy-daily-reading-habit/">building a healthy daily reading habit</a> 
-<a href="https://landscape-paintings.net/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://landscape-paintings.net/business-finance-productivity-50-resources-worth-bookmarking-105-7/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://landscape-paintings.net/business-finance-productivity-a-comprehensive-guide-for-succ-105-7/">business finance productivity a comprehensive guide for succ</a> 

@@ -724,11 +724,14 @@
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-seo-roundup-102-1/">digital tools online resources a practical seo roundup 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-token-times-round-102-1/">digital tools online resources a practical token times round</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-roundup-for-better-decision-102-1/">digital tools online resources a roundup for better decision</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-safer-smarter-guide-102-1/">digital tools online resources a safer smarter guide 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-safer-smarter-roundup-102-1/">digital tools online resources a safer smarter roundup 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smart-practical-roundup-102-1/">digital tools online resources a smart practical roundup 102</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-everyday-guide-102-6/">digital tools online resources a smarter everyday guide 102 </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-everyday-toolkit-102-1/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-ivana-turf-guide-102-1/">digital tools online resources a smarter ivana turf guide 10</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-1-2/">digital tools online resources a smarter reading guide 102 1</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-1/">digital tools online resources a smarter reading guide 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-6/">digital tools online resources a smarter reading guide 102 6</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-way-to-learn-102-1/">digital tools online resources a smarter way to learn 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-careers-certs-ai-art-102-1/">digital tools online resources careers certs ai art 102 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
 <a href="https://insurance-thai.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://insurance-thai.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
-<a href="https://insurance-thai.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
-<a href="https://insurance-thai.com/getting-why-context-matters-when-reading-online-right-2/">getting why context matters when reading online right 2</a> 
-<a href="https://insurance-thai.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 

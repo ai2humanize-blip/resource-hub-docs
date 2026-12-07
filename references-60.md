@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-61.md) · [‹ prev](references-59.md)
 
+<a href="https://loblarehouse.com/how-ai-powered-apps-are-transforming-everyday-life-and-work/">how ai powered apps are transforming everyday life and work</a> 
+<a href="https://loblarehouse.com/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
+<a href="https://loblarehouse.com/how-classic-card-games-are-played/">how classic card games are played</a> 
+<a href="https://loblarehouse.com/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
+<a href="https://loblarehouse.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://loblarehouse.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
+<a href="https://loblarehouse.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://loblarehouse.com/how-to-bookmark-and-revisit-useful-resources-a-practical-guide/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://loblarehouse.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
 <a href="https://loblarehouse.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
 <a href="https://loblarehouse.com/how-to-build-a-personal-reading-list-a-practical-guide-2/">how to build a personal reading list a practical guide 2</a> 
 <a href="https://loblarehouse.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
@@ -793,12 +802,3 @@
 <a href="https://ls-boosting-produc-msro9yji.web.app/what-rsi-and-moving-averages-tell/">what rsi and moving averages tell</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/what-size-artwork-above-sofa/">what size artwork above sofa</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/what-smart-contract-audit-tells/">what smart contract audit tells</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-a-simple-framework-for-researching-any-to/">what to know about a simple framework for researching any to</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-building-a-healthy-daily-reading-habit/">what to know about building a healthy daily reading habit</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-get-the-most-out-of-online-guides/">what to know about how to get the most out of online guides</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
-<a href="https://ls-boosting-produc-msro9yji.web.app/what-to-know-about-making-sense-of-complex-topics-online/">what to know about making sense of complex topics online</a> 

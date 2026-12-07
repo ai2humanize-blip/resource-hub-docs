@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-50.md) · [‹ prev](references-48.md)
 
+<a href="https://insurance-thai.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://insurance-thai.com/getting-why-context-matters-when-reading-online-right-2/">getting why context matters when reading online right 2</a> 
+<a href="https://insurance-thai.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-10/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-11/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
 <a href="https://insurance-thai.com/guides-reviews-how-tos-50-resources-worth-bookmarking-102-8-12/">guides reviews how tos 50 resources worth bookmarking 102 8 </a> 
@@ -799,6 +802,3 @@
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource-2/">a closer look at how to bookmark and revisit useful resource</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-how-to-build-a-personal-reading-list-2/">a closer look at how to build a personal reading list 2</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
-<a href="https://ireplicadealers.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
