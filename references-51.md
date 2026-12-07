@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://jiliparty1.xyz/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
+<a href="https://jiliparty1.xyz/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
+<a href="https://jiliparty1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://jiliparty1.xyz/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
+<a href="https://jiliparty1.xyz/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
 <a href="https://jiliparty1.xyz/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
 <a href="https://jiliparty1.xyz/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
 <a href="https://jiliparty1.xyz/consider-the-meaning-and-origin/">consider the meaning and origin</a> 
@@ -796,9 +802,3 @@
 <a href="https://landscape-paintings.net/business-finance-productivity-coretax-npwp-id-crypto-105-7/">business finance productivity coretax npwp id crypto 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-crypto-cards-in-2026-105-7/">business finance productivity crypto cards in 2026 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-navigating-online-casinos-and-105-7/">business finance productivity navigating online casinos and </a> 
-<a href="https://landscape-paintings.net/business-finance-productivity-unique-baby-names-roundup-105-7/">business finance productivity unique baby names roundup 105 </a> 
-<a href="https://landscape-paintings.net/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
-<a href="https://landscape-paintings.net/classic-arcade-style-games-you-can-play-in-a-browser/">classic arcade style games you can play in a browser</a> 
-<a href="https://landscape-paintings.net/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
-<a href="https://landscape-paintings.net/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://landscape-paintings.net/comprehensive-guides-reviews-and-how-tos-navigating-legal-an-105-10/">comprehensive guides reviews and how tos navigating legal an</a> 
