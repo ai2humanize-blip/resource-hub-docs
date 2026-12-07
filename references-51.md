@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jiliparty1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://jiliparty1.xyz/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
+<a href="https://jiliparty1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://jiliparty1.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
+<a href="https://jiliparty1.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://jiliparty1.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
 <a href="https://jiliparty1.xyz/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
 <a href="https://jiliparty1.xyz/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
 <a href="https://jiliparty1.xyz/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
@@ -796,9 +802,3 @@
 <a href="https://landscape-paintings.net/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
 <a href="https://landscape-paintings.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic-2/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
 <a href="https://landscape-paintings.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
-<a href="https://landscape-paintings.net/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://landscape-paintings.net/digital-tools-and-online-resources-a-practical-roundup-105-8/">digital tools and online resources a practical roundup 105 8</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-10/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-2/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-3/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-4/">digital tools online resources 50 resources worth bookmarkin</a> 

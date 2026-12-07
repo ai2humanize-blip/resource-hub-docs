@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ireplicadealers.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find/">a closer look at why primary sources matter and how to find</a> 
+<a href="https://ireplicadealers.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://ireplicadealers.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
 <a href="https://ireplicadealers.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
 <a href="https://ireplicadealers.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
 <a href="https://ireplicadealers.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
@@ -384,6 +387,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-2/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-3/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-4/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-5/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2/">guides reviews how tos 50 resources worth bookmarking 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-better-coinnews-de-com-roundup-103-7/">guides reviews how tos a better coinnews de com roundup 103 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-casino-guide-for-smart-choices-103-2/">guides reviews how tos a casino guide for smart choices 103 </a> 
@@ -396,11 +400,13 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-guide-roundup-103-2/">guides reviews how tos a smarter crypto guide roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-bitcoin-etf-flow-guide-103-2/">guides reviews how tos bitcoin etf flow guide 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-fintech-essentials-103-2/">guides reviews how tos crypto and fintech essentials 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-markets-news-roundup-103-2/">guides reviews how tos crypto and markets news roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-signals-and-stock-checks-103-2/">guides reviews how tos crypto signals and stock checks 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-explore-etherelysium-resources-103-2/">guides reviews how tos explore etherelysium resources 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-better-online-research-103-7/">guides reviews how tos for better online research 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-a-practical-roundup-103-2/">guides reviews how tos for crypto a practical roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-blockchain-markets-103-2/">guides reviews how tos for crypto and blockchain markets 103</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-small-business-103-2/">guides reviews how tos for crypto and small business 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-and-stock-analysis-103-7/">guides reviews how tos for crypto and stock analysis 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-crypto-prices-and-market-insights-103-2/">guides reviews how tos for crypto prices and market insights</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-policy-markets-and-crypto-103-2/">guides reviews how tos for policy markets and crypto 103 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliparty1.xyz/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
 <a href="https://jiliparty1.xyz/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
 <a href="https://jiliparty1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://jiliparty1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://jiliparty1.xyz/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
-<a href="https://jiliparty1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://jiliparty1.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
-<a href="https://jiliparty1.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://jiliparty1.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
