@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ipfs.filebase.io/ipfs/Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR">Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G">QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv">QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmfYcwPpR3RbWafLfMWxGUV9x231xaunqZmWQ5QPuBHh4R">QmfYcwPpR3RbWafLfMWxGUV9x231xaunqZmWQ5QPuBHh4R</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
 <a href="https://ireplicadealers.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
@@ -408,6 +411,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-5/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-6/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-7/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-8/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2/">guides reviews how tos 50 resources worth bookmarking 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-better-coinnews-de-com-roundup-103-7/">guides reviews how tos a better coinnews de com roundup 103 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-casino-guide-for-smart-choices-103-2/">guides reviews how tos a casino guide for smart choices 103 </a> 
@@ -450,9 +454,11 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2-4/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-market-decisions-103-2/">guides reviews how tos for smarter crypto market decisions 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-research-and-learn-103-2/">guides reviews how tos for smarter crypto research and learn</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-everyday-choices-103-2/">guides reviews how tos for smarter everyday choices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-everyday-decisions-103-2/">guides reviews how tos for smarter everyday decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-job-searches-in-india-103-2/">guides reviews how tos for smarter job searches in india 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-sports-103-2/">guides reviews how tos for smarter news and sports 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-online-decisions-103-2/">guides reviews how tos for smarter online decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-decisions-103-2/">guides reviews how tos for smarter safer decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-safer-tech-choices-103-2/">guides reviews how tos for smarter safer tech choices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-xrp-crypto-and-bitcoin-etfs-103-7/">guides reviews how tos for xrp crypto and bitcoin etfs 103 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://jiliok1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://jiliok1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://jiliok1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://jiliok1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://jiliok1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://jiliok1.xyz/hello-world/">hello world</a> 
-<a href="https://jiliok1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://jiliok1.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://jiliok1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
