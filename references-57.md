@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/zakat-on-stocks.html">zakat on stocks</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/10-organic-living-tips-for-a-healthier-more-balanced-life.html">10 organic living tips for a healthier more balanced life</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-a-simple-framework-for-researching-any-topi.html">a closer look at a simple framework for researching any topi</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-build-a-personal-reading-list.html">a closer look at how to build a personal reading list</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-compare-sources-on-the-same-story.html">a closer look at how to compare sources on the same story</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic.html">a closer look at how to find balanced coverage of a topic</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-find-reliable-how-to-guides.html">a closer look at how to find reliable how to guides</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides.html">a closer look at how to get the most out of online guides</a> 
+<a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh.html">a closer look at how to read the news without getting overwh</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-spot-low-quality-content-online.html">a closer look at how to spot low quality content online</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini.html">a closer look at how to tell explainer journalism from opini</a> 
 <a href="https://linkstacks.sfo3.digitaloceanspaces.com/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy.html">a closer look at how to tell if a website is trustworthy</a> 
@@ -793,12 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/07/161516.html">161516</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/161546.html">161546</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/161625.html">161625</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/161707.html">161707</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/162839.html">162839</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/162850.html">162850</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/162911.html">162911</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/162927.html">162927</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/164120.html">164120</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/164123.html">164123</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/164144.html">164144</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/165306.html">165306</a> 
