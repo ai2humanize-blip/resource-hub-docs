@@ -718,7 +718,9 @@
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-digital-toolkit-102-1/">digital tools online resources a practical digital toolkit 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-guide-102-1/">digital tools online resources a practical guide 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-online-roundup-102-1/">digital tools online resources a practical online roundup 10</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-research-guide-102-1/">digital tools online resources a practical research guide 10</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-102-1-2/">digital tools online resources a practical roundup 102 1 2</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-102-1-3/">digital tools online resources a practical roundup 102 1 3</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-102-1/">digital tools online resources a practical roundup 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-guide-102-1-2/">digital tools online resources a practical roundup guide 102</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-practical-roundup-guide-102-1/">digital tools online resources a practical roundup guide 102</a> 
@@ -732,6 +734,7 @@
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-everyday-guide-102-6/">digital tools online resources a smarter everyday guide 102 </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-everyday-toolkit-102-1/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-ivana-turf-guide-102-1/">digital tools online resources a smarter ivana turf guide 10</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-learning-roundup-102-1/">digital tools online resources a smarter learning roundup 10</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-1-2/">digital tools online resources a smarter reading guide 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-1-3/">digital tools online resources a smarter reading guide 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-a-smarter-reading-guide-102-1-4/">digital tools online resources a smarter reading guide 102 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://insurance-thai.com/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
 <a href="https://insurance-thai.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
 <a href="https://insurance-thai.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://insurance-thai.com/getjobsnews/">getjobsnews</a> 
-<a href="https://insurance-thai.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
-<a href="https://insurance-thai.com/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 

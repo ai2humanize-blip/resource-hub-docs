@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ipfs.filebase.io/ipfs/QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ">QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB">QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB</a> 
+<a href="https://ipfs.filebase.io/ipfs/Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd">Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd</a> 
 <a href="https://ipfs.filebase.io/ipfs/Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR">Qmf7vdu1LVTjSxgsnt5y1H8pFfeau7jE4MQtvw4BQDfwZR</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G">QmfDbqc7YwiZ2BWEonFDMhktgiGWy9zVjQLCwyxANZSE3G</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv">QmfN8DH3UQJ2Uj3P1xbACksGtCU4JoHZ2nM9rGvnFbxvvv</a> 
@@ -405,6 +408,7 @@
 <a href="https://ireplicadealers.com/getting-why-niche-blogs-still-matter-right-2/">getting why niche blogs still matter right 2</a> 
 <a href="https://ireplicadealers.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://ireplicadealers.com/government-jobs-india/">government jobs india</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-16-resources-worth-bookmarking-103-2/">guides reviews how tos 16 resources worth bookmarking 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-2/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-3/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-4/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
@@ -426,6 +430,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-decision-roundup-103-2/">guides reviews how tos a smarter crypto decision roundup 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-guide-roundup-103-2/">guides reviews how tos a smarter crypto guide roundup 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-home-roundup-103-2/">guides reviews how tos a smarter home roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-baginda168-and-litigationlawyer-103-2/">guides reviews how tos baginda168 and litigationlawyer 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-bitcoin-etf-flow-guide-103-2/">guides reviews how tos bitcoin etf flow guide 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-crypto-and-fintech-essentials-103-2/">guides reviews how tos crypto and fintech essentials 103 2</a> 
@@ -465,6 +470,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-gme-hbar-and-ondo-insights-103-7/">guides reviews how tos gme hbar and ondo insights 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-json-base64-and-blockchain-103-2/">guides reviews how tos json base64 and blockchain 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-kerala-lottery-xrp-and-bitcoin-103-2/">guides reviews how tos kerala lottery xrp and bitcoin 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-making-sense-of-crypto-prices-103-2/">guides reviews how tos making sense of crypto prices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-smart-choices-for-modern-life-103-2/">guides reviews how tos smart choices for modern life 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-smarter-digital-and-offline-choices-103-2/">guides reviews how tos smarter digital and offline choices 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-your-practical-resource-roundup-103-2/">guides reviews how tos your practical resource roundup 103 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://jade-tapioca-2356ad.netlify.app/how-ai-powered-apps-are-revolutionizing-daily-life.html">how ai powered apps are revolutionizing daily life</a> 
 <a href="https://jazzy-kataifi-a35f21.netlify.app/banner-ad-sites.html">banner ad sites</a> 
 <a href="https://jiliok1.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://jiliok1.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://jiliok1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://jiliok1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://jiliok1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://jiliok1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://jiliok1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
