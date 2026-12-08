@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-52.md) · [‹ prev](references-50.md)
 
+<a href="https://jade-frangipane-89c0aa.netlify.app/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
+<a href="https://jade-kleicha-7f0232.netlify.app/uk-gambling-age-explained.html">uk gambling age explained</a> 
+<a href="https://jade-longma-010dbd.netlify.app/bitcoincasinosnews.html">bitcoincasinosnews</a> 
+<a href="https://jade-tapioca-2356ad.netlify.app/how-ai-powered-apps-are-revolutionizing-daily-life.html">how ai powered apps are revolutionizing daily life</a> 
+<a href="https://jazzy-kataifi-a35f21.netlify.app/banner-ad-sites.html">banner ad sites</a> 
+<a href="https://jiliok1.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
 <a href="https://jiliok1.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
 <a href="https://jiliok1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://jiliok1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
@@ -796,9 +802,3 @@
 <a href="https://landscape-paintings.net/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
 <a href="https://landscape-paintings.net/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://landscape-paintings.net/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
-<a href="https://landscape-paintings.net/a-closer-look-at-what-to-look-for-in-a-good-news-website/">a closer look at what to look for in a good news website</a> 
-<a href="https://landscape-paintings.net/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
-<a href="https://landscape-paintings.net/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://landscape-paintings.net/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://landscape-paintings.net/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://landscape-paintings.net/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 

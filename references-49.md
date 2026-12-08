@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-50.md) · [‹ prev](references-48.md)
 
+<a href="https://insurance-thai.com/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
+<a href="https://insurance-thai.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://insurance-thai.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
 <a href="https://insurance-thai.com/getjobsnews/">getjobsnews</a> 
 <a href="https://insurance-thai.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
 <a href="https://insurance-thai.com/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
@@ -799,6 +802,3 @@
 <a href="https://ipfs.filebase.io/ipfs/QmeGjMYESFYdXk1QtebYnPNMW1yZ69KaceVKusNpvY89kp">QmeGjMYESFYdXk1QtebYnPNMW1yZ69KaceVKusNpvY89kp</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmebwZtdC1JhNASjFsfFhWzUpGmoS5uF6GwRfEwTemtzXV">QmebwZtdC1JhNASjFsfFhWzUpGmoS5uF6GwRfEwTemtzXV</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmecPBf5ENSm91H1ZpqvnjPYdMLT8rCs2u632DZj8vWyTZ">QmecPBf5ENSm91H1ZpqvnjPYdMLT8rCs2u632DZj8vWyTZ</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU">QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c">QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c</a> 
-<a href="https://ipfs.filebase.io/ipfs/QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW">QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW</a> 

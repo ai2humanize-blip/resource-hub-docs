@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ipfs.filebase.io/ipfs/QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU">QmeduHUVCBTqzhauVECfUPYGKFn9kFy9uQem9jyZ69AVsU</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c">QmeozSeEjBEoN5HRqrvaHMT5iE9LpBSYEbdV1p5KGh8R4c</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW">QmesEKnMXgZ98PiNmTxJqHnRrHvnv2akk8RVWxtdz22pQW</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ">QmeurAt6GcJVXChqZecvudyD4RLFrT9rkRWyVVJ7KeYhxQ</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB">QmeyFbdhgZvNVj8hwr1JVaYUqq5ShN496iwMrDAbTLaiEB</a> 
 <a href="https://ipfs.filebase.io/ipfs/Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd">Qmf4rpegQPCF6Ei2CBRchroLTkgPZ7XC5nJd9iNvQLM5nd</a> 
@@ -388,6 +391,7 @@
 <a href="https://ireplicadealers.com/finding-a-unique-baby-name-without-going-too-far-a-practical/">finding a unique baby name without going too far a practical</a> 
 <a href="https://ireplicadealers.com/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
 <a href="https://ireplicadealers.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://ireplicadealers.com/footyntel-guides-reviews-how-tos-a-football-reader-s-guide-103-2/">footyntel guides reviews how tos a football reader s guide 1</a> 
 <a href="https://ireplicadealers.com/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
 <a href="https://ireplicadealers.com/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
 <a href="https://ireplicadealers.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
@@ -425,6 +429,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-reader-s-roundup-103-2/">guides reviews how tos a practical reader s roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-resource-roundup-103-7/">guides reviews how tos a practical resource roundup 103 7</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-roundup-for-readers-103-2/">guides reviews how tos a practical roundup for readers 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-token-times-roundup-103-2/">guides reviews how tos a practical token times roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-round-up-worth-bookmarking-103-2/">guides reviews how tos a round up worth bookmarking 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-roundup-of-helpful-explainer-sites-103-2/">guides reviews how tos a roundup of helpful explainer sites </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
@@ -461,6 +466,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-crypto-research-and-learn-103-2/">guides reviews how tos for smarter crypto research and learn</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-everyday-choices-103-2/">guides reviews how tos for smarter everyday choices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-everyday-decisions-103-2/">guides reviews how tos for smarter everyday decisions 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-football-analysis-103-2/">guides reviews how tos for smarter football analysis 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-job-searches-in-india-103-2/">guides reviews how tos for smarter job searches in india 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-sports-103-2/">guides reviews how tos for smarter news and sports 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-online-decisions-103-2/">guides reviews how tos for smarter online decisions 103 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://ireplicadealers.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-matters/">why primary sources matter and how to find them and why it m</a> 
 <a href="https://ireplicadealers.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
 <a href="https://jade-beijinho-3b8585.netlify.app/getting-how-to-compare-sources-on-the-same-story-right.html">getting how to compare sources on the same story right</a> 
-<a href="https://jade-frangipane-89c0aa.netlify.app/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
-<a href="https://jade-kleicha-7f0232.netlify.app/uk-gambling-age-explained.html">uk gambling age explained</a> 
-<a href="https://jade-longma-010dbd.netlify.app/bitcoincasinosnews.html">bitcoincasinosnews</a> 
-<a href="https://jade-tapioca-2356ad.netlify.app/how-ai-powered-apps-are-revolutionizing-daily-life.html">how ai powered apps are revolutionizing daily life</a> 
-<a href="https://jazzy-kataifi-a35f21.netlify.app/banner-ad-sites.html">banner ad sites</a> 
-<a href="https://jiliok1.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
