@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-and-why-it-matters.html">why context matters when reading online and why it matters</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-explained-simply.html">why context matters when reading online explained simply</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-the-basics.html">why context matters when reading online the basics</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online.html">why context matters when reading online</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-indie-games-are-having-their-best-year.html">why indie games are having their best year</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-market-cap-can-be-misleading-in-crypto.html">why market cap can be misleading in crypto</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-niche-blogs-still-matter-a-practical-guide.html">why niche blogs still matter a practical guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-niche-blogs-still-matter-explained-simply.html">why niche blogs still matter explained simply</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-primary-sources-matter-and-how-to-find-them-a-practical-.html">why primary sources matter and how to find them a practical</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid.html">why primary sources matter and how to find them a quick guid</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m.html">why primary sources matter and how to find them and why it m</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-primary-sources-matter-and-how-to-find-them.html">why primary sources matter and how to find them</a> 
@@ -793,12 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/07/150829.html">150829</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/150851.html">150851</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/150901.html">150901</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/152128.html">152128</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/152145.html">152145</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/152154.html">152154</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/152234.html">152234</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/153451.html">153451</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/153509.html">153509</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/154737.html">154737</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/154807.html">154807</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/154810.html">154810</a> 

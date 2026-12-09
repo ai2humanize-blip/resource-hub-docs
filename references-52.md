@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-53.md) · [‹ prev](references-51.md)
 
+<a href="https://labmagickite.com/what-makes-an-explainer-article-genuinely-useful-the-basics/">what makes an explainer article genuinely useful the basics</a> 
+<a href="https://labmagickite.com/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
+<a href="https://labmagickite.com/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
+<a href="https://labmagickite.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
+<a href="https://labmagickite.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
+<a href="https://labmagickite.com/what-to-know-about-how-to-organize-the-information-you-find-online/">what to know about how to organize the information you find </a> 
 <a href="https://labmagickite.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
 <a href="https://labmagickite.com/what-to-know-about-simple-habits-of-a-smart-internet-reader-2/">what to know about simple habits of a smart internet reader </a> 
 <a href="https://labmagickite.com/what-to-know-about-simple-habits-of-a-smart-internet-reader/">what to know about simple habits of a smart internet reader</a> 
@@ -101,6 +107,7 @@
 <a href="https://landscape-paintings.net/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://landscape-paintings.net/digital-tools-and-online-resources-a-practical-roundup-105-8/">digital tools and online resources a practical roundup 105 8</a> 
 <a href="https://landscape-paintings.net/digital-tools-and-online-resources-for-better-crypto-researc-105-3/">digital tools and online resources for better crypto researc</a> 
+<a href="https://landscape-paintings.net/digital-tools-and-online-resources-for-better-debt-decisions-105-3/">digital tools and online resources for better debt decisions</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-50-resources-worth-bookmarkin-105-3-12/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -158,6 +165,7 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-a-smarter-everyday-toolkit-105-3/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-casino-entertainment-guide-105-3/">digital tools online resources casino entertainment guide 10</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-crypto-market-insights-105-3/">digital tools online resources crypto market insights 105 3</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-crypto-policy-roundup-105-3/">digital tools online resources crypto policy roundup 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-crypto-research-roundup-105-3/">digital tools online resources crypto research roundup 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-essential-online-roundup-105-3/">digital tools online resources essential online roundup 105 </a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-a-better-linux-desktop-105-3/">digital tools online resources for a better linux desktop 10</a> 
@@ -174,6 +182,7 @@
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-market-insight-105-3/">digital tools online resources for crypto market insight 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-market-news-105-3/">digital tools online resources for crypto market news 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-npwp-and-namaz-105-3/">digital tools online resources for crypto npwp and namaz 105</a> 
+<a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-policy-insight-105-3/">digital tools online resources for crypto policy insight 105</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-crypto-research-105-3/">digital tools online resources for crypto research 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-learning-and-crypto-105-3/">digital tools online resources for learning and crypto 105 3</a> 
 <a href="https://landscape-paintings.net/digital-tools-online-resources-for-names-and-translation-105-8/">digital tools online resources for names and translation 105</a> 
@@ -793,12 +802,3 @@
 <a href="https://lapzoocom.it.com/comprehensive-guides-reviews-how-tos-for-everyday-life-31-9/">comprehensive guides reviews how tos for everyday life 31 9</a> 
 <a href="https://lapzoocom.it.com/comprehensive-guides-reviews-how-tos-for-indian-law-and-kera-31-9/">comprehensive guides reviews how tos for indian law and kera</a> 
 <a href="https://lapzoocom.it.com/comprehensive-guides-reviews-how-tos-your-go-to-resource-31-9/">comprehensive guides reviews how tos your go to resource 31 </a> 
-<a href="https://lapzoocom.it.com/comprehensive-guides-reviews-how-tos-your-go-to-resource-rou-31-9/">comprehensive guides reviews how tos your go to resource rou</a> 
-<a href="https://lapzoocom.it.com/comprehensive-guides-reviews-how-tos-your-ultimate-resource-31-9/">comprehensive guides reviews how tos your ultimate resource </a> 
-<a href="https://lapzoocom.it.com/comprendre-les-paris-hippiques-les-bases/">comprendre les paris hippiques les bases</a> 
-<a href="https://lapzoocom.it.com/consumer-technology-reviews-and-buying-guides-what-to-know/">consumer technology reviews and buying guides what to know</a> 
-<a href="https://lapzoocom.it.com/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://lapzoocom.it.com/creating-online-polls-and-surveys-and-reading-results-what-t/">creating online polls and surveys and reading results what t</a> 
-<a href="https://lapzoocom.it.com/crypto-news-today-navigating-the-latest-trends-and-developme-31-8/">crypto news today navigating the latest trends and developme</a> 
-<a href="https://lapzoocom.it.com/cryptocurrency-news-and-market-explainers-what-to-know/">cryptocurrency news and market explainers what to know</a> 
-<a href="https://lapzoocom.it.com/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
