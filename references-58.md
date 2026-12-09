@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/125036.html">125036</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/130329.html">130329</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/130415.html">130415</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/130452.html">130452</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/130516.html">130516</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/131704.html">131704</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/131730.html">131730</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/131807.html">131807</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/131835.html">131835</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/133055.html">133055</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/133103.html">133103</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/133124.html">133124</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/how-ai-is-revolutionizing-news-reporting-current-trends-and/">how ai is revolutionizing news reporting current trends and</a> 
 <a href="https://llmseoservices.org/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
 <a href="https://llmseoservices.org/how-ai-powered-apps-are-transforming-our-daily-lives/">how ai powered apps are transforming our daily lives</a> 
-<a href="https://llmseoservices.org/how-ai-powered-apps-are-transforming-our-digital-lives/">how ai powered apps are transforming our digital lives</a> 
-<a href="https://llmseoservices.org/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://llmseoservices.org/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://llmseoservices.org/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
-<a href="https://llmseoservices.org/how-dailywatchreports-is-transforming-news-consumption-in-in/">how dailywatchreports is transforming news consumption in in</a> 
-<a href="https://llmseoservices.org/how-elearning-is-transforming-professional-development-and-c/">how elearning is transforming professional development and c</a> 
-<a href="https://llmseoservices.org/how-optimistindia-revolutionizes-digital-marketing-strategie/">how optimistindia revolutionizes digital marketing strategie</a> 
-<a href="https://llmseoservices.org/how-to-avoid-misinformation-and-hype-a-practical-guide-2/">how to avoid misinformation and hype a practical guide 2</a> 
-<a href="https://llmseoservices.org/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 

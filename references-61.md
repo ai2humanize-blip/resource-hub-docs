@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-choose-scarf-you-should-know-before/">how to choose scarf you should know before</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
@@ -793,12 +802,3 @@
 <a href="https://ls-do-not-sell-my-info-muyjmufc-imncw2y54a-uc.a.run.app">ls-do-not-sell-my-info-muyjmufc-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-do-not-sell-my-info-muyjmzl2-imncw2y54a-uc.a.run.app">ls-do-not-sell-my-info-muyjmzl2-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-doua-al-qounout-muxispin.wasmer.app/">ls-doua-al-qounout-muxispin.wasmer.app</a> 
-<a href="https://ls-doua-al-qounout-muxit1vx.wasmer.app/">ls-doua-al-qounout-muxit1vx.wasmer.app</a> 
-<a href="https://ls-doua-al-qounout-muxit9av.wasmer.app/">ls-doua-al-qounout-muxit9av.wasmer.app</a> 
-<a href="https://ls-ecoonomia-muxvtrv3-imncw2y54a-uc.a.run.app">ls-ecoonomia-muxvtrv3-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-ecoonomia-muxvuk9s-imncw2y54a-uc.a.run.app">ls-ecoonomia-muxvuk9s-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-ecoonomia-muxvusv1-imncw2y54a-uc.a.run.app">ls-ecoonomia-muxvusv1-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-ecoonomia-muxvvwrv-imncw2y54a-uc.a.run.app">ls-ecoonomia-muxvvwrv-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-ecoonomia-muxvwpab-imncw2y54a-uc.a.run.app">ls-ecoonomia-muxvwpab-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-embracing-timel-msrzmiz6.firebaseapp.com/">ls-embracing-timel-msrzmiz6.firebaseapp.com</a> 
-<a href="https://ls-embracing-timel-msrzmiz6.web.app/">ls-embracing-timel-msrzmiz6.web.app</a> 

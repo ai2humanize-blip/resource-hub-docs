@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://magicly.bio/1mother/A-few-independent-websites-worth-bookmarking">A few independent websites worth bookmarking</a> 
+<a href="https://magicly.bio/1mother/Independent-sites-and-tools-worth-a-look">Independent sites and tools worth a look</a> 
+<a href="https://magicly.bio/1mother/Independent-websites-worth-bookmarking-a-reading-list">Independent websites worth bookmarking a reading list</a> 
+<a href="https://magicly.bio/1mother/More-independent-publications-to-explore">More independent publications to explore</a> 
+<a href="https://magnificent-dusk-3af8ef.netlify.app/what-to-know-about-simple-habits-of-a-smart-internet-reader.html">what to know about simple habits of a smart internet reader</a> 
+<a href="https://magnificent-kulfi-9ab25c.netlify.app/daily-results-today.html">daily results today</a> 
+<a href="https://magnificent-pony-e115be.netlify.app/a-closer-look-at-what-makes-an-explainer-article-genuinely-u.html">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://magnificent-zabaione-cf1f35.netlify.app/a-simple-framework-for-researching-any-topic-online.html">a simple framework for researching any topic online</a> 
+<a href="https://majestic-cactus-fd363c.netlify.app/fear-greed.html">fear greed</a> 
+<a href="https://majestic-custard-9e5f7f.netlify.app/todaykeralalotteryresult.html">todaykeralalotteryresult</a> 
+<a href="https://majestic-paprenjak-189627.netlify.app/best-time-to-visit-japan.html">best time to visit japan</a> 
+<a href="https://marketingslave.com/a-beginner-s-guide-to-understanding-ai-image-generation/">a beginner s guide to understanding ai image generation</a> 
 <a href="https://marketingslave.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
 <a href="https://marketingslave.com/a-closer-look-at-how-to-build-a-personal-reading-list-2/">a closer look at how to build a personal reading list 2</a> 
 <a href="https://marketingslave.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
@@ -113,6 +125,7 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-23/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-24/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-25/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-26/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-50-resources-worth-bookmarkin-108-5-5/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -139,6 +152,7 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-research-guide-108-5/">digital tools online resources a practical research guide 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-10-2/">digital tools online resources a practical roundup 108 10 2</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-10/">digital tools online resources a practical roundup 108 10</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-5-10/">digital tools online resources a practical roundup 108 5 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-5-2/">digital tools online resources a practical roundup 108 5 2</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-5-3/">digital tools online resources a practical roundup 108 5 3</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-practical-roundup-108-5-4/">digital tools online resources a practical roundup 108 5 4</a> 
@@ -186,6 +200,7 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-for-display-advertising-108-5/">digital tools online resources for display advertising 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-everyday-nigerian-tasks-108-5/">digital tools online resources for everyday nigerian tasks 1</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-gambling-and-crypto-108-5/">digital tools online resources for gambling and crypto 108 5</a> 
+<a href="https://marketingslave.com/digital-tools-online-resources-for-government-services-108-5/">digital tools online resources for government services 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-number-games-in-india-108-5/">digital tools online resources for number games in india 108</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-play-charts-results-108-5/">digital tools online resources for play charts results 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-browsing-108-5/">digital tools online resources for smarter browsing 108 5</a> 
@@ -643,6 +658,7 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-2/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-20/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-21/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-22/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-3/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-4/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-5/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
@@ -653,10 +669,12 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6/">guides reviews how tos 50 resources worth bookmarking 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-field-guide-for-smart-readers-109-6/">guides reviews how tos a field guide for smart readers 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-map-of-the-independent-web-109-6/">guides reviews how tos a map of the independent web 109 6</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-map-of-useful-web-resources-109-6/">guides reviews how tos a map of useful web resources 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-better-reading-109-6/">guides reviews how tos a practical guide to better reading 1</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-better-research-109-6/">guides reviews how tos a practical guide to better research </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-reading-online-109-6/">guides reviews how tos a practical guide to reading online 1</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-smart-research-109-6/">guides reviews how tos a practical guide to smart research 1</a> 
+<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-map-of-the-useful-web-109-6/">guides reviews how tos a practical map of the useful web 109</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-map-of-the-web-109-6/">guides reviews how tos a practical map of the web 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-online-resource-roundup-109-6/">guides reviews how tos a practical online resource roundup 1</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-reader-s-map-of-the-web-109-6/">guides reviews how tos a practical reader s map of the web 1</a> 
@@ -784,21 +802,3 @@
 <a href="https://marlonwayansnetworth.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
 <a href="https://marlonwayansnetworth.com/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
 <a href="https://marlonwayansnetworth.com/how-to-tell-explainer-journalism-from-opinion-explained-simp/">how to tell explainer journalism from opinion explained simp</a> 
-<a href="https://marlonwayansnetworth.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://marlonwayansnetworth.com/how-to-use-the-web-to-learn-a-new-skill-a-quick-guide/">how to use the web to learn a new skill a quick guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-watch-a-movie-franchise-in-the-right-order/">how to watch a movie franchise in the right order</a> 
-<a href="https://marlonwayansnetworth.com/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
-<a href="https://marlonwayansnetworth.com/making-sense-of-complex-topics-online-a-practical-guide/">making sense of complex topics online a practical guide</a> 
-<a href="https://marlonwayansnetworth.com/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
-<a href="https://marlonwayansnetworth.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
-<a href="https://marlonwayansnetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-109-7-2/">marketing seo growth 50 resources worth bookmarking 109 7 2</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-109-7-3/">marketing seo growth 50 resources worth bookmarking 109 7 3</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-109-7-4/">marketing seo growth 50 resources worth bookmarking 109 7 4</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-109-7-5/">marketing seo growth 50 resources worth bookmarking 109 7 5</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-109-7/">marketing seo growth 50 resources worth bookmarking 109 7</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-a-better-independent-resource-roundup-109-7/">marketing seo growth a better independent resource roundup 1</a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-a-guide-to-smarter-online-research-109-7/">marketing seo growth a guide to smarter online research 109 </a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-a-practical-digital-decision-guide-109-7/">marketing seo growth a practical digital decision guide 109 </a> 
-<a href="https://marlonwayansnetworth.com/marketing-seo-growth-a-practical-digital-life-roundup-109-7/">marketing seo growth a practical digital life roundup 109 7</a> 
