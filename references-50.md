@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ipfs.filebase.io/ipfs/Qmc7Tj7NpXDohUWAKMaR36TYSQrvzmkzR6GTL7CDEDxFYW">Qmc7Tj7NpXDohUWAKMaR36TYSQrvzmkzR6GTL7CDEDxFYW</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmcBf4ZBsovyRtUMq153bJT97aPmc1dN1cBPZeyGExJ3Bk">QmcBf4ZBsovyRtUMq153bJT97aPmc1dN1cBPZeyGExJ3Bk</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmcHc38af2rD4RhpGejYKMBrrL3bmUrQs4GELHK2UAzzsk">QmcHc38af2rD4RhpGejYKMBrrL3bmUrQs4GELHK2UAzzsk</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmcHvB1iqYxsc3qaSCxMgYrmgHgMxwn9V9hrkujtXszsCT">QmcHvB1iqYxsc3qaSCxMgYrmgHgMxwn9V9hrkujtXszsCT</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmcNFdauygJV4uv18EaJ724vZi9z92B7tpwLEigqffNyki">QmcNFdauygJV4uv18EaJ724vZi9z92B7tpwLEigqffNyki</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmcPPciwp8rJ1tQTR6PV2q4sYDhM2cD52VNpiF26HN638F">QmcPPciwp8rJ1tQTR6PV2q4sYDhM2cD52VNpiF26HN638F</a> 
@@ -445,6 +448,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-16-resources-worth-bookmarking-103-2/">guides reviews how tos 16 resources worth bookmarking 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-10/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-11/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-12/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-2/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-3/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-4/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
@@ -512,6 +516,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-internet-decisions-103-2/">guides reviews how tos for smarter internet decisions 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-job-searches-in-india-103-2/">guides reviews how tos for smarter job searches in india 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-more-focused-reading-103-2/">guides reviews how tos for smarter more focused reading 103 </a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-better-decisions-103-2/">guides reviews how tos for smarter news and better decisions</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-news-and-sports-103-2/">guides reviews how tos for smarter news and sports 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-online-decisions-103-2-2/">guides reviews how tos for smarter online decisions 103 2 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-for-smarter-online-decisions-103-2/">guides reviews how tos for smarter online decisions 103 2</a> 
@@ -527,6 +532,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-making-sense-of-crypto-prices-103-2/">guides reviews how tos making sense of crypto prices 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-practical-home-fixes-explained-103-2/">guides reviews how tos practical home fixes explained 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-read-learn-and-browse-smarter-103-2/">guides reviews how tos read learn and browse smarter 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-read-research-and-learn-smarter-103-2/">guides reviews how tos read research and learn smarter 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-read-the-web-more-wisely-103-2/">guides reviews how tos read the web more wisely 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-smart-choices-for-modern-life-103-2/">guides reviews how tos smart choices for modern life 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-smarter-digital-and-offline-choices-103-2/">guides reviews how tos smarter digital and offline choices 1</a> 
@@ -796,9 +802,3 @@
 <a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-practi/">understanding cryptocurrency bitcoin and blockchain a practi</a> 
 <a href="https://ireplicadealers.com/understanding-digital-literacy-2/">understanding digital literacy 2</a> 
 <a href="https://ireplicadealers.com/understanding-digital-literacy-a-quick-guide/">understanding digital literacy a quick guide</a> 
-<a href="https://ireplicadealers.com/understanding-digital-literacy/">understanding digital literacy</a> 
-<a href="https://ireplicadealers.com/understanding-fabric-types-and-how-to-care-for-them/">understanding fabric types and how to care for them</a> 
-<a href="https://ireplicadealers.com/understanding-football-statistics-points-goal-difference-and/">understanding football statistics points goal difference and</a> 
-<a href="https://ireplicadealers.com/understanding-how-search-engines-rank-pages-a-practical-guid/">understanding how search engines rank pages a practical guid</a> 
-<a href="https://ireplicadealers.com/understanding-how-search-engines-rank-pages-and-why-it-matte-2/">understanding how search engines rank pages and why it matte</a> 
-<a href="https://ireplicadealers.com/understanding-how-search-engines-rank-pages-and-why-it-matte/">understanding how search engines rank pages and why it matte</a> 

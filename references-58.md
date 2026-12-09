@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/142540.html">142540</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/142623.html">142623</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/142646.html">142646</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/143840.html">143840</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/143902.html">143902</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/143905.html">143905</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/143911.html">143911</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/143917.html">143917</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/145304.html">145304</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/145320.html">145320</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/145334.html">145334</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/145357.html">145357</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
 <a href="https://llmseoservices.org/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
 <a href="https://llmseoservices.org/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
-<a href="https://llmseoservices.org/how-to-find-balanced-coverage-of-a-topic-a-quick-guide/">how to find balanced coverage of a topic a quick guide</a> 
-<a href="https://llmseoservices.org/how-to-find-balanced-coverage-of-a-topic-explained-simply/">how to find balanced coverage of a topic explained simply</a> 
-<a href="https://llmseoservices.org/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
-<a href="https://llmseoservices.org/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
-<a href="https://llmseoservices.org/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
-<a href="https://llmseoservices.org/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
-<a href="https://llmseoservices.org/how-to-guides-for-bangladeshi-government-services-and-docume/">how to guides for bangladeshi government services and docume</a> 
-<a href="https://llmseoservices.org/how-to-guides-for-nigerian-government-services-ids-and-permi/">how to guides for nigerian government services ids and permi</a> 
-<a href="https://llmseoservices.org/how-to-guides-for-philippine-government-ids-and-public-servi/">how to guides for philippine government ids and public servi</a> 

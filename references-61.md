@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-set-up-crypto-wallet/">how to set up crypto wallet</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-tell-explainer-journalism-from-opinion-a-quick-guide/">how to tell explainer journalism from opinion a quick guide</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-transfer-photos-from-iphone-to-laptop/">how to transfer photos from iphone to laptop</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/how-to-unclog-drain/">how to unclog drain</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
@@ -793,12 +802,3 @@
 <a href="https://ls-exploring-the-v-msrndod4.web.app/">ls-exploring-the-v-msrndod4.web.app</a> 
 <a href="https://ls-exploring-the-v-msrnoghb.firebaseapp.com/">ls-exploring-the-v-msrnoghb.firebaseapp.com</a> 
 <a href="https://ls-exploring-the-v-msrnoghb.web.app/">ls-exploring-the-v-msrnoghb.web.app</a> 
-<a href="https://ls-exploring-the-vibrant-world-of-independent--ms-imncw2y54a-uc.a.run.app">ls-exploring-the-vibrant-world-of-independent--ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-exploring-the-vibrant-world-of-independent-music-cu.ai2hmnz-rhub.workers.dev/">ls-exploring-the-vibrant-world-of-independent-music-cu.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-font-pairing-resources-worth-bookmark-mu48c71y.wasmer.app/">ls-font-pairing-resources-worth-bookmark-mu48c71y.wasmer.app</a> 
-<a href="https://ls-footyntel-mv5ov2h9.wasmer.app/">ls-footyntel-mv5ov2h9.wasmer.app</a> 
-<a href="https://ls-footyntel-mv5ovgc6.wasmer.app/">ls-footyntel-mv5ovgc6.wasmer.app</a> 
-<a href="https://ls-footyntel-mv5owmec-imncw2y54a-uc.a.run.app">ls-footyntel-mv5owmec-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-garbage-disposal-not-draining-mwj89ow4.wasmer.app/">ls-garbage-disposal-not-draining-mwj89ow4.wasmer.app</a> 
-<a href="https://ls-garbage-disposal-not-draining-mwj89t70.wasmer.app/">ls-garbage-disposal-not-draining-mwj89t70.wasmer.app</a> 
-<a href="https://ls-garbage-disposal-not-draining-mwj8ael3.wasmer.app/">ls-garbage-disposal-not-draining-mwj8ael3.wasmer.app</a> 
