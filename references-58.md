@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/154814.html">154814</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/160112.html">160112</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/160138.html">160138</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/160207.html">160207</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/160239.html">160239</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/161509.html">161509</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/161516.html">161516</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/161546.html">161546</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/161625.html">161625</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/161707.html">161707</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/162839.html">162839</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/162850.html">162850</a> 
@@ -793,12 +802,3 @@
 <a href="https://llmseoservices.org/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
 <a href="https://llmseoservices.org/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
 <a href="https://llmseoservices.org/how-to-tell-if-a-website-is-trustworthy-explained-simply/">how to tell if a website is trustworthy explained simply</a> 
-<a href="https://llmseoservices.org/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://llmseoservices.org/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
-<a href="https://llmseoservices.org/how-zakat-on-gold-cash-and-savings-is-commonly-calculated-2/">how zakat on gold cash and savings is commonly calculated 2</a> 
-<a href="https://llmseoservices.org/how-zakat-on-gold-cash-and-savings-is-commonly-calculated-3/">how zakat on gold cash and savings is commonly calculated 3</a> 
-<a href="https://llmseoservices.org/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
-<a href="https://llmseoservices.org/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
-<a href="https://llmseoservices.org/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
-<a href="https://llmseoservices.org/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
-<a href="https://llmseoservices.org/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
