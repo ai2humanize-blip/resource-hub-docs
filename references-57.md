@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-know-about-what-makes-an-explainer-article-genuinely.html">what to know about what makes an explainer article genuinely</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-know-about-what-to-look-for-in-a-good-news-website.html">what to know about what to look for in a good news website</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin.html">what to know about why primary sources matter and how to fin</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-look-for-in-a-good-news-website-a-quick-guide.html">what to look for in a good news website a quick guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-look-for-in-a-good-news-website-the-basics.html">what to look for in a good news website the basics</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/what-to-look-for-in-a-good-news-website.html">what to look for in a good news website</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-attention-is-the-scarce-resource.html">why attention is the scarce resource</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-bank-transfers-to-exchanges-get-blocked.html">why bank transfers to exchanges get blocked</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-a-quick-guide.html">why context matters when reading online a quick guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-and-why-it-matters.html">why context matters when reading online and why it matters</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-explained-simply.html">why context matters when reading online explained simply</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/why-context-matters-when-reading-online-the-basics.html">why context matters when reading online the basics</a> 
@@ -793,12 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/07/143911.html">143911</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/143917.html">143917</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/145304.html">145304</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/145320.html">145320</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/145334.html">145334</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/145357.html">145357</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/145454.html">145454</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/150758.html">150758</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/150818.html">150818</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/150829.html">150829</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/150851.html">150851</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/150901.html">150901</a> 
