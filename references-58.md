@@ -2,6 +2,14 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/122158.html">122158</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/123544.html">123544</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/123649.html">123649</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/123650.html">123650</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/123711.html">123711</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/124850.html">124850</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/124956.html">124956</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/125003.html">125003</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/125036.html">125036</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/130329.html">130329</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/130415.html">130415</a> 
@@ -794,11 +802,3 @@
 <a href="https://llmseoservices.org/guides-reviews-how-tos-32-resources-worth-bookmarking-32-8/">guides reviews how tos 32 resources worth bookmarking 32 8</a> 
 <a href="https://llmseoservices.org/guides-reviews-how-tos-40-resources-worth-bookmarking-32-8/">guides reviews how tos 40 resources worth bookmarking 32 8</a> 
 <a href="https://llmseoservices.org/guides-reviews-how-tos-45-resources-worth-bookmarking-32-8/">guides reviews how tos 45 resources worth bookmarking 32 8</a> 
-<a href="https://llmseoservices.org/guides-reviews-how-tos-50-resources-worth-bookmarking-32-8/">guides reviews how tos 50 resources worth bookmarking 32 8</a> 
-<a href="https://llmseoservices.org/guides-reviews-how-tos-sea-breeze-lumora-crypto-cards-32-3/">guides reviews how tos sea breeze lumora crypto cards 32 3</a> 
-<a href="https://llmseoservices.org/how-ai-and-machine-learning-are-revolutionizing-mobile-app-d/">how ai and machine learning are revolutionizing mobile app d</a> 
-<a href="https://llmseoservices.org/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
-<a href="https://llmseoservices.org/how-ai-and-machine-learning-are-transforming-everyday-mobile/">how ai and machine learning are transforming everyday mobile</a> 
-<a href="https://llmseoservices.org/how-ai-is-revolutionizing-news-reporting-current-trends-and/">how ai is revolutionizing news reporting current trends and</a> 
-<a href="https://llmseoservices.org/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://llmseoservices.org/how-ai-powered-apps-are-transforming-our-daily-lives/">how ai powered apps are transforming our daily lives</a> 

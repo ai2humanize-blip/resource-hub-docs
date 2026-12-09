@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-50.md) · [‹ prev](references-48.md)
 
+<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-online-research-102-1/">digital tools online resources for smarter online research 1</a> 
+<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-research-102-1/">digital tools online resources for smarter research 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-safer-research-102-1/">digital tools online resources for smarter safer research 10</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-travel-102-1/">digital tools online resources for smarter travel 102 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-web-research-102-1/">digital tools online resources for smarter web research 102 </a> 
@@ -800,5 +802,3 @@
 <a href="https://ipfs.filebase.io/ipfs/QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb">QmapfFbkLpES7ha8HjqvpAon6k9MfnjMR9qUje7mRadFgb</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmarD8U4j4wfEP8GhosHaeab95UJxEVVykdfWF5RaH4Ju4">QmarD8U4j4wfEP8GhosHaeab95UJxEVVykdfWF5RaH4Ju4</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmaskL7AMS7UKx66SJbfenKT9jcZMFegNJUTAUB2MiZ3EG">QmaskL7AMS7UKx66SJbfenKT9jcZMFegNJUTAUB2MiZ3EG</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmau7KrSAmso4LznwTDo1jpSxZ9PZe1huAbruSUz9Pohzd">Qmau7KrSAmso4LznwTDo1jpSxZ9PZe1huAbruSUz9Pohzd</a> 
-<a href="https://ipfs.filebase.io/ipfs/Qmb8osKgCEQqKm78W3s3CHv8SKXLURdkoXinuM73VjZJmt">Qmb8osKgCEQqKm78W3s3CHv8SKXLURdkoXinuM73VjZJmt</a> 
