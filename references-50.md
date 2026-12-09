@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-51.md) · [‹ prev](references-49.md)
 
+<a href="https://ipfs.filebase.io/ipfs/QmbXZ5JUJBZnNHaioh6axCfhaKLWcqDhfhhXDLmUYraYt2">QmbXZ5JUJBZnNHaioh6axCfhaKLWcqDhfhhXDLmUYraYt2</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmbXoMvni9RjQXJ2DARU2TDw5cHtWD5VpaAEMiFR4YTYKi">QmbXoMvni9RjQXJ2DARU2TDw5cHtWD5VpaAEMiFR4YTYKi</a> 
+<a href="https://ipfs.filebase.io/ipfs/QmbiB4mrCbSCL4RCfgQbrCctBJi93GP4hpNKVCxwB5GA8X">QmbiB4mrCbSCL4RCfgQbrCctBJi93GP4hpNKVCxwB5GA8X</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmbnU2e8F5BBLoycg7LdDJK1Z4VzXaPvJsrRrNiRWFvUFf">QmbnU2e8F5BBLoycg7LdDJK1Z4VzXaPvJsrRrNiRWFvUFf</a> 
 <a href="https://ipfs.filebase.io/ipfs/QmbuzjXUJsQiBvacz5XgTebZc9aJCj5GyoLWUCXmFgauy6">QmbuzjXUJsQiBvacz5XgTebZc9aJCj5GyoLWUCXmFgauy6</a> 
 <a href="https://ipfs.filebase.io/ipfs/Qmbz9TJ8UfvCNBtVVz1dKQ7Gdz5UvtDGofP3LCZDz1f496">Qmbz9TJ8UfvCNBtVVz1dKQ7Gdz5UvtDGofP3LCZDz1f496</a> 
@@ -452,6 +455,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-10/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-11/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-12/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-13/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-2/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-3/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-50-resources-worth-bookmarking-103-2-4/">guides reviews how tos 50 resources worth bookmarking 103 2 </a> 
@@ -469,6 +473,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-crypto-resource-guide-103-2/">guides reviews how tos a practical crypto resource guide 103</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-digital-roundup-103-2/">guides reviews how tos a practical digital roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-guide-to-better-sources-103-2/">guides reviews how tos a practical guide to better sources 1</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-guide-to-reading-103-2/">guides reviews how tos a practical guide to reading 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-guide-to-safer-browsing-103-2/">guides reviews how tos a practical guide to safer browsing 1</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-ivana-turf-roundup-103-2/">guides reviews how tos a practical ivana turf roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-reader-s-roundup-103-2/">guides reviews how tos a practical reader s roundup 103 2</a> 
@@ -476,6 +481,7 @@
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-roundup-for-readers-103-2/">guides reviews how tos a practical roundup for readers 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-practical-token-times-roundup-103-2/">guides reviews how tos a practical token times roundup 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-round-up-worth-bookmarking-103-2/">guides reviews how tos a round up worth bookmarking 103 2</a> 
+<a href="https://ireplicadealers.com/guides-reviews-how-tos-a-roundup-for-smarter-reading-103-2/">guides reviews how tos a roundup for smarter reading 103 2</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-roundup-of-helpful-explainer-sites-103-2/">guides reviews how tos a roundup of helpful explainer sites </a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smart-reader-s-practical-roundup-103-7/">guides reviews how tos a smart reader s practical roundup 10</a> 
 <a href="https://ireplicadealers.com/guides-reviews-how-tos-a-smarter-crypto-decision-roundup-103-2/">guides reviews how tos a smarter crypto decision roundup 103</a> 
@@ -796,9 +802,3 @@
 <a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-12/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-13/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-14/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-15/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-16/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-17/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-18/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-4/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://ireplicadealers.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-5/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
