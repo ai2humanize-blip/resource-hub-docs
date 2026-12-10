@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
@@ -796,9 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/why-professional-certifications-still-matter-for-career-grow/">why professional certifications still matter for career grow</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/why-washington-not-charts-is-driving-crypto/">why washington not charts is driving crypto</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/write-for-us/">write for us</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/xrp-live-price-real-time-ripple-value-market/">xrp live price real time ripple value market</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/xrp-price-surges-amid-key-market-and-legal/">xrp price surges amid key market and legal</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/zero-based-budgeting-explained/">zero based budgeting explained</a> 

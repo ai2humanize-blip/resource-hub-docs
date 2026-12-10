@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/what-to-know-about-how-to-compare-sources-on-the-same-story/">what to know about how to compare sources on the same story</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-how-to-fact-check-something-in-five-minut-2/">what to know about how to fact check something in five minut</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-how-to-spot-low-quality-content-online/">what to know about how to spot low quality content online</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-the-difference-between-skimming-and-deep/">what to know about the difference between skimming and deep</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-the-value-of-slow-careful-reading-2/">what to know about the value of slow careful reading 2</a> 
+<a href="https://madeleine-dore.com/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
 <a href="https://madeleine-dore.com/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
 <a href="https://madeleine-dore.com/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
 <a href="https://madeleine-dore.com/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
@@ -90,16 +99,19 @@
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://marketingslave.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-complete-what-to-know-guide-108-4/">business finance productivity a complete what to know guide </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-comprehensive-guide-for-succ-108-9/">business finance productivity a comprehensive guide for succ</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-daily-guide-108-4/">business finance productivity a practical daily guide 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-guide-108-9/">business finance productivity a practical digital guide 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-toolkit-108-9/">business finance productivity a practical digital toolkit 10</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-guide-to-growth-108-9/">business finance productivity a practical guide to growth 10</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-practical-resource-roundup-108-4/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-roundup-108-4-2/">business finance productivity a practical roundup 108 4 2</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-roundup-108-4/">business finance productivity a practical roundup 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-crypto-guide-108-9/">business finance productivity a smarter crypto guide 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-digital-playbook-108-9/">business finance productivity a smarter digital playbook 108</a> 
 <a href="https://marketingslave.com/business-finance-productivity-ai-search-and-art-prompts-108-4/">business finance productivity ai search and art prompts 108 </a> 
+<a href="https://marketingslave.com/business-finance-productivity-essential-answers-and-guides-108-4/">business finance productivity essential answers and guides 1</a> 
 <a href="https://marketingslave.com/business-finance-productivity-games-html5-and-aavot-108-9/">business finance productivity games html5 and aavot 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-key-strategies-for-success-in-108-4/">business finance productivity key strategies for success in </a> 
 <a href="https://marketingslave.com/business-finance-productivity-outreach-and-crypto-safety-108-4/">business finance productivity outreach and crypto safety 108</a> 
@@ -790,15 +802,3 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-compare-and-learn-online-109-6/">guides reviews how tos read compare and learn online 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-content-better-109-6/">guides reviews how tos read online content better 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-content-smarter-109-6/">guides reviews how tos read online content smarter 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-with-confidence-109-6/">guides reviews how tos read online with confidence 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-read-online-with-more-confidence-109-6/">guides reviews how tos read online with more confidence 109 </a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-safer-browsing-and-better-fonts-109-6/">guides reviews how tos safer browsing and better fonts 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-your-map-to-useful-online-resources-109-6/">guides reviews how tos your map to useful online resources 1</a> 
-<a href="https://marlonwayansnetworth.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-is-revolutionizing-news-reporting-current-trends-and/">how ai is revolutionizing news reporting current trends and</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-revolutionizing-daily-life-and-work/">how ai powered apps are revolutionizing daily life and work</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://marlonwayansnetworth.com/how-ai-powered-apps-are-transforming-everyday-life/">how ai powered apps are transforming everyday life</a> 
-<a href="https://marlonwayansnetworth.com/how-baby-name-popularity-shifts-over-time/">how baby name popularity shifts over time</a> 
-<a href="https://marlonwayansnetworth.com/how-blockchain-actually-works-in-plain-terms/">how blockchain actually works in plain terms</a> 
-<a href="https://marlonwayansnetworth.com/how-crypto-cashback-and-rewards-cards-actually-work/">how crypto cashback and rewards cards actually work</a> 

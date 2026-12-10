@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/112757.html">112757</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/112809.html">112809</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/114108.html">114108</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/114138.html">114138</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/114237.html">114237</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/115257.html">115257</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/115318.html">115318</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/115336.html">115336</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/115352.html">115352</a> 
@@ -796,9 +802,3 @@
 <a href="https://llmseoservices.org/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
 <a href="https://llmseoservices.org/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
 <a href="https://llmseoservices.org/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://llmseoservices.org/getting-building-a-healthy-daily-reading-habit-right-2/">getting building a healthy daily reading habit right 2</a> 
-<a href="https://llmseoservices.org/getting-building-a-healthy-daily-reading-habit-right-3/">getting building a healthy daily reading habit right 3</a> 
-<a href="https://llmseoservices.org/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://llmseoservices.org/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
-<a href="https://llmseoservices.org/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
-<a href="https://llmseoservices.org/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
