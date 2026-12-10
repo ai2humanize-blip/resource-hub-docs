@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-find-balanced-coverage-of-a-topic/">what to know about how to find balanced coverage of a topic</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-tell-explainer-journalism-from-opi/">what to know about how to tell explainer journalism from opi</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-making-sense-of-complex-topics-online/">what to know about making sense of complex topics online</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
@@ -796,9 +802,3 @@
 <a href="https://ls-the-impact-of-ai-on-modern-journalism-oppor-ms-imncw2y54a-uc.a.run.app">ls-the-impact-of-ai-on-modern-journalism-oppor-ms-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-the-latest-trends-in-news-consumption-and-h-ms-imncw2y54a-uc.a.run.app">ls-the-latest-trends-in-news-consumption-and-h-ms-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-the-rise-of-ai-in-news-media-current-trends-ms-imncw2y54a-uc.a.run.app">ls-the-rise-of-ai-in-news-media-current-trends-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-the-rise-of-data-driven-sports-analysis-tra-ms-imncw2y54a-uc.a.run.app">ls-the-rise-of-data-driven-sports-analysis-tra-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-the-rise-of-eco-chic-how-sustainable-fashion-is-sha.ai2hmnz-rhub.workers.dev/">ls-the-rise-of-eco-chic-how-sustainable-fashion-is-sha.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-the-rise-of-stablecoins-exploring-the-futur-ms-imncw2y54a-uc.a.run.app">ls-the-rise-of-stablecoins-exploring-the-futur-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-the-role-of-social-media-in-shaping-modern--ms-imncw2y54a-uc.a.run.app">ls-the-role-of-social-media-in-shaping-modern--ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-the-truth-about-circulating-aavot-apk-files.ai2hmnz-rhub.workers.dev/">ls-the-truth-about-circulating-aavot-apk-files.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-the-ultimate-gu-msri88ww.firebaseapp.com/">ls-the-ultimate-gu-msri88ww.firebaseapp.com</a> 
