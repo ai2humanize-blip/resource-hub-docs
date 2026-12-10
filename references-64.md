@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/understanding-bitcoin-and-ethereum-price-trends-a-practical/">understanding bitcoin and ethereum price trends a practical</a> 
+<a href="https://madeleine-dore.com/understanding-crypto-market-data-price-volume-and-market-cap/">understanding crypto market data price volume and market cap</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-2/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-3/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-10/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-11/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-12/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
+<a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-13/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-2/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-3/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://madeleine-dore.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-4/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
@@ -134,6 +143,7 @@
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply-2/">building a healthy daily reading habit explained simply 2</a> 
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://marketingslave.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-complete-what-to-know-guide-108-4/">business finance productivity a complete what to know guide </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-comprehensive-guide-for-succ-108-9/">business finance productivity a comprehensive guide for succ</a> 
@@ -156,8 +166,10 @@
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-crypto-guide-108-9/">business finance productivity a smarter crypto guide 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-digital-playbook-108-9/">business finance productivity a smarter digital playbook 108</a> 
 <a href="https://marketingslave.com/business-finance-productivity-ai-search-and-art-prompts-108-4/">business finance productivity ai search and art prompts 108 </a> 
+<a href="https://marketingslave.com/business-finance-productivity-baby-name-origins-and-choices-108-4/">business finance productivity baby name origins and choices </a> 
 <a href="https://marketingslave.com/business-finance-productivity-crypto-cards-and-zakat-108-4/">business finance productivity crypto cards and zakat 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-essential-answers-and-guides-108-4/">business finance productivity essential answers and guides 1</a> 
+<a href="https://marketingslave.com/business-finance-productivity-free-to-play-card-games-108-4/">business finance productivity free to play card games 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-games-html5-and-aavot-108-9/">business finance productivity games html5 and aavot 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-indonesian-services-guide-108-4/">business finance productivity indonesian services guide 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-key-strategies-for-success-in-108-4/">business finance productivity key strategies for success in </a> 
@@ -790,15 +802,3 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-roundup-of-useful-online-resources-109-6/">guides reviews how tos a roundup of useful online resources </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smart-roundup-for-readers-109-6/">guides reviews how tos a smart roundup for readers 109 6</a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-online-research-109-6-2/">guides reviews how tos a smarter guide to online research 10</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-online-research-109-6/">guides reviews how tos a smarter guide to online research 10</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-reading-online-109-6/">guides reviews how tos a smarter guide to reading online 109</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-the-web-109-6-2/">guides reviews how tos a smarter guide to the web 109 6 2</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-guide-to-the-web-109-6/">guides reviews how tos a smarter guide to the web 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-reading-guide-109-6/">guides reviews how tos a smarter online reading guide 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-research-guide-109-6-2/">guides reviews how tos a smarter online research guide 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-research-guide-109-6-3/">guides reviews how tos a smarter online research guide 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-online-research-guide-109-6/">guides reviews how tos a smarter online research guide 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-resource-roundup-109-6/">guides reviews how tos a smarter resource roundup 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-roundup-for-readers-109-6-2/">guides reviews how tos a smarter roundup for readers 109 6 2</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-roundup-for-readers-109-6/">guides reviews how tos a smarter roundup for readers 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-smarter-way-to-read-online-109-6-2/">guides reviews how tos a smarter way to read online 109 6 2</a> 
