@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://ls-thecryptoonline-muyu08vs.wasmer.app/">ls-thecryptoonline-muyu08vs.wasmer.app</a> 
+<a href="https://ls-thecryptoonline-muyu15yr.wasmer.app/">ls-thecryptoonline-muyu15yr.wasmer.app</a> 
+<a href="https://ls-thedigitalweekl-msreet6b.firebaseapp.com/">ls-thedigitalweekl-msreet6b.firebaseapp.com</a> 
+<a href="https://ls-thedigitalweekl-msreet6b.web.app/">ls-thedigitalweekl-msreet6b.web.app</a> 
+<a href="https://ls-thedigitalweekl-msrefwhj.firebaseapp.com/">ls-thedigitalweekl-msrefwhj.firebaseapp.com</a> 
+<a href="https://ls-thedigitalweekl-msrefwhj.web.app/">ls-thedigitalweekl-msrefwhj.web.app</a> 
 <a href="https://ls-thedigitalweekly-muz3ohr0-imncw2y54a-uc.a.run.app">ls-thedigitalweekly-muz3ohr0-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-thedigitalweekly-overview-and-latest-update-ms-imncw2y54a-uc.a.run.app">ls-thedigitalweekly-overview-and-latest-update-ms-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-thedigitalweekly-overview-and-latest-updates.ai2hmnz-rhub.workers.dev/">ls-thedigitalweekly-overview-and-latest-updates.ai2hmnz-rhub.workers.dev</a> 
@@ -456,6 +462,7 @@
 <a href="https://madeleine-dore.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-2/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-3/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-4/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3/">guides reviews how tos 50 resources worth bookmarking 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-2/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-3/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
@@ -463,6 +470,7 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-resource-roundup-107-3-2/">guides reviews how tos a practical resource roundup 107 3 2</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-resource-roundup-107-3/">guides reviews how tos a practical resource roundup 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-roundup-107-3/">guides reviews how tos a practical roundup 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-roundup-for-readers-107-3/">guides reviews how tos a practical roundup for readers 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-reader-s-guide-to-smart-research-107-8/">guides reviews how tos a reader s guide to smart research 10</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-crypto-resource-guide-107-3/">guides reviews how tos a smarter crypto resource guide 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-reader-s-roundup-107-3/">guides reviews how tos a smarter reader s roundup 107 3</a> 
@@ -473,6 +481,7 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-zakat-and-baby-name-choices-107-3/">guides reviews how tos for zakat and baby name choices 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-instagram-and-indonesian-services-107-3/">guides reviews how tos instagram and indonesian services 107</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-movies-shows-streaming-updates-107-3/">guides reviews how tos movies shows streaming updates 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-urdu-poetry-and-practical-tools-107-3/">guides reviews how tos urdu poetry and practical tools 107 3</a> 
 <a href="https://madeleine-dore.com/how-ai-driven-apps-are-transforming-our-daily-digital-experi/">how ai driven apps are transforming our daily digital experi</a> 
 <a href="https://madeleine-dore.com/how-ai-is-revolutionizing-news-reporting-and-consumption/">how ai is revolutionizing news reporting and consumption</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://madeleine-dore.com/understanding-free-to-play-online-card-games/">understanding free to play online card games</a> 
 <a href="https://madeleine-dore.com/understanding-how-india-s-public-institutions-actually-work/">understanding how india s public institutions actually work</a> 
 <a href="https://madeleine-dore.com/understanding-how-search-engines-rank-pages-a-quick-guide/">understanding how search engines rank pages a quick guide</a> 
-<a href="https://madeleine-dore.com/understanding-how-search-engines-rank-pages-explained-simply-2/">understanding how search engines rank pages explained simply</a> 
-<a href="https://madeleine-dore.com/understanding-how-search-engines-rank-pages-explained-simply/">understanding how search engines rank pages explained simply</a> 
-<a href="https://madeleine-dore.com/understanding-legal-information-and-news-a-guide-for-the-gen/">understanding legal information and news a guide for the gen</a> 
-<a href="https://madeleine-dore.com/understanding-odds-probability-and-responsible-play-in-numbe/">understanding odds probability and responsible play in numbe</a> 
-<a href="https://madeleine-dore.com/understanding-ott-platforms-where-new-shows-and-movies-premi/">understanding ott platforms where new shows and movies premi</a> 
-<a href="https://madeleine-dore.com/understanding-the-impact-of-ai-on-modern-news-reporting-tren/">understanding the impact of ai on modern news reporting tren</a> 
-<a href="https://madeleine-dore.com/understanding-visa-and-entry-requirements-before-an-internat/">understanding visa and entry requirements before an internat</a> 
-<a href="https://madeleine-dore.com/unlock-the-power-of-niche-communities-a-guide-to-finding-you/">unlock the power of niche communities a guide to finding you</a> 
-<a href="https://madeleine-dore.com/unlocking-the-future-how-ai-is-revolutionizing-everyday-apps/">unlocking the future how ai is revolutionizing everyday apps</a> 
