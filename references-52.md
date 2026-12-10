@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-53.md) · [‹ prev](references-51.md)
 
+<a href="https://labmagickite.com/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
+<a href="https://labmagickite.com/understanding-baby-name-origins-across-cultures-and-language/">understanding baby name origins across cultures and language</a> 
+<a href="https://labmagickite.com/understanding-cpm-viewability-and-ad-fraud-in-display-advert/">understanding cpm viewability and ad fraud in display advert</a> 
 <a href="https://labmagickite.com/understanding-crypto-market-data-price-volume-and-market-cap/">understanding crypto market data price volume and market cap</a> 
 <a href="https://labmagickite.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-2/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
 <a href="https://labmagickite.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-3/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
@@ -125,13 +128,16 @@
 <a href="https://landscape-paintings.net/business-finance-productivity-50-resources-worth-bookmarking-105-7/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-comprehensive-guide-for-succ-105-7/">business finance productivity a comprehensive guide for succ</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-money-essentials-roundup-105-2/">business finance productivity a money essentials roundup 105</a> 
+<a href="https://landscape-paintings.net/business-finance-productivity-a-practical-decision-guide-105-2/">business finance productivity a practical decision guide 105</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-practical-digital-roundup-105-2/">business finance productivity a practical digital roundup 10</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-practical-naming-roundup-105-7/">business finance productivity a practical naming roundup 105</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-practical-zakat-guide-105-7/">business finance productivity a practical zakat guide 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-a-smarter-growth-roundup-105-2/">business finance productivity a smarter growth roundup 105 2</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-an-islamic-resource-roundup-105-7/">business finance productivity an islamic resource roundup 10</a> 
+<a href="https://landscape-paintings.net/business-finance-productivity-bitcoin-pi-and-crypto-news-105-2/">business finance productivity bitcoin pi and crypto news 105</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-coretax-npwp-id-crypto-105-7/">business finance productivity coretax npwp id crypto 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-crypto-and-art-roundup-105-2/">business finance productivity crypto and art roundup 105 2</a> 
+<a href="https://landscape-paintings.net/business-finance-productivity-crypto-and-etf-insights-105-2/">business finance productivity crypto and etf insights 105 2</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-crypto-cards-in-2026-105-7/">business finance productivity crypto cards in 2026 105 7</a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-navigating-online-casinos-and-105-7/">business finance productivity navigating online casinos and </a> 
 <a href="https://landscape-paintings.net/business-finance-productivity-unique-baby-names-roundup-105-7/">business finance productivity unique baby names roundup 105 </a> 
@@ -796,9 +802,3 @@
 <a href="https://lapzoocom.it.com/a-complete-guide-to-choosing-a-crypto-card-in-2026/">a complete guide to choosing a crypto card in 2026</a> 
 <a href="https://lapzoocom.it.com/a-exploring-the-best-guides-reviews-how-tos-for-every-enthus-31-9/">a exploring the best guides reviews how tos for every enthus</a> 
 <a href="https://lapzoocom.it.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://lapzoocom.it.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://lapzoocom.it.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
-<a href="https://lapzoocom.it.com/a-simple-framework-for-researching-any-topic-online-a-quick/">a simple framework for researching any topic online a quick</a> 
-<a href="https://lapzoocom.it.com/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
-<a href="https://lapzoocom.it.com/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
-<a href="https://lapzoocom.it.com/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 

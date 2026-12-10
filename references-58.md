@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/115318.html">115318</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/115336.html">115336</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/115352.html">115352</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/120654.html">120654</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/120734.html">120734</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/120742.html">120742</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/120805.html">120805</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/122043.html">122043</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/122059.html">122059</a> 
@@ -796,9 +802,3 @@
 <a href="https://llmseoservices.org/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
 <a href="https://llmseoservices.org/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
 <a href="https://llmseoservices.org/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
-<a href="https://llmseoservices.org/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
-<a href="https://llmseoservices.org/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://llmseoservices.org/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
-<a href="https://llmseoservices.org/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
-<a href="https://llmseoservices.org/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
-<a href="https://llmseoservices.org/getting-what-to-look-for-in-a-good-news-website-right-2/">getting what to look for in a good news website right 2</a> 
