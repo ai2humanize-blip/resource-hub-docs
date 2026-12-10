@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/why-a-toilet-keeps-running-and-the-simple-parts-behind-it/">why a toilet keeps running and the simple parts behind it</a> 
+<a href="https://madeleine-dore.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
+<a href="https://madeleine-dore.com/why-niche-blogs-still-matter-a-practical-guide/">why niche blogs still matter a practical guide</a> 
+<a href="https://madeleine-dore.com/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
+<a href="https://madeleine-dore.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
+<a href="https://madeleine-dore.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
+<a href="https://madeleine-dore.com/why-professional-certifications-still-matter-for-career-grow/">why professional certifications still matter for career grow</a> 
+<a href="https://madwirebuild.com/gindex.html">gindex</a> 
+<a href="https://madwirebuild.com/picks.html">picks</a> 
 <a href="https://magenta-arithmetic-409861.netlify.app/understanding-the-impact-of-ai-on-modern-news-reporting-and-.html">understanding the impact of ai on modern news reporting and</a> 
 <a href="https://magenta-cat-d1eb63.netlify.app/janibd.html">janibd</a> 
 <a href="https://magenta-granita-152aa6.netlify.app/how-much-custom-ai-art-cost.html">how much custom ai art cost</a> 
@@ -71,10 +80,13 @@
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply-2/">building a healthy daily reading habit explained simply 2</a> 
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://marketingslave.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-comprehensive-guide-for-succ-108-9/">business finance productivity a comprehensive guide for succ</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-practical-daily-guide-108-4/">business finance productivity a practical daily guide 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-guide-108-9/">business finance productivity a practical digital guide 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-toolkit-108-9/">business finance productivity a practical digital toolkit 10</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-guide-to-growth-108-9/">business finance productivity a practical guide to growth 10</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-practical-roundup-108-4/">business finance productivity a practical roundup 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-crypto-guide-108-9/">business finance productivity a smarter crypto guide 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-digital-playbook-108-9/">business finance productivity a smarter digital playbook 108</a> 
 <a href="https://marketingslave.com/business-finance-productivity-games-html5-and-aavot-108-9/">business finance productivity games html5 and aavot 108 9</a> 
@@ -790,15 +802,3 @@
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide-2/">how to compare sources on the same story a quick guide 2</a> 
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
-<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guide/">how to fact check something in five minutes a practical guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
-<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-balanced-coverage-of-a-topic-2/">how to find balanced coverage of a topic 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
-<a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 

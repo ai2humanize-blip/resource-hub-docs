@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/120805.html">120805</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/122043.html">122043</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/122059.html">122059</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/122108.html">122108</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/122112.html">122112</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/122133.html">122133</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/122158.html">122158</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/123544.html">123544</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/123649.html">123649</a> 
@@ -796,9 +802,3 @@
 <a href="https://llmseoservices.org/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
 <a href="https://llmseoservices.org/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://llmseoservices.org/getting-what-to-look-for-in-a-good-news-website-right-2/">getting what to look for in a good news website right 2</a> 
-<a href="https://llmseoservices.org/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
-<a href="https://llmseoservices.org/getting-why-primary-sources-matter-and-how-to-find-them-righ-2/">getting why primary sources matter and how to find them righ</a> 
-<a href="https://llmseoservices.org/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
-<a href="https://llmseoservices.org/guides-reviews-how-tos-32-resources-worth-bookmarking-32-8/">guides reviews how tos 32 resources worth bookmarking 32 8</a> 
-<a href="https://llmseoservices.org/guides-reviews-how-tos-40-resources-worth-bookmarking-32-8/">guides reviews how tos 40 resources worth bookmarking 32 8</a> 
-<a href="https://llmseoservices.org/guides-reviews-how-tos-45-resources-worth-bookmarking-32-8/">guides reviews how tos 45 resources worth bookmarking 32 8</a> 
