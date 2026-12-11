@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/075619.html">075619</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/075632.html">075632</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/075707.html">075707</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/081053.html">081053</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/081054.html">081054</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/081143.html">081143</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/choosing-the-right-online-learning-platform-a-practical-guid/">choosing the right online learning platform a practical guid</a> 
 <a href="https://llmseoservices.org/choosing-the-right-smartwatch-for-your-lifestyle-a-comprehen-32-10/">choosing the right smartwatch for your lifestyle a comprehen</a> 
 <a href="https://llmseoservices.org/choosing-the-right-virtual-seo-expert-in-2026-a-comprehensiv-32-9/">choosing the right virtual seo expert in 2026 a comprehensiv</a> 
-<a href="https://llmseoservices.org/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
-<a href="https://llmseoservices.org/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
-<a href="https://llmseoservices.org/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
