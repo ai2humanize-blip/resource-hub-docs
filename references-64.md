@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/the-ultimate-guide-to-mastering-web-tech-content-for-success-107-7/">the ultimate guide to mastering web tech content for success</a> 
+<a href="https://madeleine-dore.com/the-ultimate-roundup-guides-reviews-and-how-tos-for-cryptocu-107-8/">the ultimate roundup guides reviews and how tos for cryptocu</a> 
+<a href="https://madeleine-dore.com/the-value-of-slow-careful-reading-a-quick-guide/">the value of slow careful reading a quick guide</a> 
+<a href="https://madeleine-dore.com/the-value-of-slow-careful-reading-and-why-it-matters/">the value of slow careful reading and why it matters</a> 
+<a href="https://madeleine-dore.com/the-value-of-slow-careful-reading-the-basics-2/">the value of slow careful reading the basics 2</a> 
+<a href="https://madeleine-dore.com/the-value-of-slow-careful-reading-the-basics/">the value of slow careful reading the basics</a> 
+<a href="https://madeleine-dore.com/thedigitalweekly-overview-and-latest-updates/">thedigitalweekly overview and latest updates</a> 
+<a href="https://madeleine-dore.com/thefontworld-net-resource-3/">thefontworld net resource 3</a> 
+<a href="https://madeleine-dore.com/tlt-ng-resource-3/">tlt ng resource 3</a> 
 <a href="https://madeleine-dore.com/todaykeralalotteryresult-net-resource-3/">todaykeralalotteryresult net resource 3</a> 
 <a href="https://madeleine-dore.com/transformative-tech-ai-apps-cryptocurrency-and-blockchain-gu-107-8/">transformative tech ai apps cryptocurrency and blockchain gu</a> 
 <a href="https://madeleine-dore.com/transforming-daily-life-and-sports-ai-apps-and-data-driven-i-107-8/">transforming daily life and sports ai apps and data driven i</a> 
@@ -154,11 +163,13 @@
 <a href="https://marketingslave.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4-3/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-50-resources-worth-bookmarking-108-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-complete-what-to-know-guide-108-4/">business finance productivity a complete what to know guide </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-comprehensive-guide-for-succ-108-9/">business finance productivity a comprehensive guide for succ</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-ai-toolkit-108-4/">business finance productivity a practical ai toolkit 108 4</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-daily-guide-108-4/">business finance productivity a practical daily guide 108 4</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-practical-daily-roundup-108-4/">business finance productivity a practical daily roundup 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-guide-108-9/">business finance productivity a practical digital guide 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-digital-toolkit-108-9/">business finance productivity a practical digital toolkit 10</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-growth-roundup-108-4-2/">business finance productivity a practical growth roundup 108</a> 
@@ -176,6 +187,7 @@
 <a href="https://marketingslave.com/business-finance-productivity-a-practical-roundup-guide-108-4/">business finance productivity a practical roundup guide 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-crypto-guide-108-9/">business finance productivity a smarter crypto guide 108 9</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-digital-playbook-108-9/">business finance productivity a smarter digital playbook 108</a> 
+<a href="https://marketingslave.com/business-finance-productivity-a-smarter-research-roundup-108-4/">business finance productivity a smarter research roundup 108</a> 
 <a href="https://marketingslave.com/business-finance-productivity-a-smarter-resource-roundup-108-4/">business finance productivity a smarter resource roundup 108</a> 
 <a href="https://marketingslave.com/business-finance-productivity-ai-search-and-art-prompts-108-4/">business finance productivity ai search and art prompts 108 </a> 
 <a href="https://marketingslave.com/business-finance-productivity-baby-name-origins-and-choices-108-4/">business finance productivity baby name origins and choices </a> 
@@ -790,15 +802,3 @@
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-8/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6-9/">guides reviews how tos 50 resources worth bookmarking 109 6 </a> 
 <a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-109-6/">guides reviews how tos 50 resources worth bookmarking 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-field-guide-for-smart-readers-109-6/">guides reviews how tos a field guide for smart readers 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-map-of-the-independent-web-109-6/">guides reviews how tos a map of the independent web 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-map-of-useful-web-resources-109-6/">guides reviews how tos a map of useful web resources 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-better-reading-109-6/">guides reviews how tos a practical guide to better reading 1</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-better-research-109-6/">guides reviews how tos a practical guide to better research </a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-reading-online-109-6/">guides reviews how tos a practical guide to reading online 1</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-guide-to-smart-research-109-6/">guides reviews how tos a practical guide to smart research 1</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-map-of-the-useful-web-109-6/">guides reviews how tos a practical map of the useful web 109</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-map-of-the-web-109-6/">guides reviews how tos a practical map of the web 109 6</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-online-resource-roundup-109-6/">guides reviews how tos a practical online resource roundup 1</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-reader-s-map-of-the-web-109-6/">guides reviews how tos a practical reader s map of the web 1</a> 
-<a href="https://marlonwayansnetworth.com/guides-reviews-how-tos-a-practical-reading-roundup-109-6/">guides reviews how tos a practical reading roundup 109 6</a> 
