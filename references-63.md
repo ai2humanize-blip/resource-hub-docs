@@ -2,6 +2,11 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://ls-teckjb-muy25rnl-imncw2y54a-uc.a.run.app">ls-teckjb-muy25rnl-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-teckjb-muy264iz.wasmer.app/">ls-teckjb-muy264iz.wasmer.app</a> 
+<a href="https://ls-teckjb-muy26a7t-imncw2y54a-uc.a.run.app">ls-teckjb-muy26a7t-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-teckjb-muy271ly-imncw2y54a-uc.a.run.app">ls-teckjb-muy271ly-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-teckjb-muy27u5w-imncw2y54a-uc.a.run.app">ls-teckjb-muy27u5w-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-teckjb-muy289bu-imncw2y54a-uc.a.run.app">ls-teckjb-muy289bu-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-the-basics-of-staying-safe-while-browsing-a-mi-imncw2y54a-uc.a.run.app">ls-the-basics-of-staying-safe-while-browsing-a-mi-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-the-basics-of-staying-safe-while-browsing-a-mm-imncw2y54a-uc.a.run.app">ls-the-basics-of-staying-safe-while-browsing-a-mm-imncw2y54a-uc.a.run.app</a> 
@@ -504,10 +509,12 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-6/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-7/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-8/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-9/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3/">guides reviews how tos 50 resources worth bookmarking 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-2/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-3/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8/">guides reviews how tos 50 resources worth bookmarking 107 8</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-guide-to-better-choices-107-3/">guides reviews how tos a practical guide to better choices 1</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-resource-roundup-107-3-2/">guides reviews how tos a practical resource roundup 107 3 2</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-resource-roundup-107-3/">guides reviews how tos a practical resource roundup 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-roundup-107-3/">guides reviews how tos a practical roundup 107 3</a> 
@@ -795,10 +802,3 @@
 <a href="https://madeleine-dore.com/techvantor-xyz-resource-3/">techvantor xyz resource 3</a> 
 <a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing-a-practical-guide-2/">the basics of staying safe while browsing a practical guide </a> 
 <a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing-a-practical-guide/">the basics of staying safe while browsing a practical guide</a> 
-<a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing-and-why-it-matters/">the basics of staying safe while browsing and why it matters</a> 
-<a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing-explained-simply/">the basics of staying safe while browsing explained simply</a> 
-<a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing-the-basics/">the basics of staying safe while browsing the basics</a> 
-<a href="https://madeleine-dore.com/the-basics-of-staying-safe-while-browsing/">the basics of staying safe while browsing</a> 
-<a href="https://madeleine-dore.com/the-difference-between-skimming-and-deep-reading-online-a-qu/">the difference between skimming and deep reading online a qu</a> 
-<a href="https://madeleine-dore.com/the-difference-between-skimming-and-deep-reading-online/">the difference between skimming and deep reading online</a> 
-<a href="https://madeleine-dore.com/the-evolution-of-news-consumption-how-technology-is-reshapin/">the evolution of news consumption how technology is reshapin</a> 
