@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-55.md) · [‹ prev](references-53.md)
 
+<a href="https://lapzoocom.it.com/the-origins-and-meanings-of-common-idioms-what-to-know/">the origins and meanings of common idioms what to know</a> 
+<a href="https://lapzoocom.it.com/the-practical-guide-to-ai-art-prompt-generators-web-tech-con-31-8/">the practical guide to ai art prompt generators web tech con</a> 
+<a href="https://lapzoocom.it.com/the-practical-guide-to-web-tech-content-navigating-reports-p-31-8/">the practical guide to web tech content navigating reports p</a> 
 <a href="https://lapzoocom.it.com/the-rise-of-ai-in-news-reporting-opportunities-and-challenge-2/">the rise of ai in news reporting opportunities and challenge</a> 
 <a href="https://lapzoocom.it.com/the-rise-of-ai-in-news-reporting-opportunities-and-challenge/">the rise of ai in news reporting opportunities and challenge</a> 
 <a href="https://lapzoocom.it.com/the-rise-of-ai-powered-apps-transforming-our-digital-experie/">the rise of ai powered apps transforming our digital experie</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/common-questions-answered.html">common questions answered</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/custodial-vs-self-custodial-crypto-cards-explained.html">custodial vs self custodial crypto cards explained</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/dailywatchreports-the-rise-of-daily-news-in-india-and-its-im.html">dailywatchreports the rise of daily news in india and its im</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-compreh.html">demystifying cryptocurrency bitcoin and blockchain a compreh</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic.html">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/direct-ad-buys-vs-programmatic-a-practical-comparison.html">direct ad buys vs programmatic a practical comparison</a> 

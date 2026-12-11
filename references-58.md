@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/082548.html">082548</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/082551.html">082551</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/082614.html">082614</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/084012.html">084012</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/084101.html">084101</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/084105.html">084105</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/cryptocurrency-news-and-market-explainers-what-to-know/">cryptocurrency news and market explainers what to know</a> 
 <a href="https://llmseoservices.org/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
 <a href="https://llmseoservices.org/demystifying-cryptocurrency-bitcoin-and-blockchain-a-beginne/">demystifying cryptocurrency bitcoin and blockchain a beginne</a> 
-<a href="https://llmseoservices.org/demystifying-cryptocurrency-bitcoin-and-blockchain-a-compreh-32-9/">demystifying cryptocurrency bitcoin and blockchain a compreh</a> 
-<a href="https://llmseoservices.org/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic-32-9/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
-<a href="https://llmseoservices.org/discover-holistic-wellness-organic-living-and-daily-health-t/">discover holistic wellness organic living and daily health t</a> 
