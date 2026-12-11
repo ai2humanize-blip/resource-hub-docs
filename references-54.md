@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-55.md) · [‹ prev](references-53.md)
 
+<a href="https://lapzoocom.it.com/the-difference-between-skimming-and-deep-reading-online-the-2/">the difference between skimming and deep reading online the </a> 
+<a href="https://lapzoocom.it.com/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
+<a href="https://lapzoocom.it.com/the-difference-between-skimming-and-deep-reading-online/">the difference between skimming and deep reading online</a> 
 <a href="https://lapzoocom.it.com/the-future-of-media-consumption-how-news-is-evolving-in-the/">the future of media consumption how news is evolving in the</a> 
 <a href="https://lapzoocom.it.com/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
 <a href="https://lapzoocom.it.com/the-latest-news-analysis-unpacking-today-s-top-stories-and-t/">the latest news analysis unpacking today s top stories and t</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/breaking-down-the-latest-trends-in-news-consumption-and-anal.html">breaking down the latest trends in news consumption and anal</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/building-a-healthy-daily-reading-habit-a-quick-guide.html">building a healthy daily reading habit a quick guide</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/classic-arcade-style-games-you-can-play-in-a-browser.html">classic arcade style games you can play in a browser</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/common-questions-about-daily-prayer-times-answered.html">common questions about daily prayer times answered</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/common-questions-about-indonesian-documents-and-services-ans.html">common questions about indonesian documents and services ans</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/common-questions-about-the-air-quality-index-answered.html">common questions about the air quality index answered</a> 

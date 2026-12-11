@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/081053.html">081053</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/081054.html">081054</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/081143.html">081143</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/081144.html">081144</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/081158.html">081158</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/082521.html">082521</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
 <a href="https://llmseoservices.org/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
 <a href="https://llmseoservices.org/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://llmseoservices.org/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://llmseoservices.org/creating-online-polls-and-surveys-and-reading-results-what-t/">creating online polls and surveys and reading results what t</a> 
-<a href="https://llmseoservices.org/crypto-news-today-navigating-the-latest-trends-and-developme-32-9/">crypto news today navigating the latest trends and developme</a> 

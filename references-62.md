@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/the-font-world/">the font world</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/the-instagram-size-cheat-sheet-designers-can-keep/">the instagram size cheat sheet designers can keep</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/the-open-network/">the open network</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/the-value-of-slow-careful-reading-a-quick-guide/">the value of slow careful reading a quick guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/thecryptoonline/">thecryptoonline</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/theweal/">theweal</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-techvantor-muxre5dn-imncw2y54a-uc.a.run.app">ls-techvantor-muxre5dn-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-techvantor-muxreev3-imncw2y54a-uc.a.run.app">ls-techvantor-muxreev3-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-techvantor-muxrexld-imncw2y54a-uc.a.run.app">ls-techvantor-muxrexld-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-techvantor-muxrf5fl-imncw2y54a-uc.a.run.app">ls-techvantor-muxrf5fl-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-techvantor-muxrftz4-imncw2y54a-uc.a.run.app">ls-techvantor-muxrftz4-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-teckjb-muxow0a4-imncw2y54a-uc.a.run.app">ls-teckjb-muxow0a4-imncw2y54a-uc.a.run.app</a> 
