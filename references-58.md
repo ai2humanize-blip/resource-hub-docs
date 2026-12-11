@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/092235.html">092235</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/093452.html">093452</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/093510.html">093510</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/093522.html">093522</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/093545.html">093545</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/093559.html">093559</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/094945.html">094945</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/094950.html">094950</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/094958.html">094958</a> 
@@ -796,9 +802,3 @@
 <a href="https://llmseoservices.org/essential-independent-resources-for-business-finance-product-32-10-2/">essential independent resources for business finance product</a> 
 <a href="https://llmseoservices.org/essential-independent-resources-for-business-finance-product-32-10/">essential independent resources for business finance product</a> 
 <a href="https://llmseoservices.org/essential-online-resources-for-business-finance-productivity-32-10/">essential online resources for business finance productivity</a> 
-<a href="https://llmseoservices.org/essential-online-resources-for-marketing-seo-growth-32-9/">essential online resources for marketing seo growth 32 9</a> 
-<a href="https://llmseoservices.org/essential-strategies-for-business-finance-productivity-in-th-32-10/">essential strategies for business finance productivity in th</a> 
-<a href="https://llmseoservices.org/exploring-business-finance-productivity-essential-resources-32-10/">exploring business finance productivity essential resources </a> 
-<a href="https://llmseoservices.org/exploring-independent-business-finance-and-productivity-reso-32-10/">exploring independent business finance and productivity reso</a> 
-<a href="https://llmseoservices.org/exploring-independent-business-finance-productivity-resource-32-10/">exploring independent business finance productivity resource</a> 
-<a href="https://llmseoservices.org/exploring-key-areas-of-business-finance-productivity-a-compr-32-10/">exploring key areas of business finance productivity a compr</a> 

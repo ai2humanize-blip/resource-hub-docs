@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-64.md) · [‹ prev](references-62.md)
 
+<a href="https://ls-the-difference-between-skimming-and-deep-reading-on.ai2hmnz-rhub.workers.dev/">ls-the-difference-between-skimming-and-deep-reading-on.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-the-future-of-m-msry94up.firebaseapp.com/">ls-the-future-of-m-msry94up.firebaseapp.com</a> 
+<a href="https://ls-the-future-of-m-msry94up.web.app/">ls-the-future-of-m-msry94up.web.app</a> 
+<a href="https://ls-the-future-of-mobile-apps-how-ai-and-ar-are-ms-imncw2y54a-uc.a.run.app">ls-the-future-of-mobile-apps-how-ai-and-ar-are-ms-imncw2y54a-uc.a.run.app</a> 
+<a href="https://ls-the-future-of-sports-news-and-analysis-emerging-tre.ai2hmnz-rhub.workers.dev/">ls-the-future-of-sports-news-and-analysis-emerging-tre.ai2hmnz-rhub.workers.dev</a> 
+<a href="https://ls-the-impact-of-a-msrh9qks.firebaseapp.com/">ls-the-impact-of-a-msrh9qks.firebaseapp.com</a> 
 <a href="https://ls-the-impact-of-a-msrh9qks.web.app/">ls-the-impact-of-a-msrh9qks.web.app</a> 
 <a href="https://ls-the-impact-of-a-mss4q8ty.firebaseapp.com/">ls-the-impact-of-a-mss4q8ty.firebaseapp.com</a> 
 <a href="https://ls-the-impact-of-a-mss4q8ty.web.app/">ls-the-impact-of-a-mss4q8ty.web.app</a> 
@@ -484,6 +490,7 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-4/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-5/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-6/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-7/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3/">guides reviews how tos 50 resources worth bookmarking 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-2/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-8-3/">guides reviews how tos 50 resources worth bookmarking 107 8 </a> 
@@ -498,12 +505,14 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-way-to-read-online-107-8/">guides reviews how tos a smarter way to read online 107 8</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-crypto-cards-explained-for-2026-107-3/">guides reviews how tos crypto cards explained for 2026 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-everyday-tech-and-card-games-107-3/">guides reviews how tos everyday tech and card games 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-daily-namaz-and-hijri-dates-107-3/">guides reviews how tos for daily namaz and hijri dates 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-rare-and-dutch-baby-names-107-3/">guides reviews how tos for rare and dutch baby names 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-sky-red-and-sun-baby-names-107-3/">guides reviews how tos for sky red and sun baby names 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-everyday-decisions-107-3/">guides reviews how tos for smarter everyday decisions 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-news-reading-in-2026-107-8/">guides reviews how tos for smarter news reading in 2026 107 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-for-zakat-and-baby-name-choices-107-3/">guides reviews how tos for zakat and baby name choices 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-gold-air-dates-fuel-107-3/">guides reviews how tos gold air dates fuel 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-hijri-dates-and-daily-namaz-107-3/">guides reviews how tos hijri dates and daily namaz 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-instagram-and-indonesian-services-107-3/">guides reviews how tos instagram and indonesian services 107</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-movies-shows-streaming-updates-107-3/">guides reviews how tos movies shows streaming updates 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-names-zakat-and-shab-e-qadr-107-3/">guides reviews how tos names zakat and shab e qadr 107 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://madeleine-dore.com/thedigitalweekly-overview-and-latest-updates/">thedigitalweekly overview and latest updates</a> 
 <a href="https://madeleine-dore.com/thefontworld-net-resource-3/">thefontworld net resource 3</a> 
 <a href="https://madeleine-dore.com/tlt-ng-resource-3/">tlt ng resource 3</a> 
-<a href="https://madeleine-dore.com/todaykeralalotteryresult-net-resource-3/">todaykeralalotteryresult net resource 3</a> 
-<a href="https://madeleine-dore.com/transformative-tech-ai-apps-cryptocurrency-and-blockchain-gu-107-8/">transformative tech ai apps cryptocurrency and blockchain gu</a> 
-<a href="https://madeleine-dore.com/transforming-daily-life-and-sports-ai-apps-and-data-driven-i-107-8/">transforming daily life and sports ai apps and data driven i</a> 
-<a href="https://madeleine-dore.com/transforming-daily-life-and-work-the-impact-of-ai-driven-app-107-10/">transforming daily life and work the impact of ai driven app</a> 
-<a href="https://madeleine-dore.com/transforming-your-digital-life-top-apps-for-productivity-and/">transforming your digital life top apps for productivity and</a> 
-<a href="https://madeleine-dore.com/ttweakflight-cc-resource-3/">ttweakflight cc resource 3</a> 
-<a href="https://madeleine-dore.com/turf-pour-d-butants-par-o-commencer/">turf pour d butants par o commencer</a> 
-<a href="https://madeleine-dore.com/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
-<a href="https://madeleine-dore.com/understanding-baby-name-origins-across-cultures-and-language/">understanding baby name origins across cultures and language</a> 
