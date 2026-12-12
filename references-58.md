@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/071526.html">071526</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/071607.html">071607</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/072656.html">072656</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/072721.html">072721</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/072730.html">072730</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/072757.html">072757</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://llmseoservices.org/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://llmseoservices.org/business-finance-productivity-a-practical-resource-roundup-32-5/">business finance productivity a practical resource roundup 3</a> 
-<a href="https://llmseoservices.org/business-finance-productivity-essential-independent-websites-32-10/">business finance productivity essential independent websites</a> 
-<a href="https://llmseoservices.org/business-finance-productivity-essential-resources-for-2026-32-10/">business finance productivity essential resources for 2026 3</a> 
-<a href="https://llmseoservices.org/business-finance-productivity-essential-resources-for-succes-32-10/">business finance productivity essential resources for succes</a> 
