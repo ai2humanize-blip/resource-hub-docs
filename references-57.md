@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/making-sense-of-complex-topics-online-the-basics.html">making sense of complex topics online the basics</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/marketcapitalize-com.html">marketcapitalize com</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/mastering-personal-finance-a-guide-to-balancing-business-and.html">mastering personal finance a guide to balancing business and</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/mastering-personal-finance-for-business-growth-a-marketing-p.html">mastering personal finance for business growth a marketing p</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/mastering-the-art-of-business-finance-a-marketing-perspectiv.html">mastering the art of business finance a marketing perspectiv</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/mastering-the-art-of-digital-minimalism-apps-and-strategies-.html">mastering the art of digital minimalism apps and strategies</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/07/063406.html">063406</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/064457.html">064457</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/064537.html">064537</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/064546.html">064546</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/064548.html">064548</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/064614.html">064614</a> 

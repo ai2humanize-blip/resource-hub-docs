@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/sea-breeze-seafood/">sea breeze seafood</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/see-the-light-shine/">see the light shine</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/serp-insight-link-insertion/">serp insight link insertion</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/shopwowwee/">shopwowwee</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-55.md) · [‹ prev](references-53.md)
 
+<a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader-the-basics/">simple habits of a smart internet reader the basics</a> 
+<a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
+<a href="https://lapzoocom.it.com/simple-ways-to-lower-your-household-bills-without-big-sacrif/">simple ways to lower your household bills without big sacrif</a> 
 <a href="https://lapzoocom.it.com/stay-informed-and-engaged-guides-reviews-and-how-tos-for-fas-31-9/">stay informed and engaged guides reviews and how tos for fas</a> 
 <a href="https://lapzoocom.it.com/staying-informed-a-comprehensive-guide-to-daily-web-tech-con-31-8/">staying informed a comprehensive guide to daily web tech con</a> 
 <a href="https://lapzoocom.it.com/staying-informed-in-2023-navigating-web-tech-and-content-tre-31-8/">staying informed in 2023 navigating web tech and content tre</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-the-difference-between-skimming-and-deep-re.html">a closer look at the difference between skimming and deep re</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-understanding-digital-literacy.html">a closer look at understanding digital literacy</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-understanding-how-search-engines-rank-pages.html">a closer look at understanding how search engines rank pages</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-why-primary-sources-matter-and-how-to-find-.html">a closer look at why primary sources matter and how to find</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-guide-to-names-that-mean-moon-star-and-sun-explained-simpl.html">a guide to names that mean moon star and sun explained simpl</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-navigating-the-future-of-media-current-trends-and-expert-a.html">a navigating the future of media current trends and expert a</a> 

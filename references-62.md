@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/shopwowwee/">shopwowwee</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/simple-habits-of-a-smart-internet-reader-the-basics/">simple habits of a smart internet reader the basics</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/spend-crypto/">spend crypto</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/staycluedup/">staycluedup</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-staying-safe-and-informed-the-latest-online-ms-imncw2y54a-uc.a.run.app">ls-staying-safe-and-informed-the-latest-online-ms-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-staying-safe-and-responsible-the-late-mssvv0uo.wasmer.app/">ls-staying-safe-and-responsible-the-late-mssvv0uo.wasmer.app</a> 
 <a href="https://ls-staying-safe-and-responsible-the-latest-onl-md-imncw2y54a-uc.a.run.app">ls-staying-safe-and-responsible-the-latest-onl-md-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staying-safe-and-responsible-the-latest-onl-mn-imncw2y54a-uc.a.run.app">ls-staying-safe-and-responsible-the-latest-onl-mn-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staying-safe-and-responsible-the-latest-onl-ms-imncw2y54a-uc.a.run.app">ls-staying-safe-and-responsible-the-latest-onl-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staying-safe-and-responsible-the-latest-onl-mt-imncw2y54a-uc.a.run.app">ls-staying-safe-and-responsible-the-latest-onl-mt-imncw2y54a-uc.a.run.app</a> 

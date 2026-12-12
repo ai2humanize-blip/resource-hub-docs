@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://modernwritingdesk.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://modernwritingdesk.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-explaine/">a simple framework for researching any topic online explaine</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
+<a href="https://modernwritingdesk.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
+<a href="https://modernwritingdesk.com/bettingagescom-net-resource-3/">bettingagescom net resource 3</a> 
+<a href="https://modernwritingdesk.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://modernwritingdesk.com/boosting-your-child-s-early-development-proven-strategies-fo/">boosting your child s early development proven strategies fo</a> 
+<a href="https://modernwritingdesk.com/breaking-down-the-latest-news-and-analysis-what-you-need-to/">breaking down the latest news and analysis what you need to</a> 
+<a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
 <a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-a-quick-guide/">building a healthy daily reading habit a quick guide</a> 
 <a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
@@ -211,6 +223,7 @@
 <a href="https://modernwritingdesk.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
 <a href="https://modernwritingdesk.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-50-resources-worth-bookmarking-110-5-2/">guides reviews how tos 50 resources worth bookmarking 110 5 </a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-50-resources-worth-bookmarking-110-5-3/">guides reviews how tos 50 resources worth bookmarking 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-50-resources-worth-bookmarking-110-5/">guides reviews how tos 50 resources worth bookmarking 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-online-roundup-110-5/">guides reviews how tos a practical online roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-resource-roundup-110-5-2/">guides reviews how tos a practical resource roundup 110 5 2</a> 
@@ -227,6 +240,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-choosing-a-meaningful-baby-name-110-5/">guides reviews how tos for choosing a meaningful baby name 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-classic-and-free-card-games-110-5/">guides reviews how tos for classic and free card games 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-everyday-decisions-and-tasks-110-5/">guides reviews how tos for everyday decisions and tasks 110 </a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-islamic-practice-and-reflection-110-5/">guides reviews how tos for islamic practice and reflection 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-names-with-symbolic-meanings-110-5/">guides reviews how tos for names with symbolic meanings 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-newsgiga-and-urdu-readers-110-5/">guides reviews how tos for newsgiga and urdu readers 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-poetry-history-and-justice-110-5/">guides reviews how tos for poetry history and justice 110 5</a> 
@@ -237,6 +251,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-real-world-decisions-110-5/">guides reviews how tos for smarter real world decisions 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-safer-online-choices-110-5/">guides reviews how tos for smarter safer online choices 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-streaming-premieres-and-releases-110-5/">guides reviews how tos for streaming premieres and releases </a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-zakat-and-doua-al-qounout-110-5/">guides reviews how tos for zakat and doua al qounout 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-make-smarter-technology-choices-110-5/">guides reviews how tos make smarter technology choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-practical-answers-for-curious-readers-110-5/">guides reviews how tos practical answers for curious readers</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-resources-worth-bookmarking-110-5/">guides reviews how tos resources worth bookmarking 110 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-learning-and-st-21-2/">essential digital tools online resources for learning and st</a> 
 <a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-legal-news-law-21-2/">essential digital tools online resources for legal news law </a> 
 <a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-lifelong-learni-21-2/">essential digital tools online resources for lifelong learni</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-mastering-link-21-2/">essential digital tools online resources for mastering link </a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-authors-21-2/">essential digital tools online resources for modern authors </a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-creative-21-2/">essential digital tools online resources for modern creative</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-creators-21-2/">essential digital tools online resources for modern creators</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-learning-21-2-2/">essential digital tools online resources for modern learning</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-learning-21-2/">essential digital tools online resources for modern learning</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-living-21-2-2/">essential digital tools online resources for modern living 2</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-living-21-2-3/">essential digital tools online resources for modern living 2</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-living-21-2-4/">essential digital tools online resources for modern living 2</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-living-21-2/">essential digital tools online resources for modern living 2</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-needs-21-2-2/">essential digital tools online resources for modern needs 21</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-needs-21-2-3/">essential digital tools online resources for modern needs 21</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-needs-21-2-4/">essential digital tools online resources for modern needs 21</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-needs-21-2-5/">essential digital tools online resources for modern needs 21</a> 
-<a href="https://moneynewsweb.co.in/essential-digital-tools-online-resources-for-modern-needs-21-2-6/">essential digital tools online resources for modern needs 21</a> 
