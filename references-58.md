@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/072721.html">072721</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/072730.html">072730</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/072757.html">072757</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/074123.html">074123</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/074127.html">074127</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/074144.html">074144</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/business-finance-productivity-essential-independent-websites-32-10/">business finance productivity essential independent websites</a> 
 <a href="https://llmseoservices.org/business-finance-productivity-essential-resources-for-2026-32-10/">business finance productivity essential resources for 2026 3</a> 
 <a href="https://llmseoservices.org/business-finance-productivity-essential-resources-for-succes-32-10/">business finance productivity essential resources for succes</a> 
-<a href="https://llmseoservices.org/casino-utan-spelpaus-allt-svenska-spelare-beh-ver-veta/">casino utan spelpaus allt svenska spelare beh ver veta</a> 
-<a href="https://llmseoservices.org/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
-<a href="https://llmseoservices.org/choosing-comfortable-shoes-healthy-habits-and-walking-for-we-32-10/">choosing comfortable shoes healthy habits and walking for we</a> 
