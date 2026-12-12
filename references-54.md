@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-55.md) · [‹ prev](references-53.md)
 
+<a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader-explained-simply-2/">simple habits of a smart internet reader explained simply 2</a> 
+<a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader-explained-simply-3/">simple habits of a smart internet reader explained simply 3</a> 
+<a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 
 <a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader-the-basics/">simple habits of a smart internet reader the basics</a> 
 <a href="https://lapzoocom.it.com/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
 <a href="https://lapzoocom.it.com/simple-ways-to-lower-your-household-bills-without-big-sacrif/">simple ways to lower your household bills without big sacrif</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-how-to-spot-low-quality-content-online.html">a closer look at how to spot low quality content online</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-how-to-tell-explainer-journalism-from-opini.html">a closer look at how to tell explainer journalism from opini</a> 
 <a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy.html">a closer look at how to tell if a website is trustworthy</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-the-difference-between-skimming-and-deep-re.html">a closer look at the difference between skimming and deep re</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-understanding-digital-literacy.html">a closer look at understanding digital literacy</a> 
-<a href="https://linkstack-aiteam-8d466dbe.s3.gra.io.cloud.ovh.net/a-closer-look-at-understanding-how-search-engines-rank-pages.html">a closer look at understanding how search engines rank pages</a> 
