@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/06/a-closer-look-at-how.html">a closer look at how</a> 
+<a href="https://livejournal.micro.blog/2026/09/06/a-closer-look-at-what.html">a closer look at what</a> 
+<a href="https://livejournal.micro.blog/2026/09/06/building-a-healthy-daily-reading.html">building a healthy daily reading</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/getting-how-to-bookmark-and.html">getting how to bookmark and</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/getting-how-to-factcheck-something.html">getting how to factcheck something</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/getting-why-context-matters-when.html">getting why context matters when</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 
 <a href="https://llmseoservices.org/a-complete-guide-to-choosing-a-crypto-card-in-2026/">a complete guide to choosing a crypto card in 2026</a> 
-<a href="https://llmseoservices.org/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://llmseoservices.org/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://llmseoservices.org/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 

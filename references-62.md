@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/peopleonthenews-com/">peopleonthenews com</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/phone-speaker-cleaner/">phone speaker cleaner</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/phone-speaker-crackling-fix/">phone speaker crackling fix</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/pinco-turkiye-de-en-iyi-oyunlar-guvenli-ve/">pinco turkiye de en iyi oyunlar guvenli ve</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/polymarket-says-no-mandatory-kyc-planned-main-prediction/">polymarket says no mandatory kyc planned main prediction</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/position-sizing-for-volatile-assets-without-leverage/">position sizing for volatile assets without leverage</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-states-sports-betting-age-18-muxmh2k8-imncw2y54a-uc.a.run.app">ls-states-sports-betting-age-18-muxmh2k8-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-states-sports-betting-age-18-muxmheht-imncw2y54a-uc.a.run.app">ls-states-sports-betting-age-18-muxmheht-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-staycluedup-muxqdcr1-imncw2y54a-uc.a.run.app">ls-staycluedup-muxqdcr1-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staycluedup-muxqdxe2-imncw2y54a-uc.a.run.app">ls-staycluedup-muxqdxe2-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staycluedup-muxqe75n-imncw2y54a-uc.a.run.app">ls-staycluedup-muxqe75n-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staycluedup-muxqefrp-imncw2y54a-uc.a.run.app">ls-staycluedup-muxqefrp-imncw2y54a-uc.a.run.app</a> 
