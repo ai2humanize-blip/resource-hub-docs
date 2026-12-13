@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-makes-a-multi-topic-blog-worth-following/">what makes a multi topic blog worth following</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-to-know-about-a-simple-framework-for-researching-any-to/">what to know about a simple framework for researching any to</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-to-know-about-how-to-get-the-most-out-of-online-guides/">what to know about how to get the most out of online guides</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/open-demat-account-india/">open demat account india</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/order-of-operations-paying-down-debt/">order of operations paying down debt</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/other-ways-to-say-how-is-your-day/">other ways to say how is your day</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/oxpoll/">oxpoll</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/palette-press/">palette press</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/panchang-daily/">panchang daily</a> 

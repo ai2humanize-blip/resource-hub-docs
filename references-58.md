@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/what-to-look-for-in.html">what to look for in</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/why-context-matters-when-reading.html">why context matters when reading</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/why-niche-blogs-still-matter.html">why niche blogs still matter</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/a-closer-look-at-how.html">a closer look at how</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/a-closer-look-at-what.html">a closer look at what</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/building-a-healthy-daily-reading.html">building a healthy daily reading</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/a-closer-look-at-recognizing-credible-experts-online/">a closer look at recognizing credible experts online</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-the-value-of-slow-careful-reading-2/">a closer look at the value of slow careful reading 2</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 
-<a href="https://llmseoservices.org/a-complete-guide-to-choosing-a-crypto-card-in-2026/">a complete guide to choosing a crypto card in 2026</a> 
