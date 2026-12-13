@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/proof-of-work-vs-proof-of-stake/">proof of work vs proof of stake</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/recognizing-credible-experts-online-a-practical-guide/">recognizing credible experts online a practical guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/recognizing-credible-experts-online-a-quick-guide/">recognizing credible experts online a quick guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/recognizing-credible-experts-online-the-basics/">recognizing credible experts online the basics</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/retirewithcrypto/">retirewithcrypto</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/sabiguide/">sabiguide</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-staycluedup-muy60woa-imncw2y54a-uc.a.run.app">ls-staycluedup-muy60woa-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-staycluedup-muy611yi-imncw2y54a-uc.a.run.app">ls-staycluedup-muy611yi-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-staycluedup-muy61hwm-imncw2y54a-uc.a.run.app">ls-staycluedup-muy61hwm-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staycluedup-muy61ql3-imncw2y54a-uc.a.run.app">ls-staycluedup-muy61ql3-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staycluedup-muy61zp5-imncw2y54a-uc.a.run.app">ls-staycluedup-muy61zp5-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-staying-informe-mss1tahy.firebaseapp.com/">ls-staying-informe-mss1tahy.firebaseapp.com</a> 

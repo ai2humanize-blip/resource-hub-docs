@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-how.html">what to know about how</a> 
+<a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-recognizing.html">what to know about recognizing</a> 
+<a href="https://livejournal.micro.blog/2026/09/16/font-pairing-resources-worth-bookmarking.html">font pairing resources worth bookmarking</a> 
 <a href="https://livejournal.micro.blog/2026/09/16/the-space-grotesk-and-ibm.html">the space grotesk and ibm</a> 
 <a href="https://livejournal.micro.blog/2026/09/26/instagram-carousel-dimensions-stop-the.html">instagram carousel dimensions stop the</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/061652.html">061652</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/air-quality-in-delhi-what-drives-the-city-s-pollution-and-ho/">air quality in delhi what drives the city s pollution and ho</a> 
 <a href="https://llmseoservices.org/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
 <a href="https://llmseoservices.org/arcenturf-co-resource-2-2/">arcenturf co resource 2 2</a> 
-<a href="https://llmseoservices.org/arcenturf-co-resource-2-3/">arcenturf co resource 2 3</a> 
-<a href="https://llmseoservices.org/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
-<a href="https://llmseoservices.org/arcenturf-quoi-sert-un-site-d-information-sur-le-turf/">arcenturf quoi sert un site d information sur le turf</a> 

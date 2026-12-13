@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/islamic-calendar.html">islamic calendar</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/itechleez.html">itechleez</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/ivana-turf.html">ivana turf</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/ivanaturf.html">ivanaturf</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/janibd.html">janibd</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/kex-art.html">kex art</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/06/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/how-to-spot-lowquality-content.html">how to spot lowquality content</a> 
 <a href="https://livejournal.micro.blog/2026/09/09/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
-<a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-how.html">what to know about how</a> 
-<a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-recognizing.html">what to know about recognizing</a> 
-<a href="https://livejournal.micro.blog/2026/09/16/font-pairing-resources-worth-bookmarking.html">font pairing resources worth bookmarking</a> 
