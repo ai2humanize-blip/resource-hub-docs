@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/">ls-boosting-produc-msro9yji.web.app</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/recognizing-credible-experts-online-the-basics/">recognizing credible experts online the basics</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/retirewithcrypto/">retirewithcrypto</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/sabiguide/">sabiguide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/safar/">safar</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/sam-altman-backed-world-network-secures-525-million/">sam altman backed world network secures 525 million</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/satsspin-de-com/">satsspin de com</a> 

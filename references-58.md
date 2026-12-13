@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/061701.html">061701</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/063121.html">063121</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/063141.html">063141</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063143.html">063143</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063213.html">063213</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063238.html">063238</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/avoid-loan-app-harassment-in-nigeria/">avoid loan app harassment in nigeria</a> 
 <a href="https://llmseoservices.org/baby-name-meanings-guide/">baby name meanings guide</a> 
 <a href="https://llmseoservices.org/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
-<a href="https://llmseoservices.org/blueflamepublishingblog-xyz-resource-2/">blueflamepublishingblog xyz resource 2</a> 
-<a href="https://llmseoservices.org/book-publishing-and-the-business-of-being-an-author-what-to/">book publishing and the business of being an author what to</a> 
-<a href="https://llmseoservices.org/boost-your-business-finance-and-productivity-a-comprehensive-32-10/">boost your business finance and productivity a comprehensive</a> 
