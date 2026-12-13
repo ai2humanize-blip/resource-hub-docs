@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/10/07/063143.html">063143</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/063213.html">063213</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/063238.html">063238</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063406.html">063406</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/064457.html">064457</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/064537.html">064537</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/blueflamepublishingblog-xyz-resource-2/">blueflamepublishingblog xyz resource 2</a> 
 <a href="https://llmseoservices.org/book-publishing-and-the-business-of-being-an-author-what-to/">book publishing and the business of being an author what to</a> 
 <a href="https://llmseoservices.org/boost-your-business-finance-and-productivity-a-comprehensive-32-10/">boost your business finance and productivity a comprehensive</a> 
-<a href="https://llmseoservices.org/boost-your-business-finance-and-productivity-expert-tips-and-32-10/">boost your business finance and productivity expert tips and</a> 
-<a href="https://llmseoservices.org/boost-your-business-finance-and-productivity-with-these-esse-32-10/">boost your business finance and productivity with these esse</a> 
-<a href="https://llmseoservices.org/boost-your-business-finance-and-productivity-with-these-expe-32-10/">boost your business finance and productivity with these expe</a> 

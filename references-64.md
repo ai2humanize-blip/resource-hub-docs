@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/navigating-the-shifting-tides-of-today-s-news-landscape-anal/">navigating the shifting tides of today s news landscape anal</a> 
+<a href="https://madeleine-dore.com/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
+<a href="https://madeleine-dore.com/no-kyc-and-prepaid-crypto-cards-what-to-understand-first/">no kyc and prepaid crypto cards what to understand first</a> 
 <a href="https://madeleine-dore.com/oxpoll-cc-resource-3/">oxpoll cc resource 3</a> 
 <a href="https://madeleine-dore.com/phone-speaker-guides-reviews-and-how-tos-for-better-sound-107-3/">phone speaker guides reviews and how tos for better sound 10</a> 
 <a href="https://madeleine-dore.com/phone-speaker-guides-reviews-how-tos-fix-common-problems-107-3/">phone speaker guides reviews how tos fix common problems 107</a> 
@@ -117,6 +120,7 @@
 <a href="https://madeleine-dore.com/web-tech-content-15-practical-serpinsight-lenses-107-2-2/">web tech content 15 practical serpinsight lenses 107 2 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-15-practical-serpinsight-lenses-107-2/">web tech content 15 practical serpinsight lenses 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-50-resources-worth-bookmarking-107-2-10/">web tech content 50 resources worth bookmarking 107 2 10</a> 
+<a href="https://madeleine-dore.com/web-tech-content-50-resources-worth-bookmarking-107-2-11/">web tech content 50 resources worth bookmarking 107 2 11</a> 
 <a href="https://madeleine-dore.com/web-tech-content-50-resources-worth-bookmarking-107-2-2/">web tech content 50 resources worth bookmarking 107 2 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-50-resources-worth-bookmarking-107-2-3/">web tech content 50 resources worth bookmarking 107 2 3</a> 
 <a href="https://madeleine-dore.com/web-tech-content-50-resources-worth-bookmarking-107-2-4/">web tech content 50 resources worth bookmarking 107 2 4</a> 
@@ -140,11 +144,13 @@
 <a href="https://madeleine-dore.com/web-tech-content-a-thoughtful-roundup-for-curious-readers-107-2/">web tech content a thoughtful roundup for curious readers 10</a> 
 <a href="https://madeleine-dore.com/web-tech-content-betting-ages-lottery-rules-kex-art-107-2/">web tech content betting ages lottery rules kex art 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-cloudstacklinks-roundup-and-workflows-107-2/">web tech content cloudstacklinks roundup and workflows 107 2</a> 
+<a href="https://madeleine-dore.com/web-tech-content-ecoonomia-and-fact-checking-guide-107-2/">web tech content ecoonomia and fact checking guide 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-navigating-the-digital-age-with-cutting-edg-107-7/">web tech content navigating the digital age with cutting edg</a> 
 <a href="https://madeleine-dore.com/web-tech-content-panchang-choghadiya-festival-guide-107-2/">web tech content panchang choghadiya festival guide 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-practical-guides-for-the-digital-world-107-2/">web tech content practical guides for the digital world 107 </a> 
 <a href="https://madeleine-dore.com/web-tech-content-privacy-iphone-storage-discord-guide-107-2/">web tech content privacy iphone storage discord guide 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-roundup-a-practical-guide-to-getgabay-107-2/">web tech content roundup a practical guide to getgabay 107 2</a> 
+<a href="https://madeleine-dore.com/web-tech-content-roundup-crypto-economy-facts-107-2/">web tech content roundup crypto economy facts 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-roundup-smarter-ways-to-stay-informed-107-2/">web tech content roundup smarter ways to stay informed 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-satta-charts-history-and-bet-types-107-2/">web tech content satta charts history and bet types 107 2</a> 
 <a href="https://madeleine-dore.com/web-tech-content-satta-matka-and-sankranti-explained-107-2/">web tech content satta matka and sankranti explained 107 2</a> 
@@ -560,6 +566,7 @@
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-banner-ad-site-roundup-108-3-2/">marketing seo growth a practical banner ad site roundup 108 </a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-banner-ad-site-roundup-108-3/">marketing seo growth a practical banner ad site roundup 108 </a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-city-content-roundup-108-3/">marketing seo growth a practical city content roundup 108 3</a> 
+<a href="https://marketingslave.com/marketing-seo-growth-a-practical-cloudstacklinks-roundup-108-3-2/">marketing seo growth a practical cloudstacklinks roundup 108</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-cloudstacklinks-roundup-108-3/">marketing seo growth a practical cloudstacklinks roundup 108</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-content-roundup-108-3/">marketing seo growth a practical content roundup 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-guide-to-better-results-108-3/">marketing seo growth a practical guide to better results 108</a> 
@@ -574,6 +581,7 @@
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roadmap-to-results-108-3-2/">marketing seo growth a practical roadmap to results 108 3 2</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roadmap-to-results-108-3/">marketing seo growth a practical roadmap to results 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-for-better-results-108-3/">marketing seo growth a practical roundup for better results </a> 
+<a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-for-modern-teams-108-3/">marketing seo growth a practical roundup for modern teams 10</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-for-results-108-3-2/">marketing seo growth a practical roundup for results 108 3 2</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-for-results-108-3-3/">marketing seo growth a practical roundup for results 108 3 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-for-results-108-3/">marketing seo growth a practical roundup for results 108 3</a> 
@@ -581,6 +589,7 @@
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-roundup-of-key-topics-108-3/">marketing seo growth a practical roundup of key topics 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-satta-content-roundup-108-3/">marketing seo growth a practical satta content roundup 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-staycluedup-roundup-108-3/">marketing seo growth a practical staycluedup roundup 108 3</a> 
+<a href="https://marketingslave.com/marketing-seo-growth-a-practical-strategy-roundup-108-3/">marketing seo growth a practical strategy roundup 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-a-practical-themed-roundup-108-3/">marketing seo growth a practical themed roundup 108 3</a> 
 <a href="https://marketingslave.com/marketing-seo-growth-about-methods-and-practical-guides-108-3/">marketing seo growth about methods and practical guides 108 </a> 
 <a href="https://marketingslave.com/marketing-seo-growth-artwork-ai-portraits-and-licensing-108-3/">marketing seo growth artwork ai portraits and licensing 108 </a> 
@@ -793,12 +802,3 @@
 <a href="https://marketingslave.com/why-primary-sources-matter-and-how-to-find-them-a-practical-2/">why primary sources matter and how to find them a practical </a> 
 <a href="https://marketingslave.com/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
 <a href="https://marketingslave.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
-<a href="https://marketingslave.com/why-professional-certifications-still-matter-for-career-grow/">why professional certifications still matter for career grow</a> 
-<a href="https://marketingslave.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
-<a href="https://marketingslave.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview-2/">zakat al fitr and the lunar calendar a practical overview 2</a> 
-<a href="https://marlonwayansnetworth.com/a-beginner-s-guide-to-understanding-ai-image-generation/">a beginner s guide to understanding ai image generation</a> 
-<a href="https://marlonwayansnetworth.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
-<a href="https://marlonwayansnetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype-2/">a closer look at how to avoid misinformation and hype 2</a> 
-<a href="https://marlonwayansnetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
-<a href="https://marlonwayansnetworth.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
-<a href="https://marlonwayansnetworth.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommendations/">a closer look at how to evaluate online reviews and recommen</a> 

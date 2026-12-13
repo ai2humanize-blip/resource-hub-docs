@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic/">a closer look at how to find balanced coverage of a topic</a> 
 <a href="https://ls-boosting-produc-msro9yji.web.app/a-closer-look-at-how-to-get-the-most-out-of-online-guides/">a closer look at how to get the most out of online guides</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/safar/">safar</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/sam-altman-backed-world-network-secures-525-million/">sam altman backed world network secures 525 million</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/satsspin-de-com/">satsspin de com</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/sattapedia/">sattapedia</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/sattaresultnow/">sattaresultnow</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/scenefordummies/">scenefordummies</a> 
