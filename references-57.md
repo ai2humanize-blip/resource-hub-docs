@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/ivanaturf.html">ivanaturf</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/janibd.html">janibd</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/kex-art.html">kex art</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/le-quint-comprendre-le-pari-hippique-le-plus-suivi.html">le quint comprendre le pari hippique le plus suivi</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/leveraging-ai-and-automation-transforming-your-digital-exper.html">leveraging ai and automation transforming your digital exper</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/linux-desktop-x11-to-wayland.html">linux desktop x11 to wayland</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-how.html">what to know about how</a> 
 <a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-recognizing.html">what to know about recognizing</a> 
 <a href="https://livejournal.micro.blog/2026/09/16/font-pairing-resources-worth-bookmarking.html">font pairing resources worth bookmarking</a> 
-<a href="https://livejournal.micro.blog/2026/09/16/the-space-grotesk-and-ibm.html">the space grotesk and ibm</a> 
-<a href="https://livejournal.micro.blog/2026/09/26/instagram-carousel-dimensions-stop-the.html">instagram carousel dimensions stop the</a> 
-<a href="https://livejournal.micro.blog/2026/10/07/061652.html">061652</a> 

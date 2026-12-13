@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-66.md) · [‹ prev](references-64.md)
 
+<a href="https://marketingslave.com/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
+<a href="https://marketingslave.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
+<a href="https://marketingslave.com/what-to-know-about-how-to-read-the-news-without-getting-overwhelmed/">what to know about how to read the news without getting over</a> 
+<a href="https://marketingslave.com/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
+<a href="https://marketingslave.com/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
+<a href="https://marketingslave.com/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
+<a href="https://marketingslave.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
+<a href="https://marketingslave.com/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
+<a href="https://marketingslave.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
 <a href="https://marketingslave.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
 <a href="https://marketingslave.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
 <a href="https://marketingslave.com/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
@@ -104,6 +113,7 @@
 <a href="https://marlonwayansnetworth.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://marlonwayansnetworth.com/digital-marketing-india/">digital marketing india</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-50-resources-worth-bookmarkin-109-4-10/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://marlonwayansnetworth.com/digital-tools-online-resources-50-resources-worth-bookmarkin-109-4-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-50-resources-worth-bookmarkin-109-4-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-50-resources-worth-bookmarkin-109-4-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-50-resources-worth-bookmarkin-109-4-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -127,6 +137,7 @@
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-a-practical-teckjb-roundup-109-4-2/">digital tools online resources a practical teckjb roundup 10</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-a-practical-teckjb-roundup-109-4/">digital tools online resources a practical teckjb roundup 10</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-a-staycluedup-roundup-109-4/">digital tools online resources a staycluedup roundup 109 4</a> 
+<a href="https://marlonwayansnetworth.com/digital-tools-online-resources-a-techvantor-roundup-109-4/">digital tools online resources a techvantor roundup 109 4</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-a-trusted-resource-roundup-109-4/">digital tools online resources a trusted resource roundup 10</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-for-better-everyday-planning-109-4/">digital tools online resources for better everyday planning </a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-for-cities-travel-and-phones-109-4/">digital tools online resources for cities travel and phones </a> 
@@ -147,6 +158,7 @@
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-janibd-and-beyond-109-4/">digital tools online resources janibd and beyond 109 4</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-navigating-the-future-of-news-109-9/">digital tools online resources navigating the future of news</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-roundup-for-beginners-109-4/">digital tools online resources roundup for beginners 109 4</a> 
+<a href="https://marlonwayansnetworth.com/digital-tools-online-resources-starting-with-sabiguide-109-4/">digital tools online resources starting with sabiguide 109 4</a> 
 <a href="https://marlonwayansnetworth.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
 <a href="https://marlonwayansnetworth.com/discover-unique-event-ideas-and-expert-planning-tips-for-mem-109-9/">discover unique event ideas and expert planning tips for mem</a> 
 <a href="https://marlonwayansnetworth.com/discovering-the-future-of-technology-apps-shaping-the-digita/">discovering the future of technology apps shaping the digita</a> 
@@ -790,15 +802,3 @@
 <a href="https://metromsk.se.net/what-to-know-about-how-to-find-balanced-coverage-of-a-topic/">what to know about how to find balanced coverage of a topic</a> 
 <a href="https://metromsk.se.net/what-to-know-about-how-to-organize-the-information-you-find/">what to know about how to organize the information you find</a> 
 <a href="https://metromsk.se.net/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
-<a href="https://metromsk.se.net/what-to-know-about-the-difference-between-skimming-and-deep/">what to know about the difference between skimming and deep</a> 
-<a href="https://metromsk.se.net/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
-<a href="https://metromsk.se.net/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
-<a href="https://metromsk.se.net/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
-<a href="https://metromsk.se.net/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-a-practical-guide-2/">what to look for in a good news website a practical guide 2</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-a-practical-guide/">what to look for in a good news website a practical guide</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-a-quick-guide-2/">what to look for in a good news website a quick guide 2</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-a-quick-guide/">what to look for in a good news website a quick guide</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-and-why-it-matters-2/">what to look for in a good news website and why it matters 2</a> 
-<a href="https://metromsk.se.net/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
-<a href="https://metromsk.se.net/what-to-look-for-when-evaluating-a-link-building-service/">what to look for when evaluating a link building service</a> 

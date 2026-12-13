@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/16/the-space-grotesk-and-ibm.html">the space grotesk and ibm</a> 
+<a href="https://livejournal.micro.blog/2026/09/26/instagram-carousel-dimensions-stop-the.html">instagram carousel dimensions stop the</a> 
+<a href="https://livejournal.micro.blog/2026/10/07/061652.html">061652</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/061701.html">061701</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063121.html">063121</a> 
 <a href="https://livejournal.micro.blog/2026/10/07/063141.html">063141</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/arcenturf-co-resource-2-3/">arcenturf co resource 2 3</a> 
 <a href="https://llmseoservices.org/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
 <a href="https://llmseoservices.org/arcenturf-quoi-sert-un-site-d-information-sur-le-turf/">arcenturf quoi sert un site d information sur le turf</a> 
-<a href="https://llmseoservices.org/avoid-loan-app-harassment-in-nigeria/">avoid loan app harassment in nigeria</a> 
-<a href="https://llmseoservices.org/baby-name-meanings-guide/">baby name meanings guide</a> 
-<a href="https://llmseoservices.org/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
