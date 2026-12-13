@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-55.md) · [‹ prev](references-53.md)
 
+<a href="https://lapzoocom.it.com/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
+<a href="https://lapzoocom.it.com/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
+<a href="https://lapzoocom.it.com/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
 <a href="https://lapzoocom.it.com/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
 <a href="https://lapzoocom.it.com/recognizing-credible-experts-online-a-quick-guide/">recognizing credible experts online a quick guide</a> 
 <a href="https://lapzoocom.it.com/report-identity-theft-in-the-philippines/">report identity theft in the philippines</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack-7cg.pages.dev/wiki-finance-expo-cyprus-europes-premier-fintech-event">wiki finance expo cyprus europes premier fintech event</a> 
 <a href="https://linkstack-7cg.pages.dev/would-you-rather-questions">would you rather questions</a> 
 <a href="https://linkstack-7cg.pages.dev/would-you-rather-questions-for-kids">would you rather questions for kids</a> 
-<a href="https://linkstack-7cg.pages.dev/write-for-us">write for us</a> 
-<a href="https://linkstack-7cg.pages.dev/xrp-live-price-real-time-ripple-value-market">xrp live price real time ripple value market</a> 
-<a href="https://linkstack-7cg.pages.dev/xrp-price-surges-amid-key-market-and-legal">xrp price surges amid key market and legal</a> 

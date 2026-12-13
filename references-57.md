@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/idiom-insider.html">idiom insider</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/illicitlabel-com-underground-music-authority.html">illicitlabel com underground music authority</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/independent-web-resources.html">independent web resources</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/islamic-calendar.html">islamic calendar</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/itechleez.html">itechleez</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/ivana-turf.html">ivana turf</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/06/getting-how-to-bookmark-and.html">getting how to bookmark and</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/getting-how-to-factcheck-something.html">getting how to factcheck something</a> 
 <a href="https://livejournal.micro.blog/2026/09/06/getting-why-context-matters-when.html">getting why context matters when</a> 
-<a href="https://livejournal.micro.blog/2026/09/06/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
-<a href="https://livejournal.micro.blog/2026/09/06/how-to-spot-lowquality-content.html">how to spot lowquality content</a> 
-<a href="https://livejournal.micro.blog/2026/09/09/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 

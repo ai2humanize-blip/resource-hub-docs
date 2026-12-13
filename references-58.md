@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/06/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
+<a href="https://livejournal.micro.blog/2026/09/06/how-to-spot-lowquality-content.html">how to spot lowquality content</a> 
+<a href="https://livejournal.micro.blog/2026/09/09/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
 <a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-how.html">what to know about how</a> 
 <a href="https://livejournal.micro.blog/2026/09/09/what-to-know-about-recognizing.html">what to know about recognizing</a> 
 <a href="https://livejournal.micro.blog/2026/09/16/font-pairing-resources-worth-bookmarking.html">font pairing resources worth bookmarking</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
 <a href="https://llmseoservices.org/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
 <a href="https://llmseoservices.org/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
-<a href="https://llmseoservices.org/air-quality-in-delhi-what-drives-the-city-s-pollution-and-ho/">air quality in delhi what drives the city s pollution and ho</a> 
-<a href="https://llmseoservices.org/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
-<a href="https://llmseoservices.org/arcenturf-co-resource-2-2/">arcenturf co resource 2 2</a> 

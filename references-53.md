@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-54.md) · [‹ prev](references-52.md)
 
+<a href="https://landscape-paintings.net/understanding-digital-literacy-and-why-it-matters/">understanding digital literacy and why it matters</a> 
+<a href="https://landscape-paintings.net/understanding-digital-literacy-explained-simply/">understanding digital literacy explained simply</a> 
+<a href="https://landscape-paintings.net/understanding-digital-literacy-the-basics/">understanding digital literacy the basics</a> 
 <a href="https://landscape-paintings.net/understanding-digital-literacy/">understanding digital literacy</a> 
 <a href="https://landscape-paintings.net/understanding-fabric-types-and-how-to-care-for-them/">understanding fabric types and how to care for them</a> 
 <a href="https://landscape-paintings.net/understanding-football-statistics-points-goal-difference-and/">understanding football statistics points goal difference and</a> 
@@ -799,6 +802,3 @@
 <a href="https://lapzoocom.it.com/optimizing-your-online-experience-a-practical-guide-to-enhan-31-9/">optimizing your online experience a practical guide to enhan</a> 
 <a href="https://lapzoocom.it.com/oxpoll-cc-resource-2-2/">oxpoll cc resource 2 2</a> 
 <a href="https://lapzoocom.it.com/oxpoll-cc-resource-2-3/">oxpoll cc resource 2 3</a> 
-<a href="https://lapzoocom.it.com/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
-<a href="https://lapzoocom.it.com/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
-<a href="https://lapzoocom.it.com/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
