@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-explainer-journalism-from-opinion.html">how to tell explainer journalism from opinion</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide.html">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy-a-quick-guide.html">how to tell if a website is trustworthy a quick guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters.html">how to tell if a website is trustworthy and why it matters</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy.html">how to tell if a website is trustworthy</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-app-is-safe-before.html">how to tell if app is safe before</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/the-difference-between-skimming-and.html">the difference between skimming and</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/the-value-of-slow-careful.html">the value of slow careful</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/understanding-digital-literacy-the-basics.html">understanding digital literacy the basics</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/understanding-digital-literacy.html">understanding digital literacy</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/understanding-how-search-engines-rank.html">understanding how search engines rank</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-how.html">what to know about how</a> 

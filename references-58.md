@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/understanding-digital-literacy.html">understanding digital literacy</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/understanding-how-search-engines-rank.html">understanding how search engines rank</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-how.html">what to know about how</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-the.html">what to know about the</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-what.html">what to know about what</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-why.html">what to know about why</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-how-to-fact-check-something-in-five-minutes-2/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 

@@ -2,6 +2,24 @@
 
 [index](README.md) · [next ›](references-71.md) · [‹ prev](references-69.md)
 
+<a href="https://myfitbodygoals.com/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
+<a href="https://myfitbodygoals.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
+<a href="https://myfitbodygoals.com/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
+<a href="https://myfitbodygoals.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://myfitbodygoals.com/how-to-stay-informed-navigating-today-s-news-landscape-with/">how to stay informed navigating today s news landscape with</a> 
+<a href="https://myfitbodygoals.com/how-to-tell-explainer-journalism-from-opinion-a-quick-guide/">how to tell explainer journalism from opinion a quick guide</a> 
+<a href="https://myfitbodygoals.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
+<a href="https://myfitbodygoals.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
+<a href="https://myfitbodygoals.com/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
+<a href="https://myfitbodygoals.com/how-to-watch-a-movie-franchise-in-the-right-order/">how to watch a movie franchise in the right order</a> 
+<a href="https://myfitbodygoals.com/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
+<a href="https://myfitbodygoals.com/le-turf-pour-d-butants-lire-et-suivre-les-courses-hippiques/">le turf pour d butants lire et suivre les courses hippiques</a> 
+<a href="https://myfitbodygoals.com/making-sense-of-complex-topics-online-explained-simply-2/">making sense of complex topics online explained simply 2</a> 
+<a href="https://myfitbodygoals.com/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
+<a href="https://myfitbodygoals.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
+<a href="https://myfitbodygoals.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://myfitbodygoals.com/marketing-seo-growth-50-resources-worth-bookmarking-112-9-2/">marketing seo growth 50 resources worth bookmarking 112 9 2</a> 
+<a href="https://myfitbodygoals.com/marketing-seo-growth-50-resources-worth-bookmarking-112-9-3/">marketing seo growth 50 resources worth bookmarking 112 9 3</a> 
 <a href="https://myfitbodygoals.com/marketing-seo-growth-50-resources-worth-bookmarking-112-9-4/">marketing seo growth 50 resources worth bookmarking 112 9 4</a> 
 <a href="https://myfitbodygoals.com/marketing-seo-growth-50-resources-worth-bookmarking-112-9-5/">marketing seo growth 50 resources worth bookmarking 112 9 5</a> 
 <a href="https://myfitbodygoals.com/marketing-seo-growth-50-resources-worth-bookmarking-112-9/">marketing seo growth 50 resources worth bookmarking 112 9</a> 
@@ -455,6 +473,7 @@
 <a href="https://mylaunchpadnetwork.com/getting-why-primary-sources-matter-and-how-to-find-them-right/">getting why primary sources matter and how to find them righ</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-10/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-11/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
+<a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-12/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-2/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-3/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-50-resources-worth-bookmarking-113-7-4/">guides reviews how tos 50 resources worth bookmarking 113 7 </a> 
@@ -471,6 +490,8 @@
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-map-of-the-web-113-7/">guides reviews how tos a practical map of the web 113 7</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-reader-s-guide-113-7/">guides reviews how tos a practical reader s guide 113 7</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-reader-s-map-of-the-web-113-7/">guides reviews how tos a practical reader s map of the web 1</a> 
+<a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-reader-s-roundup-113-7/">guides reviews how tos a practical reader s roundup 113 7</a> 
+<a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-reading-roadmap-113-7/">guides reviews how tos a practical reading roadmap 113 7</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-resource-roundup-113-7-2/">guides reviews how tos a practical resource roundup 113 7 2</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-resource-roundup-113-7/">guides reviews how tos a practical resource roundup 113 7</a> 
 <a href="https://mylaunchpadnetwork.com/guides-reviews-how-tos-a-practical-roundup-for-readers-113-7-2/">guides reviews how tos a practical roundup for readers 113 7</a> 
@@ -781,24 +802,3 @@
 <a href="https://mylaunchpadnetwork.com/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
 <a href="https://mylaunchpadnetwork.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
 <a href="https://mylaunchpadnetwork.com/why-niche-blogs-still-matter-2/">why niche blogs still matter 2</a> 
-<a href="https://mylaunchpadnetwork.com/why-niche-blogs-still-matter-the-basics-2/">why niche blogs still matter the basics 2</a> 
-<a href="https://mylaunchpadnetwork.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
-<a href="https://mylaunchpadnetwork.com/why-niche-blogs-still-matter/">why niche blogs still matter</a> 
-<a href="https://mylaunchpadnetwork.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
-<a href="https://mylaunchpadnetwork.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://mylaunchpadnetwork.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
-<a href="https://mylaunchpadnetwork.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
-<a href="https://mylaunchpadnetwork.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
-<a href="https://n8casino.de.com/gindex.html">gindex</a> 
-<a href="https://n8casino.de.com/picks.html">picks</a> 
-<a href="https://neon-centaur-f89b1d.netlify.app/how-to-spot-low-quality-content-online-a-practical-guide.html">how to spot low quality content online a practical guide</a> 
-<a href="https://neon-clafoutis-21134d.netlify.app/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre.html">understanding cryptocurrency bitcoin and blockchain a compre</a> 
-<a href="https://newslikeyou.com.se/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-tell-explainer-journalism-from-opinion/">a closer look at how to tell explainer journalism from opini</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
-<a href="https://newslikeyou.com.se/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
-<a href="https://newslikeyou.com.se/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
