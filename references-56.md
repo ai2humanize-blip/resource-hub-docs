@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstack.ewr1.vultrobjects.com/independent-web-resources.html">independent web resources</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/indian-legal-news.html">indian legal news</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-a-practical-guide.html">making sense of complex topics online a practical guide</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-a-quick-guide.html">making sense of complex topics online a quick guide</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-the-basics.html">making sense of complex topics online the basics</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/mastering-app-management-boost-productivity-with-smart-digit.html">mastering app management boost productivity with smart digit</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-learn-new-skills-as-an-adult.html">how to learn new skills as an adult</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-leverage-new-tech-apps-for-a-more-productive-digital-.html">how to leverage new tech apps for a more productive digital</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-organize-the-information-you-find-online-a-practical-.html">how to organize the information you find online a practical</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-organize-the-information-you-find-online-a-quick-guid.html">how to organize the information you find online a quick guid</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-organize-the-information-you-find-online-and-why-it-m.html">how to organize the information you find online and why it m</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-read-on-chain-data.html">how to read on chain data</a> 

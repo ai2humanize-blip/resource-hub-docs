@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-find-reliable-howto.html">how to find reliable howto</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-get-the-most.html">how to get the most</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-read-the-news.html">how to read the news</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-tell-explainer-journalism.html">how to tell explainer journalism</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-tell-if-a.html">how to tell if a</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/12/how-to-organize-the-information.html">how to organize the information</a> 
 <a href="https://livejournal.micro.blog/2026/11/12/itechleez.html">itechleez</a> 
 <a href="https://livejournal.micro.blog/2026/11/12/see-the-light-shine.html">see the light shine</a> 
-<a href="https://livejournal.micro.blog/2026/11/16/161612.html">161612</a> 
-<a href="https://livejournal.micro.blog/2026/11/16/161638.html">161638</a> 
-<a href="https://livejournal.micro.blog/2026/11/16/161709.html">161709</a> 
