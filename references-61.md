@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/the-difference-between-skimming-and-deep-reading-online-a-pr/">the difference between skimming and deep reading online a pr</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/the-playfair-display-and-source-sans-pairing/">the playfair display and source sans pairing</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/the-value-of-slow-careful-reading-and-why-it-matters/">the value of slow careful reading and why it matters</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/understanding-digital-literacy-a-practical-guide/">understanding digital literacy a practical guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/maker-taker-et-le-palier-de-frais-que/">maker taker et le palier de frais que</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/mastering-personal-finance-for-business-growth-a-marketing-p/">mastering personal finance for business growth a marketing p</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/micannamarketing/">micannamarketing</a> 

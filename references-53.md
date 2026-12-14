@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-54.md) · [‹ prev](references-52.md)
 
+<a href="https://landscape-paintings.net/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
+<a href="https://landscape-paintings.net/understanding-baby-name-origins-across-cultures-and-language/">understanding baby name origins across cultures and language</a> 
+<a href="https://landscape-paintings.net/understanding-cpm-viewability-and-ad-fraud-in-display-advert/">understanding cpm viewability and ad fraud in display advert</a> 
 <a href="https://landscape-paintings.net/understanding-crypto-market-data-price-volume-and-market-cap/">understanding crypto market data price volume and market cap</a> 
 <a href="https://landscape-paintings.net/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-2/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
 <a href="https://landscape-paintings.net/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-3/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
@@ -799,6 +802,3 @@
 <a href="https://lapzoocom.it.com/navigating-web-tech-and-content-from-crypto-insights-to-inve-31-8/">navigating web tech and content from crypto insights to inve</a> 
 <a href="https://lapzoocom.it.com/navigating-web-tech-and-content-from-online-casinos-to-indep-31-8/">navigating web tech and content from online casinos to indep</a> 
 <a href="https://lapzoocom.it.com/navigating-web-tech-and-content-in-the-crypto-space-a-compre-31-8/">navigating web tech and content in the crypto space a compre</a> 
-<a href="https://lapzoocom.it.com/navigating-web-tech-content-a-comprehensive-guide-31-8-2/">navigating web tech content a comprehensive guide 31 8 2</a> 
-<a href="https://lapzoocom.it.com/navigating-web-tech-content-a-comprehensive-guide-31-8/">navigating web tech content a comprehensive guide 31 8</a> 
-<a href="https://lapzoocom.it.com/navigating-web-tech-content-a-comprehensive-guide-for-2023-31-8/">navigating web tech content a comprehensive guide for 2023 3</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/mastering-personal-finance-for-business-growth-a-marketing-p/">mastering personal finance for business growth a marketing p</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/micannamarketing/">micannamarketing</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/microsoft-azure-certification-path-az-900-to-solutions/">microsoft azure certification path az 900 to solutions</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/midjourney-prompts/">midjourney prompts</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/most-in-demand-skills-india-job-seekers/">most in demand skills india job seekers</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-serpinsightlinkinsertion-overview-and-latest-update.ai2hmnz-rhub.workers.dev/">ls-serpinsightlinkinsertion-overview-and-latest-update.ai2hmnz-rhub.workers.dev</a> 
 <a href="https://ls-shopwowwee-mw71yhay-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71yhay-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-shopwowwee-mw71ymf4-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71ymf4-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-shopwowwee-mw71z2p9-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71z2p9-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-shopwowwee-mw71zf9x-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71zf9x-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-simple-habits-of-a-smart-internet-rea-mwds4h2s.wasmer.app/">ls-simple-habits-of-a-smart-internet-rea-mwds4h2s.wasmer.app</a> 

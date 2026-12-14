@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-use-the-web.html">how to use the web</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/making-sense-of-complex-topics.html">making sense of complex topics</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/recognizing-credible-experts-online-a.html">recognizing credible experts online a</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/recognizing-credible-experts-online-explained.html">recognizing credible experts online explained</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/simple-habits-of-a-smart.html">simple habits of a smart</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/the-basics-of-staying-safe.html">the basics of staying safe</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/16/dishwasher-not-turning-on.html">dishwasher not turning on</a> 
 <a href="https://livejournal.micro.blog/2026/11/16/how-to-compare-sources-on.html">how to compare sources on</a> 
 <a href="https://llmseoservices.org/a-beginner-s-guide-to-bitcoin-gambling-what-you-need-to-know-32-10/">a beginner s guide to bitcoin gambling what you need to know</a> 
-<a href="https://llmseoservices.org/a-beginner-s-guide-to-navigating-the-world-of-bitcoin-busine-32-10/">a beginner s guide to navigating the world of bitcoin busine</a> 
-<a href="https://llmseoservices.org/a-beginner-s-guide-to-travel-esims-and-staying-connected-abr/">a beginner s guide to travel esims and staying connected abr</a> 
-<a href="https://llmseoservices.org/a-beginner-s-guide-to-understanding-and-starting-with-crypto-32-9/">a beginner s guide to understanding and starting with crypto</a> 
