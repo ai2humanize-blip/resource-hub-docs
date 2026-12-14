@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://metromsk.se.net/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
+<a href="https://metromsk.se.net/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
+<a href="https://metromsk.se.net/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
+<a href="https://metromsk.se.net/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
+<a href="https://metromsk.se.net/air-quality-in-pune-what-affects-the-air-you-breathe/">air quality in pune what affects the air you breathe</a> 
+<a href="https://metromsk.se.net/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
+<a href="https://metromsk.se.net/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
+<a href="https://metromsk.se.net/best-moscow-neighbourhoods-to-explore/">best moscow neighbourhoods to explore</a> 
+<a href="https://metromsk.se.net/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
+<a href="https://metromsk.se.net/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://metromsk.se.net/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
+<a href="https://metromsk.se.net/building-a-healthy-daily-reading-habit-a-practical-guide-2/">building a healthy daily reading habit a practical guide 2</a> 
 <a href="https://metromsk.se.net/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
 <a href="https://metromsk.se.net/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://metromsk.se.net/building-a-healthy-daily-reading-habit-the-basics/">building a healthy daily reading habit the basics</a> 
@@ -441,6 +453,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-techvantor-roundup-110-5/">guides reviews how tos a practical techvantor roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-consumer-playbook-110-5/">guides reviews how tos a smarter consumer playbook 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-learning-roadmap-110-5/">guides reviews how tos a smarter learning roadmap 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-scenefordummies-roundup-110-5/">guides reviews how tos a smarter scenefordummies roundup 110</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-betting-kex-art-and-ai-costs-110-5/">guides reviews how tos betting kex art and ai costs 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-clear-answers-for-curious-readers-110-5/">guides reviews how tos clear answers for curious readers 110</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-clear-answers-for-everyday-decisions-110-5/">guides reviews how tos clear answers for everyday decisions </a> 
@@ -472,6 +485,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-name-choices-110-5/">guides reviews how tos for smarter baby name choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-shopping-decisions-110-5/">guides reviews how tos for smarter baby shopping decisions 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-ai-choices-110-5/">guides reviews how tos for smarter everyday ai choices 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-2/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5/">guides reviews how tos for smarter everyday decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-real-world-decisions-110-5/">guides reviews how tos for smarter real world decisions 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-safer-online-choices-110-5/">guides reviews how tos for smarter safer online choices 110 </a> 
@@ -624,6 +638,7 @@
 <a href="https://modernwritingdesk.com/navigating-the-news-landscape-guides-reviews-and-how-tos-for-110-10/">navigating the news landscape guides reviews and how tos for</a> 
 <a href="https://modernwritingdesk.com/navigating-today-s-news-landscape-in-depth-analysis-and-expe/">navigating today s news landscape in depth analysis and expe</a> 
 <a href="https://modernwritingdesk.com/navigating-your-career-path-expert-guides-reviews-and-how-to-110-10/">navigating your career path expert guides reviews and how to</a> 
+<a href="https://modernwritingdesk.com/newzcryptos-guides-reviews-how-tos-a-practical-roundup-110-5/">newzcryptos guides reviews how tos a practical roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/oxpoll-cc-resource-3/">oxpoll cc resource 3</a> 
 <a href="https://modernwritingdesk.com/phone-speaker-guides-reviews-how-tos-for-ahmednagar-110-5/">phone speaker guides reviews how tos for ahmednagar 110 5</a> 
 <a href="https://modernwritingdesk.com/phonespeakerclean-com-resource-3/">phonespeakerclean com resource 3</a> 
@@ -787,18 +802,3 @@
 <a href="https://moneynewsweb.co.in/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
 <a href="https://moneynewsweb.co.in/a-guide-to-names-that-mean-moon-star-and-sun-a-practical-gui/">a guide to names that mean moon star and sun a practical gui</a> 
 <a href="https://moneynewsweb.co.in/a-navigating-online-casinos-without-swedish-spelpaus-a-compr/">a navigating online casinos without swedish spelpaus a compr</a> 
-<a href="https://moneynewsweb.co.in/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
-<a href="https://moneynewsweb.co.in/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
-<a href="https://moneynewsweb.co.in/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
-<a href="https://moneynewsweb.co.in/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
-<a href="https://moneynewsweb.co.in/ai-tools-for-business-finance-productivity-best-picks-21-1/">ai tools for business finance productivity best picks 21 1</a> 
-<a href="https://moneynewsweb.co.in/arcenturf-co-resource-1-2/">arcenturf co resource 1 2</a> 
-<a href="https://moneynewsweb.co.in/arcenturf-co-resource-1-3/">arcenturf co resource 1 3</a> 
-<a href="https://moneynewsweb.co.in/arcenturf-co-resource-1/">arcenturf co resource 1</a> 
-<a href="https://moneynewsweb.co.in/bettingagescom-net-resource-1/">bettingagescom net resource 1</a> 
-<a href="https://moneynewsweb.co.in/blog-category-test-post/">blog category test post</a> 
-<a href="https://moneynewsweb.co.in/blueflamepublishingblog-xyz-resource-1-2/">blueflamepublishingblog xyz resource 1 2</a> 
-<a href="https://moneynewsweb.co.in/blueflamepublishingblog-xyz-resource-1/">blueflamepublishingblog xyz resource 1</a> 
-<a href="https://moneynewsweb.co.in/bluetooth-won-t-connect/">bluetooth won t connect</a> 
-<a href="https://moneynewsweb.co.in/boost-your-business-finance-and-productivity-with-proven-str-21-1/">boost your business finance and productivity with proven str</a> 
-<a href="https://moneynewsweb.co.in/boost-your-business-master-finance-and-enhance-productivity-21-1/">boost your business master finance and enhance productivity </a> 

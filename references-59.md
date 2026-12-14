@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-60.md) · [‹ prev](references-58.md)
 
+<a href="https://livejournal.micro.blog/2026/11/12/how-to-organize-the-information.html">how to organize the information</a> 
+<a href="https://livejournal.micro.blog/2026/11/12/itechleez.html">itechleez</a> 
+<a href="https://livejournal.micro.blog/2026/11/12/see-the-light-shine.html">see the light shine</a> 
 <a href="https://livejournal.micro.blog/2026/11/16/161612.html">161612</a> 
 <a href="https://livejournal.micro.blog/2026/11/16/161638.html">161638</a> 
 <a href="https://livejournal.micro.blog/2026/11/16/161709.html">161709</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/navigating-business-finance-productivity-a-comprehensive-onl-32-10/">navigating business finance productivity a comprehensive onl</a> 
 <a href="https://llmseoservices.org/navigating-business-finance-productivity-a-curated-guide-to-32-10-2/">navigating business finance productivity a curated guide to </a> 
 <a href="https://llmseoservices.org/navigating-business-finance-productivity-a-curated-guide-to-32-10-3/">navigating business finance productivity a curated guide to </a> 
-<a href="https://llmseoservices.org/navigating-business-finance-productivity-a-curated-guide-to-32-10-4/">navigating business finance productivity a curated guide to </a> 
-<a href="https://llmseoservices.org/navigating-business-finance-productivity-a-curated-guide-to-32-10/">navigating business finance productivity a curated guide to </a> 
-<a href="https://llmseoservices.org/navigating-business-finance-productivity-a-guide-to-effectiv-32-10/">navigating business finance productivity a guide to effectiv</a> 

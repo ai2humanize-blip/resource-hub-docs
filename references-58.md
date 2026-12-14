@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-compare-sources-on.html">how to compare sources on</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-factcheck-something-in.html">how to factcheck something in</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-find-reliable-howto.html">how to find reliable howto</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-get-the-most.html">how to get the most</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/09/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
 <a href="https://livejournal.micro.blog/2026/11/09/how-to-get-cashiers-check.html">how to get cashiers check</a> 
 <a href="https://livejournal.micro.blog/2026/11/12/best-ai-tools-for-business.html">best ai tools for business</a> 
-<a href="https://livejournal.micro.blog/2026/11/12/how-to-organize-the-information.html">how to organize the information</a> 
-<a href="https://livejournal.micro.blog/2026/11/12/itechleez.html">itechleez</a> 
-<a href="https://livejournal.micro.blog/2026/11/12/see-the-light-shine.html">see the light shine</a> 
