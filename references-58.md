@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-the.html">what to know about the</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-what.html">what to know about what</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/what-to-know-about-why.html">what to know about why</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/what-to-look-for-in.html">what to look for in</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/why-context-matters-when-reading.html">why context matters when reading</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/why-niche-blogs-still-matter.html">why niche blogs still matter</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
 <a href="https://llmseoservices.org/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-recognizing-credible-experts-online/">a closer look at recognizing credible experts online</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-the-value-of-slow-careful-reading-2/">a closer look at the value of slow careful reading 2</a> 
-<a href="https://llmseoservices.org/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 

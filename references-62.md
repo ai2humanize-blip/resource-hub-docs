@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/open-demat-account-india/">open demat account india</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/order-of-operations-paying-down-debt/">order of operations paying down debt</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/other-ways-to-say-how-is-your-day/">other ways to say how is your day</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/oxpoll/">oxpoll</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/palette-press/">palette press</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/panchang-daily/">panchang daily</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-sources-muxlx65o-imncw2y54a-uc.a.run.app">ls-sources-muxlx65o-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-sources-muxm39pt-imncw2y54a-uc.a.run.app">ls-sources-muxm39pt-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-sources-muxm3vrp-imncw2y54a-uc.a.run.app">ls-sources-muxm3vrp-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-states-sports-betting-age-18-muxmf7n1-imncw2y54a-uc.a.run.app">ls-states-sports-betting-age-18-muxmf7n1-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-states-sports-betting-age-18-muxmfuoj-imncw2y54a-uc.a.run.app">ls-states-sports-betting-age-18-muxmfuoj-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-states-sports-betting-age-18-muxmgf70-imncw2y54a-uc.a.run.app">ls-states-sports-betting-age-18-muxmgf70-imncw2y54a-uc.a.run.app</a> 
