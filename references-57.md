@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-stop-people-voting-twice.html">how to stop people voting twice</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-explainer-journalism-from-opinion-explained-simp.html">how to tell explainer journalism from opinion explained simp</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-explainer-journalism-from-opinion-the-basics.html">how to tell explainer journalism from opinion the basics</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-explainer-journalism-from-opinion.html">how to tell explainer journalism from opinion</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide.html">how to tell if a website is trustworthy a practical guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-tell-if-a-website-is-trustworthy-a-quick-guide.html">how to tell if a website is trustworthy a quick guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/recognizing-credible-experts-online-explained.html">recognizing credible experts online explained</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/simple-habits-of-a-smart.html">simple habits of a smart</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/the-basics-of-staying-safe.html">the basics of staying safe</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/the-difference-between-skimming-and.html">the difference between skimming and</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/the-value-of-slow-careful.html">the value of slow careful</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/understanding-digital-literacy-the-basics.html">understanding digital literacy the basics</a> 
