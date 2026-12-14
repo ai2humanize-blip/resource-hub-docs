@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/maker-taker-et-le-palier-de-frais-que/">maker taker et le palier de frais que</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/making-sense-of-the-news-economy-policy-and-everyday-life/">making sense of the news economy policy and everyday life</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/mastering-personal-finance-for-business-growth-a-marketing-p/">mastering personal finance for business growth a marketing p</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/micannamarketing/">micannamarketing</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-serpinsightlink-msrejrn1.firebaseapp.com/">ls-serpinsightlink-msrejrn1.firebaseapp.com</a> 
 <a href="https://ls-serpinsightlink-msrejrn1.web.app/">ls-serpinsightlink-msrejrn1.web.app</a> 
 <a href="https://ls-serpinsightlinkinsertion-overview-and-lates-ms-imncw2y54a-uc.a.run.app">ls-serpinsightlinkinsertion-overview-and-lates-ms-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-serpinsightlinkinsertion-overview-and-latest-update.ai2hmnz-rhub.workers.dev/">ls-serpinsightlinkinsertion-overview-and-latest-update.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-shopwowwee-mw71yhay-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71yhay-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-shopwowwee-mw71ymf4-imncw2y54a-uc.a.run.app">ls-shopwowwee-mw71ymf4-imncw2y54a-uc.a.run.app</a> 

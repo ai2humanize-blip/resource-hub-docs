@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-56.md) · [‹ prev](references-54.md)
 
+<a href="https://linkstack-7cg.pages.dev/what-to-know-about-the-value-of-slow-careful-reading">what to know about the value of slow careful reading</a> 
+<a href="https://linkstack-7cg.pages.dev/what-to-know-about-understanding-digital-literacy">what to know about understanding digital literacy</a> 
+<a href="https://linkstack-7cg.pages.dev/what-to-know-about-what-makes-an-explainer-article-genuinely">what to know about what makes an explainer article genuinely</a> 
 <a href="https://linkstack-7cg.pages.dev/what-to-know-about-what-to-look-for-in-a-good-news-website">what to know about what to look for in a good news website</a> 
 <a href="https://linkstack-7cg.pages.dev/what-to-look-for-in-a-good-news-website">what to look for in a good news website</a> 
 <a href="https://linkstack-7cg.pages.dev/what-to-look-for-in-a-good-news-website-a-practical-guide">what to look for in a good news website a practical guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstack.ewr1.vultrobjects.com/independent-web-resources.html">independent web resources</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/indian-legal-news.html">indian legal news</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-a-practical-guide.html">making sense of complex topics online a practical guide</a> 
-<a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-a-quick-guide.html">making sense of complex topics online a quick guide</a> 
-<a href="https://linkstack.ewr1.vultrobjects.com/making-sense-of-complex-topics-online-the-basics.html">making sense of complex topics online the basics</a> 
-<a href="https://linkstack.ewr1.vultrobjects.com/mastering-app-management-boost-productivity-with-smart-digit.html">mastering app management boost productivity with smart digit</a> 
