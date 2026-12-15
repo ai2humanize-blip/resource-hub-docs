@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-get-the-most-out-of-online-guides-explained-simply/">how to get the most out of online guides explained simply</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-get-the-most-out-of-online-guides/">how to get the most out of online guides</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-organize-the-information-you-find-online/">how to organize the information you find online</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-record-your-screen-on-windows-11/">how to record your screen on windows 11</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-explainer-journalism-from-opinion-explained-simp/">how to tell explainer journalism from opinion explained simp</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-if-a-website-is-trustworthy-explained-simply/">how to tell if a website is trustworthy explained simply</a> 

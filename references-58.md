@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/075819.html">075819</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/075901.html">075901</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/075943.html">075943</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/080027.html">080027</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/080157.html">080157</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/080237.html">080237</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/051427.html">051427</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/052a06.html">052a06</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/a-closer-look-at-understanding.html">a closer look at understanding</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/coinbase-zetachain-token-ge-in.html">coinbase zetachain token ge in</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/crypto-card-hub.html">crypto card hub</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/getting-what-to-look-for.html">getting what to look for</a> 

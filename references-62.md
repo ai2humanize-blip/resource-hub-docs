@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-explainer-journalism-from-opinion-explained-simp/">how to tell explainer journalism from opinion explained simp</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-if-a-website-is-trustworthy-explained-simply/">how to tell if a website is trustworthy explained simply</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-tell-if-an-app-is-safe/">how to tell if an app is safe</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-see-why-blck-tokens-fantastic-investment-muyin-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyin-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-see-why-blck-tokens-fantastic-investment-muyio-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyio-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-see-why-blck-tokens-fantastic-investment-muyx0-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyx0-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-see-why-blck-tokens-fantastic-investment-muyxu-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyxu-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-see-why-blck-tokens-fantastic-investment-muyxw-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyxw-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-see-why-blck-tokens-fantastic-investment-muyxx-imncw2y54a-uc.a.run.app">ls-see-why-blck-tokens-fantastic-investment-muyxx-imncw2y54a-uc.a.run.app</a> 
