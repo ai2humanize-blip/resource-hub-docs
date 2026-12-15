@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/le-turf-pour-d-butants-lire-et-suivre-les-courses-hippiques/">le turf pour d butants lire et suivre les courses hippiques</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/making-sense-of-complex-topics-online-a-practical-guide/">making sense of complex topics online a practical guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/idiom-insider/">idiom insider</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/illicitlabel-com-underground-music-authority/">illicitlabel com underground music authority</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/inewshuman/">inewshuman</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/international-tax/">international tax</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/internetchicks/">internetchicks</a> 

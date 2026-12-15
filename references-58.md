@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-a-simple-framework-for.html">getting a simple framework for</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-building-a-healthy-daily.html">getting building a healthy daily</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-how-to-find-balanced.html">getting how to find balanced</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/getting-how-to-spot-lowquality.html">getting how to spot lowquality</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/getting-making-sense-of-complex.html">getting making sense of complex</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/getting-why-context-matters-when.html">getting why context matters when</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/jesse-watters-first-wife.html">jesse watters first wife</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/lumora.html">lumora</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/palette-press.html">palette press</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/sea-breeze-seafood.html">sea breeze seafood</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/shopwowwee.html">shopwowwee</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/tutuapp-guide.html">tutuapp guide</a> 

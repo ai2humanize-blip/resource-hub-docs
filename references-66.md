@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://marlonwayansnetworth.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
+<a href="https://marlonwayansnetworth.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
+<a href="https://marvelous-biscochitos-a2039e.netlify.app/exploring-the-vibrant-world-of-independent-music-culture.html">exploring the vibrant world of independent music culture</a> 
+<a href="https://marvelous-lamington-26c103.netlify.app/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre.html">understanding cryptocurrency bitcoin and blockchain a compre</a> 
+<a href="https://marvelous-praline-700fa9.netlify.app/bitjackpot-de-com.html">bitjackpot de com</a> 
+<a href="https://masterwriter.org/gindex.html">gindex</a> 
+<a href="https://masterwriter.org/picks.html">picks</a> 
+<a href="https://meek-biscochitos-50822a.netlify.app/areyoufashion.html">areyoufashion</a> 
+<a href="https://mellifluous-fudge-015eea.netlify.app/what-to-know-about-how-to-avoid-misinformation-and-hype.html">what to know about how to avoid misinformation and hype</a> 
+<a href="https://mellifluous-marigold-0fc61c.netlify.app/ivanaturf.html">ivanaturf</a> 
+<a href="https://mellifluous-sprite-eaa5bc.netlify.app/getting-building-a-healthy-daily-reading-habit-right.html">getting building a healthy daily reading habit right</a> 
+<a href="https://mellow-croquembouche-28cd79.netlify.app/daily-aqi.html">daily aqi</a> 
 <a href="https://mellow-cupcake-4cd56a.netlify.app/fear-greed.html">fear greed</a> 
 <a href="https://merry-kelpie-35d38d.netlify.app/how-to-safely-follow-an-app-that-s-still-in-development.html">how to safely follow an app that s still in development</a> 
 <a href="https://merry-macaron-1db4dc.netlify.app/how-much-custom-ai-art-cost.html">how much custom ai art cost</a> 
@@ -509,12 +521,15 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-satta-single-jodi-and-patti-110-5/">guides reviews how tos for satta single jodi and patti 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-name-choices-110-5/">guides reviews how tos for smarter baby name choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-shopping-decisions-110-5/">guides reviews how tos for smarter baby shopping decisions 1</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-crypto-decisions-110-5-2/">guides reviews how tos for smarter crypto decisions 110 5 2</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-crypto-decisions-110-5/">guides reviews how tos for smarter crypto decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-ai-choices-110-5/">guides reviews how tos for smarter everyday ai choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-2/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-3/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-4/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5/">guides reviews how tos for smarter everyday decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-market-decisions-110-5/">guides reviews how tos for smarter market decisions 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-poker-and-casino-play-110-5/">guides reviews how tos for smarter poker and casino play 110</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-real-world-decisions-110-5/">guides reviews how tos for smarter real world decisions 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-safer-online-choices-110-5/">guides reviews how tos for smarter safer online choices 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-streaming-premieres-and-releases-110-5/">guides reviews how tos for streaming premieres and releases </a> 
@@ -787,18 +802,3 @@
 <a href="https://modernwritingdesk.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
 <a href="https://modernwritingdesk.com/what-to-know-about-how-to-read-the-news-without-getting-over-2/">what to know about how to read the news without getting over</a> 
 <a href="https://modernwritingdesk.com/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
-<a href="https://modernwritingdesk.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
-<a href="https://modernwritingdesk.com/what-to-know-about-understanding-how-search-engines-rank-pag-2/">what to know about understanding how search engines rank pag</a> 
-<a href="https://modernwritingdesk.com/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
-<a href="https://modernwritingdesk.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
-<a href="https://modernwritingdesk.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
-<a href="https://modernwritingdesk.com/what-to-look-for-in-a-good-news-website-3/">what to look for in a good news website 3</a> 
-<a href="https://modernwritingdesk.com/what-to-look-for-in-a-good-news-website-explained-simply/">what to look for in a good news website explained simply</a> 
-<a href="https://modernwritingdesk.com/what-to-look-for-in-a-good-news-website-the-basics/">what to look for in a good news website the basics</a> 
-<a href="https://modernwritingdesk.com/what-to-look-for-in-a-good-news-website/">what to look for in a good news website</a> 
-<a href="https://modernwritingdesk.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://modernwritingdesk.com/why-browser-games-are-perfect-for-a-quick-break/">why browser games are perfect for a quick break</a> 
-<a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-a-practical-guide-2/">why context matters when reading online a practical guide 2</a> 
-<a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-a-practical-guide/">why context matters when reading online a practical guide</a> 
-<a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
-<a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-explained-simply-2/">why context matters when reading online explained simply 2</a> 
