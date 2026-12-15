@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-54.md) · [‹ prev](references-52.md)
 
+<a href="https://landscape-paintings.net/the-difference-between-skimming-and-deep-reading-online-a-quick-guide/">the difference between skimming and deep reading online a qu</a> 
+<a href="https://landscape-paintings.net/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
+<a href="https://landscape-paintings.net/the-difference-between-skimming-and-deep-reading-online/">the difference between skimming and deep reading online</a> 
 <a href="https://landscape-paintings.net/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
 <a href="https://landscape-paintings.net/the-lora-and-lato-pairing/">the lora and lato pairing</a> 
 <a href="https://landscape-paintings.net/the-rise-of-ai-news-anchors-revolutionizing-journalism-or-re/">the rise of ai news anchors revolutionizing journalism or re</a> 
@@ -799,6 +802,3 @@
 <a href="https://lapzoocom.it.com/navigating-the-web-a-comprehensive-guide-to-guides-reviews-h-31-9/">navigating the web a comprehensive guide to guides reviews h</a> 
 <a href="https://lapzoocom.it.com/navigating-the-web-a-comprehensive-guide-to-tech-content-and-31-8/">navigating the web a comprehensive guide to tech content and</a> 
 <a href="https://lapzoocom.it.com/navigating-the-web-a-curated-guide-to-guides-reviews-and-how-31-9/">navigating the web a curated guide to guides reviews and how</a> 
-<a href="https://lapzoocom.it.com/navigating-the-web-a-curated-guide-to-useful-online-resource-31-9-2/">navigating the web a curated guide to useful online resource</a> 
-<a href="https://lapzoocom.it.com/navigating-the-web-a-curated-guide-to-useful-online-resource-31-9/">navigating the web a curated guide to useful online resource</a> 
-<a href="https://lapzoocom.it.com/navigating-the-web-avoiding-misinformation-and-mastering-con-31-8/">navigating the web avoiding misinformation and mastering con</a> 

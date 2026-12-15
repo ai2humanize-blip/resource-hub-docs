@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-fact-check-something-in-five-minutes-explained-simply.html">how to fact check something in five minutes explained simply</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-fact-check-something-in-five-minutes-the-basics.html">how to fact check something in five minutes the basics</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide.html">how to find balanced coverage of a topic a practical guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-find-balanced-coverage-of-a-topic-explained-simply.html">how to find balanced coverage of a topic explained simply</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-find-balanced-coverage-of-a-topic-the-basics.html">how to find balanced coverage of a topic the basics</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-find-balanced-coverage-of-a-topic.html">how to find balanced coverage of a topic</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/075819.html">075819</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075901.html">075901</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075943.html">075943</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/080027.html">080027</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/080157.html">080157</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/080237.html">080237</a> 
