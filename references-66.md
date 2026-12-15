@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://metromsk.se.net/a-closer-look-at-understanding-digital-literacy-2/">a closer look at understanding digital literacy 2</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-what-makes-an-explainer-article-genuinely-u-2/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 
+<a href="https://metromsk.se.net/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://metromsk.se.net/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
+<a href="https://metromsk.se.net/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
+<a href="https://metromsk.se.net/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://metromsk.se.net/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://metromsk.se.net/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://metromsk.se.net/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
 <a href="https://metromsk.se.net/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
 <a href="https://metromsk.se.net/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
@@ -440,6 +452,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-50-resources-worth-bookmarking-110-5-9/">guides reviews how tos 50 resources worth bookmarking 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-50-resources-worth-bookmarking-110-5/">guides reviews how tos 50 resources worth bookmarking 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-blueflame-publishing-roundup-110-5/">guides reviews how tos a blueflame publishing roundup 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-guide-to-better-choices-110-5-2/">guides reviews how tos a practical guide to better choices 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-guide-to-better-choices-110-5/">guides reviews how tos a practical guide to better choices 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-janibd-roundup-110-5/">guides reviews how tos a practical janibd roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-learning-roundup-110-5/">guides reviews how tos a practical learning roundup 110 5</a> 
@@ -486,6 +499,7 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-shopping-decisions-110-5/">guides reviews how tos for smarter baby shopping decisions 1</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-ai-choices-110-5/">guides reviews how tos for smarter everyday ai choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-2/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-3/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5/">guides reviews how tos for smarter everyday decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-real-world-decisions-110-5/">guides reviews how tos for smarter real world decisions 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-safer-online-choices-110-5/">guides reviews how tos for smarter safer online choices 110 </a> 
@@ -638,6 +652,7 @@
 <a href="https://modernwritingdesk.com/navigating-the-news-landscape-guides-reviews-and-how-tos-for-110-10/">navigating the news landscape guides reviews and how tos for</a> 
 <a href="https://modernwritingdesk.com/navigating-today-s-news-landscape-in-depth-analysis-and-expe/">navigating today s news landscape in depth analysis and expe</a> 
 <a href="https://modernwritingdesk.com/navigating-your-career-path-expert-guides-reviews-and-how-to-110-10/">navigating your career path expert guides reviews and how to</a> 
+<a href="https://modernwritingdesk.com/newzcryptos-guides-reviews-how-tos-a-practical-roundup-110-5-2/">newzcryptos guides reviews how tos a practical roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/newzcryptos-guides-reviews-how-tos-a-practical-roundup-110-5/">newzcryptos guides reviews how tos a practical roundup 110 5</a> 
 <a href="https://modernwritingdesk.com/oxpoll-cc-resource-3/">oxpoll cc resource 3</a> 
 <a href="https://modernwritingdesk.com/phone-speaker-guides-reviews-how-tos-for-ahmednagar-110-5/">phone speaker guides reviews how tos for ahmednagar 110 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
 <a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource-2/">a closer look at how to bookmark and revisit useful resource</a> 
 <a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-spot-low-quality-content-online-2/">a closer look at how to spot low quality content online 2</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-recognizing-credible-experts-online/">a closer look at recognizing credible experts online</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-the-basics-of-staying-safe-while-browsing-2/">a closer look at the basics of staying safe while browsing 2</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-the-basics-of-staying-safe-while-browsing/">a closer look at the basics of staying safe while browsing</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-the-value-of-slow-careful-reading-2/">a closer look at the value of slow careful reading 2</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
-<a href="https://moneynewsweb.co.in/a-guide-to-names-that-mean-moon-star-and-sun-a-practical-gui/">a guide to names that mean moon star and sun a practical gui</a> 
-<a href="https://moneynewsweb.co.in/a-navigating-online-casinos-without-swedish-spelpaus-a-compr/">a navigating online casinos without swedish spelpaus a compr</a> 

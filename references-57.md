@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-get-the-most-out-of-online-guides-and-why-it-matters.html">how to get the most out of online guides and why it matters</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-get-water-out-of-phone-speaker.html">how to get water out of phone speaker</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-learn-a-new-skill-online-in-2026.html">how to learn a new skill online in 2026</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-learn-new-skills-as-an-adult.html">how to learn new skills as an adult</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-leverage-new-tech-apps-for-a-more-productive-digital-.html">how to leverage new tech apps for a more productive digital</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-organize-the-information-you-find-online-a-practical-.html">how to organize the information you find online a practical</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/getting-how-to-spot-lowquality.html">getting how to spot lowquality</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/getting-making-sense-of-complex.html">getting making sense of complex</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/getting-why-context-matters-when.html">getting why context matters when</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/how-to-avoid-misinformation-and.html">how to avoid misinformation and</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/how-to-bookmark-and-revisit.html">how to bookmark and revisit</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/how-to-build-a-personal.html">how to build a personal</a> 

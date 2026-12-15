@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-avoid-misinformation-and.html">how to avoid misinformation and</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-bookmark-and-revisit.html">how to bookmark and revisit</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/how-to-build-a-personal.html">how to build a personal</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-compare-sources-on.html">how to compare sources on</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-factcheck-something-in.html">how to factcheck something in</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/what-to-know-about-what.html">what to know about what</a> 
 <a href="https://livejournal.micro.blog/2026/11/09/231333.html">231333</a> 
 <a href="https://livejournal.micro.blog/2026/11/09/231338.html">231338</a> 
-<a href="https://livejournal.micro.blog/2026/11/09/how-to-find-balanced-coverage.html">how to find balanced coverage</a> 
-<a href="https://livejournal.micro.blog/2026/11/09/how-to-get-cashiers-check.html">how to get cashiers check</a> 
-<a href="https://livejournal.micro.blog/2026/11/12/best-ai-tools-for-business.html">best ai tools for business</a> 

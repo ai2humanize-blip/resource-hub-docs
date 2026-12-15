@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-54.md) · [‹ prev](references-52.md)
 
+<a href="https://landscape-paintings.net/the-value-of-slow-careful-reading-a-quick-guide/">the value of slow careful reading a quick guide</a> 
+<a href="https://landscape-paintings.net/the-value-of-slow-careful-reading-and-why-it-matters-2/">the value of slow careful reading and why it matters 2</a> 
+<a href="https://landscape-paintings.net/the-value-of-slow-careful-reading-and-why-it-matters/">the value of slow careful reading and why it matters</a> 
 <a href="https://landscape-paintings.net/thedigitalweekly-overview-and-latest-updates/">thedigitalweekly overview and latest updates</a> 
 <a href="https://landscape-paintings.net/thefontworld-net-resource-2/">thefontworld net resource 2</a> 
 <a href="https://landscape-paintings.net/tlt-ng-resource-2/">tlt ng resource 2</a> 
@@ -799,6 +802,3 @@
 <a href="https://lapzoocom.it.com/navigating-the-web-tech-content-landscape-a-comprehensive-gu-31-8/">navigating the web tech content landscape a comprehensive gu</a> 
 <a href="https://lapzoocom.it.com/navigating-the-web-tech-content-landscape-a-comprehensive-ro-31-8/">navigating the web tech content landscape a comprehensive ro</a> 
 <a href="https://lapzoocom.it.com/navigating-the-web-tech-content-landscape-for-small-business-31-8/">navigating the web tech content landscape for small business</a> 
-<a href="https://lapzoocom.it.com/navigating-the-web-tech-content-landscape-for-success-31-8/">navigating the web tech content landscape for success 31 8</a> 
-<a href="https://lapzoocom.it.com/navigating-the-web-tech-content-landscape-from-cryptorubleco-31-8/">navigating the web tech content landscape from cryptorubleco</a> 
-<a href="https://lapzoocom.it.com/navigating-the-world-of-crypto-cards-custodial-vs-self-custo-31-8/">navigating the world of crypto cards custodial vs self custo</a> 
