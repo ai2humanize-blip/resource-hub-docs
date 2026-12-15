@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-compare-sources-on-the-same-story-a-practical-guide.html">how to compare sources on the same story a practical guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-compare-sources-on-the-same-story-a-quick-guide.html">how to compare sources on the same story a quick guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-compare-sources-on-the-same-story-and-why-it-matters.html">how to compare sources on the same story and why it matters</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-compare-sources-on-the-same-story-explained-simply.html">how to compare sources on the same story explained simply</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-evaluate-online-reviews-and-recommendations-a-practic.html">how to evaluate online reviews and recommendations a practic</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i.html">how to evaluate online reviews and recommendations and why i</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/074908.html">074908</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074950.html">074950</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075034.html">075034</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/075321.html">075321</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/075404.html">075404</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/075444.html">075444</a> 

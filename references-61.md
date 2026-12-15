@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-find-balanced-coverage-of-a-topic-a-quick-guide/">how to find balanced coverage of a topic a quick guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-plan-an-adult-birthday-party/">how to plan an adult birthday party</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-earnings-report-10-minutes/">how to read earnings report 10 minutes</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 

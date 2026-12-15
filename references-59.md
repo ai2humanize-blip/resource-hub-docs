@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-60.md) · [‹ prev](references-58.md)
 
+<a href="https://livejournal.micro.blog/2026/11/08/042611.html">042611</a> 
+<a href="https://livejournal.micro.blog/2026/11/08/051304.html">051304</a> 
+<a href="https://livejournal.micro.blog/2026/11/08/051353.html">051353</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/051427.html">051427</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/052a06.html">052a06</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/a-closer-look-at-understanding.html">a closer look at understanding</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/mastering-personal-finance-for-business-growth-a-marketing-p/">mastering personal finance for business growth a marketing p</a> 
 <a href="https://llmseoservices.org/mastering-personal-finance-marketing-and-business-growth-a-s-32-9/">mastering personal finance marketing and business growth a s</a> 
 <a href="https://llmseoservices.org/mastering-personal-finance-strategies-for-business-growth-an/">mastering personal finance strategies for business growth an</a> 
-<a href="https://llmseoservices.org/mastering-the-art-of-business-personal-finance-and-marketing-32-9/">mastering the art of business personal finance and marketing</a> 
-<a href="https://llmseoservices.org/mastering-the-art-of-effective-goal-setting-for-personal-and/">mastering the art of effective goal setting for personal and</a> 
-<a href="https://llmseoservices.org/mastering-the-art-of-link-building-a-practical-guide-for-beg-32-10/">mastering the art of link building a practical guide for beg</a> 
