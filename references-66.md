@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://mellow-cupcake-4cd56a.netlify.app/fear-greed.html">fear greed</a> 
+<a href="https://merry-kelpie-35d38d.netlify.app/how-to-safely-follow-an-app-that-s-still-in-development.html">how to safely follow an app that s still in development</a> 
+<a href="https://merry-macaron-1db4dc.netlify.app/how-much-custom-ai-art-cost.html">how much custom ai art cost</a> 
+<a href="https://merry-pie-a5f6b5.netlify.app/the-difference-between-skimming-and-deep-reading-online-a-qu.html">the difference between skimming and deep reading online a qu</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-how-to-pick-a-middle-name-that-fits/">a closer look at how to pick a middle name that fits</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-the-basics-of-staying-safe-while-browsing/">a closer look at the basics of staying safe while browsing</a> 
+<a href="https://metromsk.se.net/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
 <a href="https://metromsk.se.net/a-closer-look-at-understanding-digital-literacy-2/">a closer look at understanding digital literacy 2</a> 
 <a href="https://metromsk.se.net/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://metromsk.se.net/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
@@ -497,15 +509,18 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-satta-single-jodi-and-patti-110-5/">guides reviews how tos for satta single jodi and patti 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-name-choices-110-5/">guides reviews how tos for smarter baby name choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-baby-shopping-decisions-110-5/">guides reviews how tos for smarter baby shopping decisions 1</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-crypto-decisions-110-5/">guides reviews how tos for smarter crypto decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-ai-choices-110-5/">guides reviews how tos for smarter everyday ai choices 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-2/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5-3/">guides reviews how tos for smarter everyday decisions 110 5 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-everyday-decisions-110-5/">guides reviews how tos for smarter everyday decisions 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-market-decisions-110-5/">guides reviews how tos for smarter market decisions 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-real-world-decisions-110-5/">guides reviews how tos for smarter real world decisions 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-smarter-safer-online-choices-110-5/">guides reviews how tos for smarter safer online choices 110 </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-streaming-premieres-and-releases-110-5/">guides reviews how tos for streaming premieres and releases </a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-for-zakat-and-doua-al-qounout-110-5/">guides reviews how tos for zakat and doua al qounout 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-make-smarter-technology-choices-110-5/">guides reviews how tos make smarter technology choices 110 5</a> 
+<a href="https://modernwritingdesk.com/guides-reviews-how-tos-netflix-news-worth-knowing-110-5/">guides reviews how tos netflix news worth knowing 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-practical-answers-for-curious-readers-110-5/">guides reviews how tos practical answers for curious readers</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-resources-worth-bookmarking-110-5/">guides reviews how tos resources worth bookmarking 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-seo-and-ai-art-insights-110-5/">guides reviews how tos seo and ai art insights 110 5</a> 
@@ -787,18 +802,3 @@
 <a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-a-practical-guide/">why context matters when reading online a practical guide</a> 
 <a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
 <a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-explained-simply-2/">why context matters when reading online explained simply 2</a> 
-<a href="https://modernwritingdesk.com/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
-<a href="https://modernwritingdesk.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
-<a href="https://modernwritingdesk.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
-<a href="https://modernwritingdesk.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://modernwritingdesk.com/why-primary-sources-matter-and-how-to-find-them/">why primary sources matter and how to find them</a> 
-<a href="https://modernwritingdesk.com/why-professional-certifications-still-matter-for-career-grow/">why professional certifications still matter for career grow</a> 
-<a href="https://modernwritingdesk.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
-<a href="https://modernwritingdesk.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
-<a href="https://moneynewsweb.co.in/a-beginner-s-guide-to-bitcoin-gambling-essential-digital-too-21-2/">a beginner s guide to bitcoin gambling essential digital too</a> 
-<a href="https://moneynewsweb.co.in/a-beginner-s-guide-to-navigating-the-world-of-bitcoin-essent-21-2/">a beginner s guide to navigating the world of bitcoin essent</a> 
-<a href="https://moneynewsweb.co.in/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
-<a href="https://moneynewsweb.co.in/a-beginner-s-guide-to-understanding-and-starting-with-crypto-21-1/">a beginner s guide to understanding and starting with crypto</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource-2/">a closer look at how to bookmark and revisit useful resource</a> 
-<a href="https://moneynewsweb.co.in/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 

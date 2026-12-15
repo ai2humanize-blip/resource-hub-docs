@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-how-to-spot-lowquality.html">getting how to spot lowquality</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-making-sense-of-complex.html">getting making sense of complex</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/getting-why-context-matters-when.html">getting why context matters when</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-avoid-misinformation-and.html">how to avoid misinformation and</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-bookmark-and-revisit.html">how to bookmark and revisit</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/how-to-build-a-personal.html">how to build a personal</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/sea-breeze-seafood.html">sea breeze seafood</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/shopwowwee.html">shopwowwee</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/tutuapp-guide.html">tutuapp guide</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/what-to-know-about-what.html">what to know about what</a> 
-<a href="https://livejournal.micro.blog/2026/11/09/231333.html">231333</a> 
-<a href="https://livejournal.micro.blog/2026/11/09/231338.html">231338</a> 
