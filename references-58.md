@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/075609.html">075609</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/075651.html">075651</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/075736.html">075736</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075819.html">075819</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075901.html">075901</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/075943.html">075943</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/042611.html">042611</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/051304.html">051304</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/051353.html">051353</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/051427.html">051427</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/052a06.html">052a06</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/a-closer-look-at-understanding.html">a closer look at understanding</a> 
