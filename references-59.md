@@ -2,6 +2,17 @@
 
 [index](README.md) · [next ›](references-60.md) · [‹ prev](references-58.md)
 
+<a href="https://livejournal.micro.blog/2026/10/22/getting-the-difference-between-skimming.html">getting the difference between skimming</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/getting-why-primary-sources-matter.html">getting why primary sources matter</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-avoid-misinformation-and.html">how to avoid misinformation and</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-bookmark-and-revisit.html">how to bookmark and revisit</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-build-a-personal.html">how to build a personal</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-compare-sources-on.html">how to compare sources on</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-evaluate-online-reviews.html">how to evaluate online reviews</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-find-reliable-howto.html">how to find reliable howto</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-get-the-most.html">how to get the most</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-read-the-news.html">how to read the news</a> 
+<a href="https://livejournal.micro.blog/2026/10/22/how-to-tell-explainer-journalism.html">how to tell explainer journalism</a> 
 <a href="https://livejournal.micro.blog/2026/10/22/how-to-use-the-web.html">how to use the web</a> 
 <a href="https://livejournal.micro.blog/2026/10/22/simple-habits-of-a-smart.html">simple habits of a smart</a> 
 <a href="https://livejournal.micro.blog/2026/10/22/the-basics-of-staying-safe.html">the basics of staying safe</a> 
@@ -791,14 +802,3 @@
 <a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-56/">mastering marketing seo growth strategies for success 32 9 5</a> 
 <a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-57/">mastering marketing seo growth strategies for success 32 9 5</a> 
 <a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-58/">mastering marketing seo growth strategies for success 32 9 5</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-59/">mastering marketing seo growth strategies for success 32 9 5</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-6/">mastering marketing seo growth strategies for success 32 9 6</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-60/">mastering marketing seo growth strategies for success 32 9 6</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-61/">mastering marketing seo growth strategies for success 32 9 6</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-62/">mastering marketing seo growth strategies for success 32 9 6</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-7/">mastering marketing seo growth strategies for success 32 9 7</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-8/">mastering marketing seo growth strategies for success 32 9 8</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9-9/">mastering marketing seo growth strategies for success 32 9 9</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-32-9/">mastering marketing seo growth strategies for success 32 9</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-in-202-32-9-2/">mastering marketing seo growth strategies for success in 202</a> 
-<a href="https://llmseoservices.org/mastering-marketing-seo-growth-strategies-for-success-in-202-32-9-3/">mastering marketing seo growth strategies for success in 202</a> 

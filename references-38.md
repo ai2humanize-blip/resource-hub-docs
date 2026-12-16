@@ -600,6 +600,7 @@
 <a href="https://forotesis.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://forotesis.com/building-a-healthy-daily-reading-habit-the-basics/">building a healthy daily reading habit the basics</a> 
 <a href="https://forotesis.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://forotesis.com/business-finance-productivity-5-resources-worth-bookmarking-96-1/">business finance productivity 5 resources worth bookmarking </a> 
 <a href="https://forotesis.com/business-finance-productivity-50-resources-worth-bookmarking-96-1-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://forotesis.com/business-finance-productivity-50-resources-worth-bookmarking-96-1/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://forotesis.com/business-finance-productivity-50-resources-worth-bookmarking-96-6/">business finance productivity 50 resources worth bookmarking</a> 
@@ -801,4 +802,3 @@
 <a href="https://forotesis.com/discover-the-art-of-mindful-eating-transform-your-relationsh/">discover the art of mindful eating transform your relationsh</a> 
 <a href="https://forotesis.com/discover-the-best-browser-games-digital-tools-for-endless-en-96-2/">discover the best browser games digital tools for endless en</a> 
 <a href="https://forotesis.com/discover-the-best-digital-tools-online-resources-for-success-96-2/">discover the best digital tools online resources for success</a> 
-<a href="https://forotesis.com/discover-the-best-digital-tools-online-resources-for-your-ne-96-7/">discover the best digital tools online resources for your ne</a> 
