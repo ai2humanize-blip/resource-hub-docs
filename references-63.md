@@ -623,8 +623,11 @@
 <a href="https://madeleine-dore.com/digital-literacy-read-smarter-for-business-productivity-107-5/">digital literacy read smarter for business productivity 107 </a> 
 <a href="https://madeleine-dore.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-crypto-and-web3-roundup-107-1/">digital tools online resources a crypto and web3 roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-6/">digital tools online resources a smarter research guide 107 </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-and-impact-roundup-107-1/">digital tools online resources crypto and impact roundup 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-culture-crypto-finance-107-1/">digital tools online resources culture crypto finance 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-media-literacy-field-guide-107-4/">marketing seo growth a media literacy field guide 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-2026-resource-roundup-107-9/">marketing seo growth a practical 2026 resource roundup 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-actionable-voozon-guide-107-4/">marketing seo growth a practical actionable voozon guide 107</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-digital-literacy-roundup-107-4/">marketing seo growth a practical digital literacy roundup 10</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-digital-reading-roundup-107-4/">marketing seo growth a practical digital reading roundup 107</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-practical-domain-roundup-107-4/">marketing seo growth a practical domain roundup 107 4</a> 
