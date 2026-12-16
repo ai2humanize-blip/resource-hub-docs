@@ -2,6 +2,14 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/09/04/073917.html">073917</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/073959.html">073959</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074041.html">074041</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074245.html">074245</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074325.html">074325</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074411.html">074411</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074454.html">074454</a> 
+<a href="https://livejournal.micro.blog/2026/09/04/074536.html">074536</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074617.html">074617</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074742.html">074742</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074824.html">074824</a> 
@@ -794,11 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/11/08/013802.html">013802</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/031704.html">031704</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/032452.html">032452</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/032555.html">032555</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/034534.html">034534</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/034605.html">034605</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/035554.html">035554</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/035610.html">035610</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/035648.html">035648</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/040803.html">040803</a> 
-<a href="https://livejournal.micro.blog/2026/11/08/040845.html">040845</a> 

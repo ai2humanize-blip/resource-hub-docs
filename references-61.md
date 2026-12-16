@@ -2,6 +2,14 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/flight-deal-hunting-timing-tools-and-traps-to-avoid/">flight deal hunting timing tools and traps to avoid</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/font-pairing-resources-worth-bookmarking/">font pairing resources worth bookmarking</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/getting-recognizing-credible-experts-online-right/">getting recognizing credible experts online right</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-blockchain-actually-works-in-plain-terms/">how blockchain actually works in plain terms</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
@@ -794,11 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-balanced-coverage-of-a-topic-a-quick-guide/">how to find balanced coverage of a topic a quick guide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-balanced-coverage-of-a-topic-and-why-it-matters/">how to find balanced coverage of a topic and why it matters</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-clear-no-nonsense-how-to-articles-online/">how to find clear no nonsense how to articles online</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-reliable-how-to-guides-and-why-it-matters/">how to find reliable how to guides and why it matters</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-reliable-how-to-guides-the-basics/">how to find reliable how to guides the basics</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides-a-practical-guide/">how to get the most out of online guides a practical guide</a> 

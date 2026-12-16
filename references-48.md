@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-49.md) · [‹ prev](references-47.md)
 
+<a href="https://host.io/bitadvent.com">bitadvent.com</a> 
+<a href="https://host.io/bitcoincasinosnews.com">bitcoincasinosnews.com</a> 
 <a href="https://host.io/bitcoindigital.info">bitcoindigital.info</a> 
 <a href="https://host.io/bitcoinlogical.com">bitcoinlogical.com</a> 
 <a href="https://host.io/bitcoinprime.info">bitcoinprime.info</a> 
@@ -60,6 +62,8 @@
 <a href="https://host.io/hypepresss.com">hypepresss.com</a> 
 <a href="https://host.io/idiominsider.net">idiominsider.net</a> 
 <a href="https://host.io/illicitlabel.com">illicitlabel.com</a> 
+<a href="https://host.io/inewshuman.com">inewshuman.com</a> 
+<a href="https://host.io/itechleez.com">itechleez.com</a> 
 <a href="https://host.io/ivanaturf.cc">ivanaturf.cc</a> 
 <a href="https://host.io/janibd.com">janibd.com</a> 
 <a href="https://host.io/kexartcom.in">kexartcom.in</a> 
@@ -67,6 +71,7 @@
 <a href="https://host.io/litigationlawyer.in">litigationlawyer.in</a> 
 <a href="https://host.io/marketcapitalize.com">marketcapitalize.com</a> 
 <a href="https://host.io/micannamarketing.com">micannamarketing.com</a> 
+<a href="https://host.io/mixtvnowcom.org">mixtvnowcom.org</a> 
 <a href="https://host.io/mycoinpartner.com">mycoinpartner.com</a> 
 <a href="https://host.io/newsgiga.co">newsgiga.co</a> 
 <a href="https://host.io/newsrealtors.xyz">newsrealtors.xyz</a> 
@@ -797,8 +802,3 @@
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-crypto-investing-102-1/">digital tools online resources for smarter crypto investing </a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-crypto-research-102-6-2/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-crypto-research-102-6/">digital tools online resources for smarter crypto research 1</a> 
-<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-decisions-102-1/">digital tools online resources for smarter decisions 102 1</a> 
-<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-everyday-reading-102-1/">digital tools online resources for smarter everyday reading </a> 
-<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-football-analysis-102-1/">digital tools online resources for smarter football analysis</a> 
-<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-job-searches-102-1/">digital tools online resources for smarter job searches 102 </a> 
-<a href="https://insurance-thai.com/digital-tools-online-resources-for-smarter-online-choices-102-1/">digital tools online resources for smarter online choices 10</a> 
