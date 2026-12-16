@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-59.md) · [‹ prev](references-57.md)
 
+<a href="https://livejournal.micro.blog/2026/08/14/understanding-the-impact-of-ai.html">understanding the impact of ai</a> 
+<a href="https://livejournal.micro.blog/2026/08/14/understanding-todays-media-landscape-news.html">understanding todays media landscape news</a> 
+<a href="https://livejournal.micro.blog/2026/08/14/understanding-todays-news-key-trends.html">understanding todays news key trends</a> 
 <a href="https://livejournal.micro.blog/2026/08/14/unlocking-the-secrets-of-effective.html">unlocking the secrets of effective</a> 
 <a href="https://livejournal.micro.blog/2026/08/14/unlocking-the-secrets-of-successful.html">unlocking the secrets of successful</a> 
 <a href="https://livejournal.micro.blog/2026/08/21/pronostics-turf-gratuits-ce-quils.html">pronostics turf gratuits ce quils</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/10/22/getting-how-to-compare-sources.html">getting how to compare sources</a> 
 <a href="https://livejournal.micro.blog/2026/10/22/getting-how-to-find-reliable.html">getting how to find reliable</a> 
 <a href="https://livejournal.micro.blog/2026/10/22/getting-how-to-get-the.html">getting how to get the</a> 
-<a href="https://livejournal.micro.blog/2026/10/22/getting-how-to-spot-lowquality.html">getting how to spot lowquality</a> 
-<a href="https://livejournal.micro.blog/2026/10/22/getting-how-to-use-the.html">getting how to use the</a> 
-<a href="https://livejournal.micro.blog/2026/10/22/getting-recognizing-credible-experts-online.html">getting recognizing credible experts online</a> 

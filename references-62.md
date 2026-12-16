@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-recognizing-credible-experts-online-a-quick-guide.ai2hmnz-rhub.workers.dev/">ls-recognizing-credible-experts-online-a-quick-guide.ai2hmnz-rhub.workers.dev</a> 
 <a href="https://ls-recognizing-credible-experts-online-t-mtmo08bd.wasmer.app/">ls-recognizing-credible-experts-online-t-mtmo08bd.wasmer.app</a> 
 <a href="https://ls-recognizing-credible-experts-online-the-bas-mv-imncw2y54a-uc.a.run.app">ls-recognizing-credible-experts-online-the-bas-mv-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-recognizing-credible-experts-online.ai2hmnz-rhub.workers.dev/">ls-recognizing-credible-experts-online.ai2hmnz-rhub.workers.dev</a> 
-<a href="https://ls-renting-vs-buying-questions-that-matter-muz3il-imncw2y54a-uc.a.run.app">ls-renting-vs-buying-questions-that-matter-muz3il-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-rep-rer-un-cheval-bien-plac-analyser-une-course-san.ai2hmnz-rhub.workers.dev/">ls-rep-rer-un-cheval-bien-plac-analyser-une-course-san.ai2hmnz-rhub.workers.dev</a> 
