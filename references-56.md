@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-bookmark-and-revisit-useful-resources.html">how to bookmark and revisit useful resources</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-build-a-personal-reading-list-explained-simply.html">how to build a personal reading list explained simply</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-choose-a-virtual-seo-expert-in-2026.html">how to choose a virtual seo expert in 2026</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-compare-sources-on-the-same-story-a-quick-guide.html">how to compare sources on the same story a quick guide</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-compare-sources-on-the-same-story-the-basics.html">how to compare sources on the same story the basics</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-bookmark-and-revisit-useful-resources.html">how to bookmark and revisit useful resources</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-practical-guide.html">how to build a personal reading list a practical guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-explained-simply.html">how to build a personal reading list explained simply</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-buy-your-first-crypto-safely.html">how to buy your first crypto safely</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-choose-a-virtual-seo-expert-in-2026.html">how to choose a virtual seo expert in 2026</a> 

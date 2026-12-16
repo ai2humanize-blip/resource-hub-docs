@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides-a-quick-guide/">how to get the most out of online guides a quick guide</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides/">how to get the most out of online guides</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-migrate-to-shopify-without-losing-seo/">how to migrate to shopify without losing seo</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-plan-an-adult-birthday-party/">how to plan an adult birthday party</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-earnings-report-10-minutes/">how to read earnings report 10 minutes</a> 

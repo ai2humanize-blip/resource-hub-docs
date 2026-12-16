@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-63.md) · [‹ prev](references-61.md)
 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-plan-an-adult-birthday-party/">how to plan an adult birthday party</a> 
+<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-earnings-report-10-minutes/">how to read earnings report 10 minutes</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-sea-breeze-seafood-mw73fx2x-imncw2y54a-uc.a.run.app">ls-sea-breeze-seafood-mw73fx2x-imncw2y54a-uc.a.run.app</a> 
 <a href="https://ls-see-the-light-shine-mwck07h5.wasmer.app/">ls-see-the-light-shine-mwck07h5.wasmer.app</a> 
 <a href="https://ls-see-the-light-shine-mwck1hqo.wasmer.app/">ls-see-the-light-shine-mwck1hqo.wasmer.app</a> 
-<a href="https://ls-see-the-light-shine-mwck1mdc-imncw2y54a-uc.a.run.app">ls-see-the-light-shine-mwck1mdc-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-see-the-light-shine-mwck2zkt-imncw2y54a-uc.a.run.app">ls-see-the-light-shine-mwck2zkt-imncw2y54a-uc.a.run.app</a> 
-<a href="https://ls-see-why-blck-tokens-fantastic-investm-muz2kxe2.wasmer.app/">ls-see-why-blck-tokens-fantastic-investm-muz2kxe2.wasmer.app</a> 
