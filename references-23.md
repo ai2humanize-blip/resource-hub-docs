@@ -2,6 +2,17 @@
 
 [index](README.md) · [next ›](references-24.md) · [‹ prev](references-22.md)
 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-modern-26-3/">exploring the intersection of web tech and content in modern</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-sports-26-3/">exploring the intersection of web tech and content in sports</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-ai-26-3/">exploring the intersection of web tech and content in the ai</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-bi-26-3/">exploring the intersection of web tech and content in the bi</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-cr-26-3-2/">exploring the intersection of web tech and content in the cr</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-cr-26-3-3/">exploring the intersection of web tech and content in the cr</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-cr-26-3-4/">exploring the intersection of web tech and content in the cr</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-cr-26-3-5/">exploring the intersection of web tech and content in the cr</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-cr-26-3/">exploring the intersection of web tech and content in the cr</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-di-26-3-2/">exploring the intersection of web tech and content in the di</a> 
+<a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-di-26-3-3/">exploring the intersection of web tech and content in the di</a> 
 <a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-di-26-3-4/">exploring the intersection of web tech and content in the di</a> 
 <a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-the-di-26-3/">exploring the intersection of web tech and content in the di</a> 
 <a href="https://cyberkannadig.it.com/exploring-the-intersection-of-web-tech-and-content-in-today-26-3-2/">exploring the intersection of web tech and content in today </a> 
@@ -626,6 +637,7 @@
 <a href="https://cyberkannadig.it.com/web-tech-content-45-resources-worth-bookmarking-26-18/">web tech content 45 resources worth bookmarking 26 18</a> 
 <a href="https://cyberkannadig.it.com/web-tech-content-48-resources-worth-bookmarking-26-3-2/">web tech content 48 resources worth bookmarking 26 3 2</a> 
 <a href="https://cyberkannadig.it.com/web-tech-content-48-resources-worth-bookmarking-26-3/">web tech content 48 resources worth bookmarking 26 3</a> 
+<a href="https://cyberkannadig.it.com/web-tech-content-5-resources-worth-bookmarking-26-3/">web tech content 5 resources worth bookmarking 26 3</a> 
 <a href="https://cyberkannadig.it.com/web-tech-content-50-resources-worth-bookmarking-26-3-10/">web tech content 50 resources worth bookmarking 26 3 10</a> 
 <a href="https://cyberkannadig.it.com/web-tech-content-50-resources-worth-bookmarking-26-3-11/">web tech content 50 resources worth bookmarking 26 3 11</a> 
 <a href="https://cyberkannadig.it.com/web-tech-content-50-resources-worth-bookmarking-26-3-12/">web tech content 50 resources worth bookmarking 26 3 12</a> 
@@ -790,15 +802,3 @@
 <a href="https://cybinxo.com/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
 <a href="https://cybinxo.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find/">a closer look at why primary sources matter and how to find</a> 
 <a href="https://cybinxo.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://cybinxo.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://cybinxo.com/a-practical-guide-to-booking-budget-travel-that-saves-real-m/">a practical guide to booking budget travel that saves real m</a> 
-<a href="https://cybinxo.com/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://cybinxo.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://cybinxo.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://cybinxo.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://cybinxo.com/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
-<a href="https://cybinxo.com/a-simple-framework-for-researching-any-topic-online-and-why-it-matters/">a simple framework for researching any topic online and why </a> 
-<a href="https://cybinxo.com/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
-<a href="https://cybinxo.com/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
-<a href="https://cybinxo.com/air-quality-in-kolkata-winter-pollution-and-health-context/">air quality in kolkata winter pollution and health context</a> 
-<a href="https://cybinxo.com/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 

@@ -2,6 +2,16 @@
 
 [index](README.md) · [next ›](references-22.md) · [‹ prev](references-20.md)
 
+<a href="https://crediblenews24.com/daily-results-today-the-best-guides-reviews-how-tos-86-4/">daily results today the best guides reviews how tos 86 4</a> 
+<a href="https://crediblenews24.com/decoding-the-latest-global-news-trends-expert-analysis-and-i/">decoding the latest global news trends expert analysis and i</a> 
+<a href="https://crediblenews24.com/decoding-today-s-news-landscape-in-depth-analysis-and-expert/">decoding today s news landscape in depth analysis and expert</a> 
+<a href="https://crediblenews24.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic-86-6/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
+<a href="https://crediblenews24.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-2-2/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-2/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-7-2/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-7-3/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-7-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://crediblenews24.com/digital-tools-online-resources-50-resources-worth-bookmarkin-86-7/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://crediblenews24.com/digital-tools-online-resources-a-crypto-research-roundup-86-7/">digital tools online resources a crypto research roundup 86 </a> 
 <a href="https://crediblenews24.com/digital-tools-online-resources-a-smarter-crypto-news-guide-86-7/">digital tools online resources a smarter crypto news guide 8</a> 
@@ -740,6 +750,7 @@
 <a href="https://crediblenews24.com/unpacking-today-s-top-news-in-depth-analysis-and-expert-insi-86-8/">unpacking today s top news in depth analysis and expert insi</a> 
 <a href="https://crediblenews24.com/unpacking-today-s-top-news-in-depth-analysis-and-expert-insi/">unpacking today s top news in depth analysis and expert insi</a> 
 <a href="https://crediblenews24.com/vaeyc/">vaeyc</a> 
+<a href="https://crediblenews24.com/web-tech-content-5-resources-worth-bookmarking-86-3/">web tech content 5 resources worth bookmarking 86 3</a> 
 <a href="https://crediblenews24.com/web-tech-content-a-practical-roundup-for-modern-readers-86-8/">web tech content a practical roundup for modern readers 86 8</a> 
 <a href="https://crediblenews24.com/web-tech-content-a-practical-roundup-of-digital-essentials-86-3/">web tech content a practical roundup of digital essentials 8</a> 
 <a href="https://crediblenews24.com/web-tech-content-bitcoin-and-institutional-filing-trends-86-8/">web tech content bitcoin and institutional filing trends 86 </a> 
@@ -791,14 +802,3 @@
 <a href="https://crediblenews24.com/why-primary-sources-matter-and-how-to-find-them-the-basics-2/">why primary sources matter and how to find them the basics 2</a> 
 <a href="https://crediblenews24.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
 <a href="https://crediblenews24.com/why-you-have-gnats-indoors-and-how-to-identify-the-source/">why you have gnats indoors and how to identify the source</a> 
-<a href="https://croginalcats.xyz/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
-<a href="https://croginalcats.xyz/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
-<a href="https://croginalcats.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://croginalcats.xyz/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://croginalcats.xyz/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://croginalcats.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://croginalcats.xyz/a-readers-guide-to-advertising-and-editorial-standards/">a readers guide to advertising and editorial standards</a> 
-<a href="https://croginalcats.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://croginalcats.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://croginalcats.xyz/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
-<a href="https://croginalcats.xyz/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 

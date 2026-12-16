@@ -2,6 +2,23 @@
 
 [index](README.md) · [next ›](references-34.md) · [‹ prev](references-32.md)
 
+<a href="https://esm.sh/ls-why-primary-sources-matter-and-how-to-find-them-mtmmfeze@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-primary-sources-matter-and-how-to-find-them-mvjbsn90@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-primary-sources-matter-and-how-to-find-them-the-basics-mtmo15ox@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-primary-sources-matter-and-how-to-find-them-the-basics-mvivqz66@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-schools-need-an-ai-based-learning-management-muz01sg4@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-washington-not-charts-is-driving-crypto-muyh7spp@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-washington-not-charts-is-driving-crypto-muyh88tn@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-washington-not-charts-is-driving-crypto-muyh8iqa@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-washington-not-charts-is-driving-crypto-muyh9usd@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-why-washington-not-charts-is-driving-crypto-muyh9yxp@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-wiki-finance-expo-cyprus-europes-premier-fintech-event-muysahja@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-wiki-finance-expo-cyprus-europes-premier-fintech-event-muysb6np@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-wiki-finance-expo-cyprus-europes-premier-fintech-event-muysbeu2@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-wiki-finance-expo-cyprus-europes-premier-fintech-event-muysblf6@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-wiki-finance-expo-cyprus-europes-premier-fintech-event-muysc52k@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-write-for-us-muydq9w3@1.0.0/index.html">index</a> 
+<a href="https://esm.sh/ls-write-for-us-muydqiqa@1.0.0/index.html">index</a> 
 <a href="https://esm.sh/ls-write-for-us-muydqlh8@1.0.0/index.html">index</a> 
 <a href="https://esm.sh/ls-write-for-us-muydquzk@1.0.0/index.html">index</a> 
 <a href="https://esm.sh/ls-write-for-us-muydrlk2@1.0.0/index.html">index</a> 
@@ -61,6 +78,7 @@
 <a href="https://ezoterizm.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://ezoterizm.com/building-a-healthy-daily-reading-habit/">building a healthy daily reading habit</a> 
 <a href="https://ezoterizm.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://ezoterizm.com/business-finance-productivity-5-resources-worth-bookmarking-93-9/">business finance productivity 5 resources worth bookmarking </a> 
 <a href="https://ezoterizm.com/business-finance-productivity-a-practical-ai-playbook-93-9/">business finance productivity a practical ai playbook 93 9</a> 
 <a href="https://ezoterizm.com/business-finance-productivity-a-practical-roundup-93-4/">business finance productivity a practical roundup 93 4</a> 
 <a href="https://ezoterizm.com/business-finance-productivity-a-practical-roundup-93-9/">business finance productivity a practical roundup 93 9</a> 
@@ -784,21 +802,3 @@
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-6/">web tech content 50 resources worth bookmarking 93 1 6</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-7/">web tech content 50 resources worth bookmarking 93 1 7</a> 
 <a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-8/">web tech content 50 resources worth bookmarking 93 1 8</a> 
-<a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1-9/">web tech content 50 resources worth bookmarking 93 1 9</a> 
-<a href="https://ezoterizm.com/web-tech-content-50-resources-worth-bookmarking-93-1/">web tech content 50 resources worth bookmarking 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1-2/">web tech content a practical guide to better online reading </a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1-3/">web tech content a practical guide to better online reading </a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-reading-93-1/">web tech content a practical guide to better online reading </a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-online-research-93-1/">web tech content a practical guide to better online research</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-research-93-1/">web tech content a practical guide to better research 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-better-visibility-93-1/">web tech content a practical guide to better visibility 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-city-air-quality-93-1/">web tech content a practical guide to city air quality 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-digital-life-93-6/">web tech content a practical guide to digital life 93 6</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-essential-topics-93-1/">web tech content a practical guide to essential topics 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-media-literacy-93-1/">web tech content a practical guide to media literacy 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-online-reading-93-1/">web tech content a practical guide to online reading 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-privacy-and-learning-93-1/">web tech content a practical guide to privacy and learning 9</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-better-93-1/">web tech content a practical guide to reading better 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-online-93-1/">web tech content a practical guide to reading online 93 1</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-smarter-93-1-2/">web tech content a practical guide to reading smarter 93 1 2</a> 
-<a href="https://ezoterizm.com/web-tech-content-a-practical-guide-to-reading-smarter-93-1/">web tech content a practical guide to reading smarter 93 1</a> 

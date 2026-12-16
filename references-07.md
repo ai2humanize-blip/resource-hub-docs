@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-08.md) · [‹ prev](references-06.md)
 
+<a href="https://algiamedical.com/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
+<a href="https://algiamedical.com/the-future-of-ai-in-news-reporting-current-trends-and-expert/">the future of ai in news reporting current trends and expert</a> 
+<a href="https://algiamedical.com/the-future-of-app-development-how-ai-and-ar-are-transforming/">the future of app development how ai and ar are transforming</a> 
 <a href="https://algiamedical.com/the-future-of-communication-how-apps-are-transforming-digita/">the future of communication how apps are transforming digita</a> 
 <a href="https://algiamedical.com/the-rise-of-ai-powered-apps-transforming-the-digital-landsca/">the rise of ai powered apps transforming the digital landsca</a> 
 <a href="https://algiamedical.com/the-rise-of-digital-minimalism-how-to-declutter-your-digital/">the rise of digital minimalism how to declutter your digital</a> 
@@ -240,6 +243,7 @@
 <a href="https://app.zentrack.net/business-finance-productivity-45-resources-worth-bookmarking-25-17/">business finance productivity 45 resources worth bookmarking</a> 
 <a href="https://app.zentrack.net/business-finance-productivity-48-resources-worth-bookmarking-25-2/">business finance productivity 48 resources worth bookmarking</a> 
 <a href="https://app.zentrack.net/business-finance-productivity-5-celebrity-life-lessons-25-2/">business finance productivity 5 celebrity life lessons 25 2</a> 
+<a href="https://app.zentrack.net/business-finance-productivity-5-resources-worth-bookmarking-25-2/">business finance productivity 5 resources worth bookmarking </a> 
 <a href="https://app.zentrack.net/business-finance-productivity-50-resources-worth-bookmarking-25-2-10/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://app.zentrack.net/business-finance-productivity-50-resources-worth-bookmarking-25-2-11/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://app.zentrack.net/business-finance-productivity-50-resources-worth-bookmarking-25-2-12/">business finance productivity 50 resources worth bookmarking</a> 
@@ -798,7 +802,3 @@
 <a href="https://app.zentrack.net/mastering-business-finance-productivity-essential-skills-for-25-2/">mastering business finance productivity essential skills for</a> 
 <a href="https://app.zentrack.net/mastering-business-finance-productivity-essential-strategies-25-2-2/">mastering business finance productivity essential strategies</a> 
 <a href="https://app.zentrack.net/mastering-business-finance-productivity-essential-strategies-25-2/">mastering business finance productivity essential strategies</a> 
-<a href="https://app.zentrack.net/mastering-business-finance-productivity-essential-tools-stra-25-2/">mastering business finance productivity essential tools stra</a> 
-<a href="https://app.zentrack.net/mastering-business-finance-productivity-essential-web-skills-25-2/">mastering business finance productivity essential web skills</a> 
-<a href="https://app.zentrack.net/mastering-business-finance-productivity-in-the-digital-age-25-2-2/">mastering business finance productivity in the digital age 2</a> 
-<a href="https://app.zentrack.net/mastering-business-finance-productivity-in-the-digital-age-25-2-3/">mastering business finance productivity in the digital age 2</a> 

@@ -2,6 +2,8 @@
 
 [index](README.md) · [next ›](references-06.md) · [‹ prev](references-04.md)
 
+<a href="https://ai2humanize-blip.github.io/linkstack-pages/idiom-insider.html">idiom insider</a> 
+<a href="https://ai2humanize-blip.github.io/linkstack-pages/illicitlabel-com-underground-music-authority.html">illicitlabel com underground music authority</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/indian-achievers-stories.html">indian achievers stories</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/innovative-event-planning-creative-ideas-and-tips-for-memora.html">innovative event planning creative ideas and tips for memora</a> 
 <a href="https://ai2humanize-blip.github.io/linkstack-pages/instagram-carousel-dimensions-stop-the-crop.html">instagram carousel dimensions stop the crop</a> 
@@ -800,5 +802,3 @@
 <a href="https://alcobar85.xyz/understanding-upsattaking-a-practical-guide/">understanding upsattaking a practical guide</a> 
 <a href="https://alcobar85.xyz/understanding-voozon-a-practical-guide/">understanding voozon a practical guide</a> 
 <a href="https://alcobar85.xyz/update-your-philhealth-member-data/">update your philhealth member data</a> 
-<a href="https://alcobar85.xyz/web3-and-blockchain-policy-what-everyday-investors-should-kn/">web3 and blockchain policy what everyday investors should kn</a> 
-<a href="https://alcobar85.xyz/what-is-a-panchang-tithi-nakshatra-yoga-and-karana-explained/">what is a panchang tithi nakshatra yoga and karana explained</a> 

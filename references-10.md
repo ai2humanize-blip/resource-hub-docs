@@ -2,6 +2,10 @@
 
 [index](README.md) · [next ›](references-11.md) · [‹ prev](references-09.md)
 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Read-Crypto-News-Without-Getting-Misled-3c8615d6bd4281f1a764dd75c36748e3">How to Read Crypto News Without Getting Misled 3c8615d6bd428</a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-3d1615d6bd428135bedff995730d1193">How to Tell Explainer Journalism from Opinion 3d1615d6bd4281</a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-3d3615d6bd4281ecb9eec345c6ee7727">How to Tell Explainer Journalism from Opinion 3d3615d6bd4281</a> 
+<a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-a-quick-guide-401615d6bd4281f2b97cfa8722e55ce0">How to Tell Explainer Journalism from Opinion a quick guide </a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-and-why-it-matters-401615d6bd428130a1e9e90f5f753b37">How to Tell Explainer Journalism from Opinion and why it mat</a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-Tell-Explainer-Journalism-from-Opinion-explained-simply-3d1615d6bd42817ea398d1783783b1d9">How to Tell Explainer Journalism from Opinion explained simp</a> 
 <a href="https://automatic-meeting-203.notion.site/p/How-to-Transform-Your-Living-Space-with-Minimalist-Interior-Design-3bb615d6bd42811aa8f9e767790e94e4">How to Transform Your Living Space with Minimalist Interior </a> 
@@ -194,6 +198,7 @@
 <a href="https://autumnfallsinterview.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://autumnfallsinterview.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://autumnfallsinterview.com/building-your-personal-web-toolkit-guides-reviews-how-tos-80-10/">building your personal web toolkit guides reviews how tos 80</a> 
+<a href="https://autumnfallsinterview.com/business-finance-productivity-5-resources-worth-bookmarking-80-7/">business finance productivity 5 resources worth bookmarking </a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-a-comprehensive-guide-to-under-80-2/">business finance productivity a comprehensive guide to under</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-a-practical-growth-guide-80-7/">business finance productivity a practical growth guide 80 7</a> 
 <a href="https://autumnfallsinterview.com/business-finance-productivity-a-practical-playbook-80-7/">business finance productivity a practical playbook 80 7</a> 
@@ -797,8 +802,3 @@
 <a href="https://autumnfallsinterview.com/navigating-the-web-guides-reviews-and-how-tos-for-every-need-80-10/">navigating the web guides reviews and how tos for every need</a> 
 <a href="https://autumnfallsinterview.com/navigating-the-web-guides-reviews-and-how-tos-for-every-read-80-10-2/">navigating the web guides reviews and how tos for every read</a> 
 <a href="https://autumnfallsinterview.com/navigating-the-web-guides-reviews-and-how-tos-for-every-read-80-10/">navigating the web guides reviews and how tos for every read</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-web-guides-reviews-and-how-tos-for-every-user-80-10-2/">navigating the web guides reviews and how tos for every user</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-web-guides-reviews-and-how-tos-for-every-user-80-10/">navigating the web guides reviews and how tos for every user</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-world-of-business-finance-and-productivity-in-80-2/">navigating the world of business finance and productivity in</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-world-of-cryptocurrency-a-fresh-perspective-o/">navigating the world of cryptocurrency a fresh perspective o</a> 
-<a href="https://autumnfallsinterview.com/navigating-the-world-of-cryptocurrency-bitcoin-and-blockchai/">navigating the world of cryptocurrency bitcoin and blockchai</a> 

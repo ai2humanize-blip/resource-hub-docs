@@ -2,6 +2,7 @@
 
 [index](README.md) · [next ›](references-04.md) · [‹ prev](references-02.md)
 
+<a href="https://77jili1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
 <a href="https://77jili1.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
 <a href="https://77jili1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://77jili1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
@@ -801,4 +802,3 @@
 <a href="https://agriculture-lawyer.com/mastering-web-tech-and-content-a-comprehensive-guide-75-4/">mastering web tech and content a comprehensive guide 75 4</a> 
 <a href="https://agriculture-lawyer.com/mastering-web-tech-content-a-comprehensive-guide-for-2023-75-4/">mastering web tech content a comprehensive guide for 2023 75</a> 
 <a href="https://agriculture-lawyer.com/mastering-web-tech-content-a-comprehensive-guide-for-crypto-75-4/">mastering web tech content a comprehensive guide for crypto </a> 
-<a href="https://agriculture-lawyer.com/mastering-web-tech-content-a-comprehensive-guide-for-modern-75-4-2/">mastering web tech content a comprehensive guide for modern </a> 
