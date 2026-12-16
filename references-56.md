@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-57.md) · [‹ prev](references-55.md)
 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-avoid-misinformation-and-hype-a-practical-guide.html">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide.html">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://linkstack.ewr1.vultrobjects.com/how-to-bookmark-and-revisit-useful-resources-the-basics.html">how to bookmark and revisit useful resources the basics</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-bookmark-and-revisit-useful-resources.html">how to bookmark and revisit useful resources</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 
 <a href="https://linkstack.ewr1.vultrobjects.com/how-to-build-a-personal-reading-list-explained-simply.html">how to build a personal reading list explained simply</a> 
@@ -799,6 +802,3 @@
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-avoid-misinformation-and-hype-a-practical-guide.html">how to avoid misinformation and hype a practical guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-avoid-misinformation-and-hype.html">how to avoid misinformation and hype</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl.html">how to bookmark and revisit useful resources explained simpl</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-bookmark-and-revisit-useful-resources.html">how to bookmark and revisit useful resources</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-practical-guide.html">how to build a personal reading list a practical guide</a> 
-<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 

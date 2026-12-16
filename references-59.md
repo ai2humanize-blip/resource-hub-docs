@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-60.md) · [‹ prev](references-58.md)
 
+<a href="https://livejournal.micro.blog/2026/11/08/040851.html">040851</a> 
+<a href="https://livejournal.micro.blog/2026/11/08/040915.html">040915</a> 
+<a href="https://livejournal.micro.blog/2026/11/08/041653.html">041653</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/041654.html">041654</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/041838.html">041838</a> 
 <a href="https://livejournal.micro.blog/2026/11/08/042605.html">042605</a> 
@@ -799,6 +802,3 @@
 <a href="https://llmseoservices.org/mastering-marketing-seo-growth-the-latest-strategies-for-suc-32-9/">mastering marketing seo growth the latest strategies for suc</a> 
 <a href="https://llmseoservices.org/mastering-marketing-seo-growth-your-guide-to-building-a-succ-32-9/">mastering marketing seo growth your guide to building a succ</a> 
 <a href="https://llmseoservices.org/mastering-movie-franchises-release-windows-streaming-and-vie-32-9/">mastering movie franchises release windows streaming and vie</a> 
-<a href="https://llmseoservices.org/mastering-online-information-guides-reviews-how-tos-for-the-32-3/">mastering online information guides reviews how tos for the </a> 
-<a href="https://llmseoservices.org/mastering-personal-finance-a-strategic-approach-to-business-2/">mastering personal finance a strategic approach to business </a> 
-<a href="https://llmseoservices.org/mastering-personal-finance-a-strategic-approach-to-business/">mastering personal finance a strategic approach to business</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-58.md) · [‹ prev](references-56.md)
 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-bookmark-and-revisit-useful-resources.html">how to bookmark and revisit useful resources</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-practical-guide.html">how to build a personal reading list a practical guide</a> 
+<a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-a-quick-guide.html">how to build a personal reading list a quick guide</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-build-a-personal-reading-list-explained-simply.html">how to build a personal reading list explained simply</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-buy-your-first-crypto-safely.html">how to buy your first crypto safely</a> 
 <a href="https://linkstacks.hel1.your-objectstorage.com/how-to-choose-a-virtual-seo-expert-in-2026.html">how to choose a virtual seo expert in 2026</a> 
@@ -799,6 +802,3 @@
 <a href="https://livejournal.micro.blog/2026/09/04/074411.html">074411</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074454.html">074454</a> 
 <a href="https://livejournal.micro.blog/2026/09/04/074536.html">074536</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/074617.html">074617</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/074742.html">074742</a> 
-<a href="https://livejournal.micro.blog/2026/09/04/074824.html">074824</a> 

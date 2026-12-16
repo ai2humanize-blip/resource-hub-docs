@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-62.md) · [‹ prev](references-60.md)
 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
 <a href="https://ls-boosting-produc-msro9yji.firebaseapp.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
@@ -799,6 +802,3 @@
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-reliable-how-to-guides-the-basics/">how to find reliable how to guides the basics</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
 <a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides-a-practical-guide/">how to get the most out of online guides a practical guide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides-a-quick-guide/">how to get the most out of online guides a quick guide</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-get-the-most-out-of-online-guides/">how to get the most out of online guides</a> 
-<a href="https://ls-discover-the-be-msrom6eg.web.app/how-to-migrate-to-shopify-without-losing-seo/">how to migrate to shopify without losing seo</a> 
