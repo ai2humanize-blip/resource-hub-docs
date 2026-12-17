@@ -626,9 +626,12 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-crypto-and-web3-roundup-107-1/">digital tools online resources a crypto and web3 roundup 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-2/">digital tools online resources a practical roundup 107 1 2</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1/">digital tools online resources a practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-6/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-trust-first-roundup-107-1/">digital tools online resources a trust first roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-bitcoin-tron-and-bnb-107-1/">digital tools online resources bitcoin tron and bnb 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-3/">marketing seo growth 50 resources worth bookmarking 107 4 3</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-4/">marketing seo growth 50 resources worth bookmarking 107 4 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-5/">marketing seo growth 50 resources worth bookmarking 107 4 5</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-6/">marketing seo growth 50 resources worth bookmarking 107 4 6</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-7/">marketing seo growth 50 resources worth bookmarking 107 4 7</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-8/">marketing seo growth 50 resources worth bookmarking 107 4 8</a> 
