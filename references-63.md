@@ -636,6 +636,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-etf-and-xrp-roundup-107-1/">digital tools online resources crypto etf and xrp roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-culture-crypto-finance-107-1/">digital tools online resources culture crypto finance 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-decisions-107-1/">digital tools online resources for better crypto decisions 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-2/">digital tools online resources for smarter crypto decisions </a> 
@@ -643,6 +645,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-2/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-choices-107-1/">digital tools online resources for smarter online choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-6/">marketing seo growth 50 resources worth bookmarking 107 4 6</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-7/">marketing seo growth 50 resources worth bookmarking 107 4 7</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-8/">marketing seo growth 50 resources worth bookmarking 107 4 8</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-9/">marketing seo growth 50 resources worth bookmarking 107 4 9</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4/">marketing seo growth 50 resources worth bookmarking 107 4</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-9-2/">marketing seo growth 50 resources worth bookmarking 107 9 2</a> 
