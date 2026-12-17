@@ -633,8 +633,11 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-and-impact-roundup-107-1/">digital tools online resources crypto and impact roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-etf-and-xrp-roundup-107-1/">digital tools online resources crypto etf and xrp roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-culture-crypto-finance-107-1/">digital tools online resources culture crypto finance 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-decisions-107-1/">digital tools online resources for better crypto decisions 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-2/">digital tools online resources for smarter crypto decisions </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-3/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-9/">marketing seo growth 50 resources worth bookmarking 107 9</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-666game-and-free-browser-games-guide-107-4/">marketing seo growth 666game and free browser games guide 10</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-2026-independent-resource-roundup-107-9/">marketing seo growth a 2026 independent resource roundup 107</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-bookmark-worthy-reader-s-guide-107-4/">marketing seo growth a bookmark worthy reader s guide 107 4</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-107-4/">marketing seo growth a bookmark worthy reader s map 107 4</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-bookmark-worthy-resource-roundup-107-4/">marketing seo growth a bookmark worthy resource roundup 107 </a> 
