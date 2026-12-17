@@ -631,6 +631,9 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-and-impact-roundup-107-1/">digital tools online resources crypto and impact roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-etf-and-xrp-roundup-107-1/">digital tools online resources crypto etf and xrp roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-culture-crypto-finance-107-1/">digital tools online resources culture crypto finance 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1/">digital tools online resources for smarter crypto decisions </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-bookmark-worthy-web-roundup-107-4/">marketing seo growth a bookmark worthy web roundup 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-digital-literacy-field-guide-107-4/">marketing seo growth a digital literacy field guide 107 4</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-a-guide-to-better-online-research-107-4/">marketing seo growth a guide to better online research 107 4</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-guide-to-trusted-online-research-107-4/">marketing seo growth a guide to trusted online research 107 </a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-map-of-the-useful-independent-web-107-4-2/">marketing seo growth a map of the useful independent web 107</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-a-map-of-the-useful-independent-web-107-4/">marketing seo growth a map of the useful independent web 107</a> 
