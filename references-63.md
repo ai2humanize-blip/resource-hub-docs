@@ -632,6 +632,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-bitcoin-roundup-107-1/">digital tools online resources a practical bitcoin roundup 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-crypto-roundup-107-1/">digital tools online resources a practical crypto roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-2/">digital tools online resources a practical roundup 107 1 2</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-3/">digital tools online resources a practical roundup 107 1 3</a> 
@@ -655,6 +656,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-consensus-and-smart-audit-107-1/">digital tools online resources for consensus and smart audit</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-safety-107-1/">digital tools online resources for crypto market safety 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
@@ -672,6 +674,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-smart-crypto-roundup-107-1/">digital tools online resources smart crypto roundup 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-write-for-us-and-consensus-gu-107-1/">digital tools online resources write for us and consensus gu</a> 
 <a href="https://madeleine-dore.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
 <a href="https://madeleine-dore.com/discover-the-best-digital-tools-online-resources-for-success-107-1/">discover the best digital tools online resources for success</a> 
 <a href="https://madeleine-dore.com/discover-unique-event-ideas-and-expert-planning-tips-for-mem-107-8/">discover unique event ideas and expert planning tips for mem</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-stay-informed-the-best-news-sources-for-2023/">how to stay informed the best news sources for 2023</a> 
 <a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
 <a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat/">how to tell explainer journalism from opinion and why it mat</a> 
-<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
-<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://madeleine-dore.com/how-to-tell-if-a-website-is-trustworthy/">how to tell if a website is trustworthy</a> 

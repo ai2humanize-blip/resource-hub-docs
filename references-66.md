@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide-2/">how to compare sources on the same story a quick guide 2</a> 
+<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
+<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
+<a href="https://marlonwayansnetworth.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
+<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-a-practical-guide/">how to fact check something in five minutes a practical guid</a> 
+<a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
 <a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
 <a href="https://marlonwayansnetworth.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
 <a href="https://marlonwayansnetworth.com/how-to-find-balanced-coverage-of-a-topic-2/">how to find balanced coverage of a topic 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-consumer-playbook-110-5/">guides reviews how tos a smarter consumer playbook 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-learning-roadmap-110-5/">guides reviews how tos a smarter learning roadmap 110 5</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-scenefordummies-roundup-110-5/">guides reviews how tos a smarter scenefordummies roundup 110</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-seo-resource-roundup-110-5/">guides reviews how tos a smarter seo resource roundup 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-betting-kex-art-and-ai-costs-110-5/">guides reviews how tos betting kex art and ai costs 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-burkina-faso-and-smarter-choices-110-5/">guides reviews how tos burkina faso and smarter choices 110 </a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-casino-culture-and-tech-110-5/">guides reviews how tos casino culture and tech 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-clear-answers-for-curious-readers-110-5/">guides reviews how tos clear answers for curious readers 110</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-clear-answers-for-everyday-decisions-110-5/">guides reviews how tos clear answers for everyday decisions </a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-crypto-cards-and-zakat-essentials-110-5/">guides reviews how tos crypto cards and zakat essentials 110</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-crypto-news-roundup-for-traders-110-5/">guides reviews how tos crypto news roundup for traders 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-crypto-news-sites-round-up-110-5/">guides reviews how tos crypto news sites round up 110 5</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
+<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
+<a href="https://madeleine-dore.com/how-to-tell-if-a-website-is-trustworthy/">how to tell if a website is trustworthy</a> 
 <a href="https://madeleine-dore.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://madeleine-dore.com/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
 <a href="https://madeleine-dore.com/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
@@ -503,6 +506,7 @@
 <a href="https://marketingslave.com/breaking-down-the-latest-news-trends-expert-analysis-and-key/">breaking down the latest news trends expert analysis and key</a> 
 <a href="https://marketingslave.com/breaking-down-today-s-top-news-analysis-and-insights-you-nee/">breaking down today s top news analysis and insights you nee</a> 
 <a href="https://marketingslave.com/breaking-down-today-s-top-news-stories-analysis-and-insights/">breaking down today s top news stories analysis and insights</a> 
+<a href="https://marketingslave.com/brightstartnews-guides-reviews-how-tos-for-smarter-choices-108-2/">brightstartnews guides reviews how tos for smarter choices 1</a> 
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply-2/">building a healthy daily reading habit explained simply 2</a> 
 <a href="https://marketingslave.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
@@ -754,6 +758,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-5/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-6/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-a-better-crypto-learning-path-108-2/">guides reviews how tos a better crypto learning path 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-conisec-com-roundup-108-2/">guides reviews how tos a practical conisec com roundup 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-online-decision-roundup-108-2/">guides reviews how tos a practical online decision roundup 1</a> 
@@ -761,6 +766,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-roundup-of-crypto-essentials-108-2/">guides reviews how tos a roundup of crypto essentials 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-reader-s-roadmap-108-2/">guides reviews how tos a smarter reader s roadmap 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-affiliate-and-crypto-checks-108-2/">guides reviews how tos affiliate and crypto checks 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-amas-twitter-spaces-kols-crypto-pr-108-2/">guides reviews how tos amas twitter spaces kols crypto pr 10</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-amms-fee-tiers-and-hypepresss-108-2/">guides reviews how tos amms fee tiers and hypepresss 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-bitcoin-etf-pi-network-and-xrp-108-2/">guides reviews how tos bitcoin etf pi network and xrp 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-crypto-decisions-explained-108-2/">guides reviews how tos crypto decisions explained 108 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://marketingslave.com/high-authority-backlinks-2/">high authority backlinks 2</a> 
 <a href="https://marketingslave.com/high-authority-backlinks/">high authority backlinks</a> 
 <a href="https://marketingslave.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
-<a href="https://marketingslave.com/how-ai-and-machine-learning-are-transforming-everyday-apps-2/">how ai and machine learning are transforming everyday apps 2</a> 
-<a href="https://marketingslave.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
-<a href="https://marketingslave.com/how-ai-and-machine-learning-are-transforming-news-reporting/">how ai and machine learning are transforming news reporting</a> 
-<a href="https://marketingslave.com/how-ai-powered-apps-are-transforming-everyday-life-for-the-b/">how ai powered apps are transforming everyday life for the b</a> 
-<a href="https://marketingslave.com/how-baby-name-popularity-shifts-over-time/">how baby name popularity shifts over time</a> 
-<a href="https://marketingslave.com/how-crypto-cashback-and-rewards-cards-actually-work/">how crypto cashback and rewards cards actually work</a> 
