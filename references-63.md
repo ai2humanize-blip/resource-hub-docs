@@ -641,10 +641,12 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1/">digital tools online resources a practical roundup guide 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safety-roundup-107-1/">digital tools online resources a practical safety roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-everyday-toolkit-107-1/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-6/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-trust-first-roundup-107-1/">digital tools online resources a trust first roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-bitcoin-tron-and-bnb-107-1/">digital tools online resources bitcoin tron and bnb 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-bonuses-privacy-and-crypto-107-1/">digital tools online resources bonuses privacy and crypto 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-and-impact-roundup-107-1/">digital tools online resources crypto and impact roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-and-travel-roundup-107-1/">digital tools online resources crypto and travel roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-etf-and-xrp-roundup-107-1/">digital tools online resources crypto etf and xrp roundup 10</a> 
@@ -662,6 +664,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-learning-107-1/">digital tools online resources for safer crypto learning 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-smarter-casino-play-107-1/">digital tools online resources for safer smarter casino play</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-casino-trips-107-1/">digital tools online resources for smarter casino trips 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1-2/">digital tools online resources for smarter crypto choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1/">digital tools online resources for smarter crypto choices 10</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-2/">how to spot low quality content online 2</a> 
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
-<a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
-<a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
-<a href="https://madeleine-dore.com/how-to-stay-ahead-in-sports-a-guide-to-comprehensive-news-an/">how to stay ahead in sports a guide to comprehensive news an</a> 
