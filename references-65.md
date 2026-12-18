@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-66.md) · [‹ prev](references-64.md)
 
+<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-a-practical-guide/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://marketingslave.com/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
+<a href="https://marketingslave.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
 <a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
@@ -432,8 +438,10 @@
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-decision-playbook-109-3/">business finance productivity a practical decision playbook </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-decision-roundup-109-3-2/">business finance productivity a practical decision roundup 1</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-decision-roundup-109-3/">business finance productivity a practical decision roundup 1</a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-digital-roundup-109-3-2/">business finance productivity a practical digital roundup 10</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-digital-roundup-109-3/">business finance productivity a practical digital roundup 10</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-modern-roundup-109-8/">business finance productivity a practical modern roundup 109</a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-money-playbook-109-3/">business finance productivity a practical money playbook 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-money-roundup-109-3/">business finance productivity a practical money roundup 109 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-reader-s-guide-109-3/">business finance productivity a practical reader s guide 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-resource-guide-109-3/">business finance productivity a practical resource guide 109</a> 
@@ -446,6 +454,7 @@
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-decision-roundup-109-3/">business finance productivity a smarter decision roundup 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-news-roundup-109-8/">business finance productivity a smarter news roundup 109 8</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-strategic-industry-roundup-109-3/">business finance productivity a strategic industry roundup 1</a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-crypto-and-finance-roundup-109-3-2/">business finance productivity crypto and finance roundup 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-crypto-and-finance-roundup-109-3/">business finance productivity crypto and finance roundup 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-crypto-and-stock-insights-109-3/">business finance productivity crypto and stock insights 109 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-crypto-and-streaming-roundup-109-3/">business finance productivity crypto and streaming roundup 1</a> 
@@ -793,12 +802,3 @@
 <a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
 <a href="https://marlonwayansnetworth.com/how-to-find-reliable-how-to-guides-explained-simply/">how to find reliable how to guides explained simply</a> 
 <a href="https://marlonwayansnetworth.com/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://marlonwayansnetworth.com/how-to-get-the-most-out-of-online-guides-a-practical-guide/">how to get the most out of online guides a practical guide</a> 
-<a href="https://marlonwayansnetworth.com/how-to-keep-an-older-laptop-running-smoothly-for-longer/">how to keep an older laptop running smoothly for longer</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
-<a href="https://marlonwayansnetworth.com/how-to-organize-the-information-you-find-online-the-basics/">how to organize the information you find online the basics</a> 
-<a href="https://marlonwayansnetworth.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://marlonwayansnetworth.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-guide/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://marlonwayansnetworth.com/how-to-read-the-news-without-getting-overwhelmed-and-why-it-matters/">how to read the news without getting overwhelmed and why it </a> 
-<a href="https://marlonwayansnetworth.com/how-to-read-the-news-without-getting-overwhelmed-and-why-it/">how to read the news without getting overwhelmed and why it</a> 

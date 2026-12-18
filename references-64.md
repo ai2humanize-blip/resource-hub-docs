@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/le-pmu-expliqu-simplement-paris-hippiques-et-fonctionnement/">le pmu expliqu simplement paris hippiques et fonctionnement</a> 
+<a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
+<a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics-2/">making sense of complex topics online the basics 2</a> 
 <a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
 <a href="https://madeleine-dore.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-10/">marketing seo growth 50 resources worth bookmarking 107 4 10</a> 
@@ -489,6 +492,7 @@
 <a href="https://marketingslave.com/a-simple-framework-for-researching-any-topic-online-a-practical-guide/">a simple framework for researching any topic online a practi</a> 
 <a href="https://marketingslave.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
 <a href="https://marketingslave.com/bettingagescom-net-resource-3/">bettingagescom net resource 3</a> 
+<a href="https://marketingslave.com/bitcoin-guides-reviews-how-tos-a-smarter-reader-s-roundup-108-2/">bitcoin guides reviews how tos a smarter reader s roundup 10</a> 
 <a href="https://marketingslave.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://marketingslave.com/boosting-productivity-top-apps-for-managing-your-digital-lif/">boosting productivity top apps for managing your digital lif</a> 
 <a href="https://marketingslave.com/boosting-your-business-and-personal-finance-with-strategic-m/">boosting your business and personal finance with strategic m</a> 
@@ -745,6 +749,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-3/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-4/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-5/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-6/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-conisec-com-roundup-108-2/">guides reviews how tos a practical conisec com roundup 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
@@ -757,6 +762,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-bitcoin-etf-pi-network-and-xrp-108-2/">guides reviews how tos bitcoin etf pi network and xrp 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-crypto-decisions-explained-108-2/">guides reviews how tos crypto decisions explained 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-crypto-security-and-mining-108-2/">guides reviews how tos crypto security and mining 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-daily-insights-and-digital-markets-108-2/">guides reviews how tos daily insights and digital markets 10</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-editor-s-picks-worth-bookmarking-108-7/">guides reviews how tos editor s picks worth bookmarking 108 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-better-everyday-decisions-108-2/">guides reviews how tos for better everyday decisions 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-bitcoin-and-xrp-readers-108-2/">guides reviews how tos for bitcoin and xrp readers 108 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
 <a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply-2/">how to avoid misinformation and hype explained simply 2</a> 
 <a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
-<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
-<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-a-practical-guide/">how to bookmark and revisit useful resources a practical gui</a> 
-<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
-<a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
-<a href="https://marketingslave.com/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
-<a href="https://marketingslave.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 

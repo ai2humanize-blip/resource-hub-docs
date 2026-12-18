@@ -650,11 +650,14 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-decisions-107-1/">digital tools online resources for better crypto decisions 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-polls-and-research-107-1/">digital tools online resources for better polls and research</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-bitcoin-product-filings-107-1/">digital tools online resources for bitcoin product filings 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-consensus-and-smart-audit-107-1/">digital tools online resources for consensus and smart audit</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-casino-trips-107-1/">digital tools online resources for smarter casino trips 107 </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1-2/">digital tools online resources for smarter crypto choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1/">digital tools online resources for smarter crypto choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-2/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-3/">digital tools online resources for smarter crypto decisions </a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://madeleine-dore.com/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
 <a href="https://madeleine-dore.com/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
-<a href="https://madeleine-dore.com/le-pmu-expliqu-simplement-paris-hippiques-et-fonctionnement/">le pmu expliqu simplement paris hippiques et fonctionnement</a> 
-<a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
-<a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics-2/">making sense of complex topics online the basics 2</a> 
