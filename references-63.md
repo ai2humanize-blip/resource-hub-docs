@@ -632,6 +632,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-2/">digital tools online resources a practical roundup 107 1 2</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-3/">digital tools online resources a practical roundup 107 1 3</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-4/">digital tools online resources a practical roundup 107 1 4</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1/">digital tools online resources a practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
@@ -649,6 +651,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-2/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1-3/">digital tools online resources for smarter crypto decisions </a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
 <a href="https://madeleine-dore.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-10/">marketing seo growth 50 resources worth bookmarking 107 4 10</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-11/">marketing seo growth 50 resources worth bookmarking 107 4 11</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-12/">marketing seo growth 50 resources worth bookmarking 107 4 12</a> 
-<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-13/">marketing seo growth 50 resources worth bookmarking 107 4 13</a> 

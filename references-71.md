@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
+<a href="https://myfitbodygoals.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
+<a href="https://myfitbodygoals.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
+<a href="https://mylaunchpadnetwork.com/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommendations/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic/">a closer look at how to find balanced coverage of a topic</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh-2/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-2/">a closer look at how to spot low quality content online 2</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-3/">a closer look at how to spot low quality content online 3</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-4/">a closer look at how to spot low quality content online 4</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://mylaunchpadnetwork.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages-2/">a closer look at understanding how search engines rank pages</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
@@ -147,6 +162,7 @@
 <a href="https://mylaunchpadnetwork.com/casual-puzzle-and-arcade-games-for-all-ages-2/">casual puzzle and arcade games for all ages 2</a> 
 <a href="https://mylaunchpadnetwork.com/casual-puzzle-and-arcade-games-for-all-ages/">casual puzzle and arcade games for all ages</a> 
 <a href="https://mylaunchpadnetwork.com/choosing-the-right-online-learning-platform-a-practical-guid/">choosing the right online learning platform a practical guid</a> 
+<a href="https://mylaunchpadnetwork.com/coinnews-de-com-web-tech-content-for-digital-readers-113-6/">coinnews de com web tech content for digital readers 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/comprehensive-guides-in-depth-reviews-and-practical-how-tos-113-7/">comprehensive guides in depth reviews and practical how tos </a> 
 <a href="https://mylaunchpadnetwork.com/criptano-com/">criptano com</a> 
 <a href="https://mylaunchpadnetwork.com/crypto-card-guides-reviews-how-tos-for-everyday-spending-113-7/">crypto card guides reviews how tos for everyday spending 113</a> 
@@ -572,6 +588,7 @@
 <a href="https://mylaunchpadnetwork.com/web-tech-content-50-resources-worth-bookmarking-113-6-6/">web tech content 50 resources worth bookmarking 113 6 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-50-resources-worth-bookmarking-113-6-7/">web tech content 50 resources worth bookmarking 113 6 7</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-50-resources-worth-bookmarking-113-6-8/">web tech content 50 resources worth bookmarking 113 6 8</a> 
+<a href="https://mylaunchpadnetwork.com/web-tech-content-50-resources-worth-bookmarking-113-6-9/">web tech content 50 resources worth bookmarking 113 6 9</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-50-resources-worth-bookmarking-113-6/">web tech content 50 resources worth bookmarking 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-7-practical-guides-for-safer-digital-work-113-6/">web tech content 7 practical guides for safer digital work 1</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-currencynews-roundup-113-6-2/">web tech content a practical currencynews roundup 113 6 2</a> 
@@ -579,6 +596,7 @@
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-guide-to-better-decisions-113-6/">web tech content a practical guide to better decisions 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-guide-to-smarter-growth-113-6/">web tech content a practical guide to smarter growth 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-guide-to-smarter-online-use-113-6/">web tech content a practical guide to smarter online use 113</a> 
+<a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-guide-to-the-digital-world-113-6/">web tech content a practical guide to the digital world 113 </a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-roundup-for-digital-life-113-6/">web tech content a practical roundup for digital life 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-roundup-of-browser-games-113-6/">web tech content a practical roundup of browser games 113 6</a> 
 <a href="https://mylaunchpadnetwork.com/web-tech-content-a-practical-satsspin-de-com-roundup-113-6-2/">web tech content a practical satsspin de com roundup 113 6 2</a> 
@@ -784,21 +802,3 @@
 <a href="https://newslikeyou.com.se/understanding-staycluedup-a-practical-guide/">understanding staycluedup a practical guide</a> 
 <a href="https://newslikeyou.com.se/understanding-the-air-quality-index-aqi-and-what-it-measures/">understanding the air quality index aqi and what it measures</a> 
 <a href="https://newslikeyou.com.se/understanding-travel-insurance-for-international-trips/">understanding travel insurance for international trips</a> 
-<a href="https://newslikeyou.com.se/understanding-ttweakflight-a-practical-guide/">understanding ttweakflight a practical guide</a> 
-<a href="https://newslikeyou.com.se/understanding-upsattaking-a-practical-guide/">understanding upsattaking a practical guide</a> 
-<a href="https://newslikeyou.com.se/understanding-voozon-a-practical-guide/">understanding voozon a practical guide</a> 
-<a href="https://newslikeyou.com.se/what-a-seed-phrase-is-and-why-it-matters-for-self-custody/">what a seed phrase is and why it matters for self custody</a> 
-<a href="https://newslikeyou.com.se/what-is-a-panchang-tithi-nakshatra-yoga-and-karana-explained/">what is a panchang tithi nakshatra yoga and karana explained</a> 
-<a href="https://newslikeyou.com.se/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
-<a href="https://newslikeyou.com.se/what-makes-an-explainer-article-genuinely-useful-explained-simply/">what makes an explainer article genuinely useful explained s</a> 
-<a href="https://newslikeyou.com.se/what-makes-an-explainer-article-genuinely-useful-the-basics/">what makes an explainer article genuinely useful the basics</a> 
-<a href="https://newslikeyou.com.se/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
-<a href="https://newslikeyou.com.se/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
-<a href="https://newslikeyou.com.se/what-to-know-about-how-to-find-reliable-how-to-guides/">what to know about how to find reliable how to guides</a> 
-<a href="https://newslikeyou.com.se/what-to-know-about-simple-habits-of-a-smart-internet-reader/">what to know about simple habits of a smart internet reader</a> 
-<a href="https://newslikeyou.com.se/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
-<a href="https://newslikeyou.com.se/what-to-know-before-choosing-a-crypto-card-like-redotpay/">what to know before choosing a crypto card like redotpay</a> 
-<a href="https://newslikeyou.com.se/what-to-look-for-in-a-good-news-website-a-quick-guide/">what to look for in a good news website a quick guide</a> 
-<a href="https://newslikeyou.com.se/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://newslikeyou.com.se/why-context-matters-when-reading-online-a-quick-guide-2/">why context matters when reading online a quick guide 2</a> 
-<a href="https://newslikeyou.com.se/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
