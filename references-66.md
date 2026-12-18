@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-67.md) · [‹ prev](references-65.md)
 
+<a href="https://marlonwayansnetworth.com/how-technology-and-apps-are-transforming-daily-life-in-the-d/">how technology and apps are transforming daily life in the d</a> 
+<a href="https://marlonwayansnetworth.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-and-why-it-matters-2/">how to avoid misinformation and hype and why it matters 2</a> 
+<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://marlonwayansnetworth.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://marlonwayansnetworth.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
+<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://marlonwayansnetworth.com/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide-2/">how to compare sources on the same story a quick guide 2</a> 
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://marlonwayansnetworth.com/how-to-compare-sources-on-the-same-story-the-basics/">how to compare sources on the same story the basics</a> 
@@ -793,12 +802,3 @@
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-resource-roundup-110-5-2/">guides reviews how tos a practical resource roundup 110 5 2</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-resource-roundup-110-5-3/">guides reviews how tos a practical resource roundup 110 5 3</a> 
 <a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-resource-roundup-110-5/">guides reviews how tos a practical resource roundup 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-roundup-for-readers-110-5-2/">guides reviews how tos a practical roundup for readers 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-roundup-for-readers-110-5/">guides reviews how tos a practical roundup for readers 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-serpinsight-roundup-110-5-2/">guides reviews how tos a practical serpinsight roundup 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-serpinsight-roundup-110-5/">guides reviews how tos a practical serpinsight roundup 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-techvantor-roundup-110-5/">guides reviews how tos a practical techvantor roundup 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-practical-xrp-reading-guide-110-5/">guides reviews how tos a practical xrp reading guide 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-consumer-playbook-110-5/">guides reviews how tos a smarter consumer playbook 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-learning-roadmap-110-5/">guides reviews how tos a smarter learning roadmap 110 5</a> 
-<a href="https://modernwritingdesk.com/guides-reviews-how-tos-a-smarter-scenefordummies-roundup-110-5/">guides reviews how tos a smarter scenefordummies roundup 110</a> 

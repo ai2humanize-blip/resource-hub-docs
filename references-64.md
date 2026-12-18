@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-stay-informed-the-best-news-sources-for-2023/">how to stay informed the best news sources for 2023</a> 
+<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
+<a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat/">how to tell explainer journalism from opinion and why it mat</a> 
 <a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
 <a href="https://madeleine-dore.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
 <a href="https://madeleine-dore.com/how-to-tell-if-a-website-is-trustworthy/">how to tell if a website is trustworthy</a> 
@@ -589,6 +592,7 @@
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-a-smarter-research-roadmap-108-2/">crypto guides reviews how tos a smarter research roadmap 108</a> 
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-for-bitcoin-etf-and-xrp-news-108-2/">crypto guides reviews how tos for bitcoin etf and xrp news 1</a> 
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-for-smarter-web3-decisions-108-2/">crypto guides reviews how tos for smarter web3 decisions 108</a> 
+<a href="https://marketingslave.com/crypto-pr-guides-reviews-and-how-tos-for-smarter-decisions-108-2/">crypto pr guides reviews and how tos for smarter decisions 1</a> 
 <a href="https://marketingslave.com/custodial-vs-self-custodial-crypto-cards-explained/">custodial vs self custodial crypto cards explained</a> 
 <a href="https://marketingslave.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-beginne-108-9/">demystifying cryptocurrency bitcoin and blockchain a beginne</a> 
 <a href="https://marketingslave.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-compreh-108-9/">demystifying cryptocurrency bitcoin and blockchain a compreh</a> 
@@ -796,9 +800,5 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-money-and-crypto-choices-108-2/">guides reviews how tos for smarter money and crypto choices </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-money-and-debt-decisions-108-2/">guides reviews how tos for smarter money and debt decisions </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-online-learning-108-7/">guides reviews how tos for smarter online learning 108 7</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-for-tokenspin-and-coincrafty-108-2/">guides reviews how tos for tokenspin and coincrafty 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-make-smarter-crypto-decisions-108-2/">guides reviews how tos make smarter crypto decisions 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-smarter-crypto-and-stock-insights-108-2/">guides reviews how tos smarter crypto and stock insights 108</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-that-save-time-and-avoid-errors-108-2/">guides reviews how tos that save time and avoid errors 108 2</a> 
-<a href="https://marketingslave.com/high-authority-backlinks-2/">high authority backlinks 2</a> 
-<a href="https://marketingslave.com/high-authority-backlinks/">high authority backlinks</a> 
-<a href="https://marketingslave.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
