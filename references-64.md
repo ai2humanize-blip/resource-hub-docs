@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics/">making sense of complex topics online the basics</a> 
+<a href="https://madeleine-dore.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-10/">marketing seo growth 50 resources worth bookmarking 107 4 10</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-11/">marketing seo growth 50 resources worth bookmarking 107 4 11</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-12/">marketing seo growth 50 resources worth bookmarking 107 4 12</a> 
 <a href="https://madeleine-dore.com/marketing-seo-growth-50-resources-worth-bookmarking-107-4-13/">marketing seo growth 50 resources worth bookmarking 107 4 13</a> 
@@ -740,7 +743,10 @@
 <a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-2/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-3/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-4/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-5/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-conisec-com-roundup-108-2/">guides reviews how tos a practical conisec com roundup 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-online-decision-roundup-108-2/">guides reviews how tos a practical online decision roundup 1</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-roundup-for-readers-108-2/">guides reviews how tos a practical roundup for readers 108 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://marketingslave.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
 <a href="https://marketingslave.com/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
 <a href="https://marketingslave.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
-<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-2/">how to compare sources on the same story 2</a> 
-<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
-<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
-<a href="https://marketingslave.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
-<a href="https://marketingslave.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://marketingslave.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
