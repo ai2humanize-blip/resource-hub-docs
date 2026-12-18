@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
+<a href="https://madeleine-dore.com/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
+<a href="https://madeleine-dore.com/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
 <a href="https://madeleine-dore.com/le-pmu-expliqu-simplement-paris-hippiques-et-fonctionnement/">le pmu expliqu simplement paris hippiques et fonctionnement</a> 
 <a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://madeleine-dore.com/making-sense-of-complex-topics-online-the-basics-2/">making sense of complex topics online the basics 2</a> 
@@ -761,6 +764,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-amms-fee-tiers-and-hypepresss-108-2/">guides reviews how tos amms fee tiers and hypepresss 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-bitcoin-etf-pi-network-and-xrp-108-2/">guides reviews how tos bitcoin etf pi network and xrp 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-crypto-decisions-explained-108-2/">guides reviews how tos crypto decisions explained 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-crypto-insurance-climate-108-2/">guides reviews how tos crypto insurance climate 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-crypto-security-and-mining-108-2/">guides reviews how tos crypto security and mining 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-daily-insights-and-digital-markets-108-2/">guides reviews how tos daily insights and digital markets 10</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-editor-s-picks-worth-bookmarking-108-7/">guides reviews how tos editor s picks worth bookmarking 108 </a> 
@@ -781,12 +785,14 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-6/">guides reviews how tos for smarter crypto decisions 108 2 6</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-7/">guides reviews how tos for smarter crypto decisions 108 2 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-8/">guides reviews how tos for smarter crypto decisions 108 2 8</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-9/">guides reviews how tos for smarter crypto decisions 108 2 9</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2/">guides reviews how tos for smarter crypto decisions 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-money-and-crypto-choices-108-2/">guides reviews how tos for smarter money and crypto choices </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-money-and-debt-decisions-108-2/">guides reviews how tos for smarter money and debt decisions </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-online-learning-108-7/">guides reviews how tos for smarter online learning 108 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-make-smarter-crypto-decisions-108-2/">guides reviews how tos make smarter crypto decisions 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-smarter-crypto-and-stock-insights-108-2/">guides reviews how tos smarter crypto and stock insights 108</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-that-save-time-and-avoid-errors-108-2/">guides reviews how tos that save time and avoid errors 108 2</a> 
 <a href="https://marketingslave.com/high-authority-backlinks-2/">high authority backlinks 2</a> 
 <a href="https://marketingslave.com/high-authority-backlinks/">high authority backlinks</a> 
 <a href="https://marketingslave.com/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
@@ -796,9 +802,3 @@
 <a href="https://marketingslave.com/how-ai-powered-apps-are-transforming-everyday-life-for-the-b/">how ai powered apps are transforming everyday life for the b</a> 
 <a href="https://marketingslave.com/how-baby-name-popularity-shifts-over-time/">how baby name popularity shifts over time</a> 
 <a href="https://marketingslave.com/how-crypto-cashback-and-rewards-cards-actually-work/">how crypto cashback and rewards cards actually work</a> 
-<a href="https://marketingslave.com/how-html5-made-browser-games-good-again/">how html5 made browser games good again</a> 
-<a href="https://marketingslave.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-a-quick-guide-2/">how to avoid misinformation and hype a quick guide 2</a> 
-<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
-<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply-2/">how to avoid misinformation and hype explained simply 2</a> 
-<a href="https://marketingslave.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
