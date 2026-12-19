@@ -657,6 +657,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-crypto-etf-and-xrp-roundup-107-1/">digital tools online resources crypto etf and xrp roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-culture-crypto-finance-107-1/">digital tools online resources culture crypto finance 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-decisions-107-1/">digital tools online resources for better crypto decisions 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-research-107-1/">digital tools online resources for better crypto research 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-crypto-trading-107-1/">digital tools online resources for better crypto trading 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-market-research-107-1/">digital tools online resources for better market research 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-polls-and-research-107-1/">digital tools online resources for better polls and research</a> 
@@ -671,6 +672,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-learning-107-1/">digital tools online resources for safer crypto learning 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-smarter-casino-play-107-1/">digital tools online resources for safer smarter casino play</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-casino-decisions-107-1/">digital tools online resources for smarter casino decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-casino-trips-107-1/">digital tools online resources for smarter casino trips 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1-2/">digital tools online resources for smarter crypto choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-choices-107-1/">digital tools online resources for smarter crypto choices 10</a> 
@@ -683,6 +685,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-choices-107-1/">digital tools online resources for smarter online choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-decisions-107-1/">digital tools online resources for smarter safer decisions 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-smart-crypto-roundup-107-1/">digital tools online resources smart crypto roundup 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
 <a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-2/">how to read the news without getting overwhelmed 2</a> 
-<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-2/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-3/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
