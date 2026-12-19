@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
+<a href="https://madeleine-dore.com/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
+<a href="https://madeleine-dore.com/how-to-maximize-your-digital-experience-with-essential-apps/">how to maximize your digital experience with essential apps</a> 
 <a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
 <a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-2/">how to read the news without getting overwhelmed 2</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-editor-s-picks-worth-bookmarking-108-7/">guides reviews how tos editor s picks worth bookmarking 108 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-better-everyday-decisions-108-2/">guides reviews how tos for better everyday decisions 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-bitcoin-and-xrp-readers-108-2/">guides reviews how tos for bitcoin and xrp readers 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-bitcoin-etfs-108-2/">guides reviews how tos for crypto and bitcoin etfs 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-sustainable-tech-108-2/">guides reviews how tos for crypto and sustainable tech 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-web-publishing-108-2/">guides reviews how tos for crypto and web publishing 108 2</a> 
