@@ -630,6 +630,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-crypto-and-web3-roundup-107-1/">digital tools online resources a crypto and web3 roundup 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-bitcoin-roundup-107-1/">digital tools online resources a practical bitcoin roundup 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-crypto-guide-107-1/">digital tools online resources a practical crypto guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-crypto-roundup-107-1/">digital tools online resources a practical crypto roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
@@ -643,6 +644,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safety-roundup-107-1/">digital tools online resources a practical safety roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-everyday-toolkit-107-1/">digital tools online resources a smarter everyday toolkit 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-1/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-6/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-trust-first-roundup-107-1/">digital tools online resources a trust first roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-bitcoin-tron-and-bnb-107-1/">digital tools online resources bitcoin tron and bnb 107 1</a> 
@@ -656,6 +658,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-market-research-107-1/">digital tools online resources for better market research 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-polls-and-research-107-1/">digital tools online resources for better polls and research</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-bitcoin-product-filings-107-1/">digital tools online resources for bitcoin product filings 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-bitcoin-research-107-1/">digital tools online resources for bitcoin research 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-consensus-and-smart-audit-107-1/">digital tools online resources for consensus and smart audit</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
 <a href="https://madeleine-dore.com/how-to-safeguard-your-digital-life-essential-apps-and-strate/">how to safeguard your digital life essential apps and strate</a> 
 <a href="https://madeleine-dore.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
-<a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-2/">how to spot low quality content online 2</a> 
-<a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
-<a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
