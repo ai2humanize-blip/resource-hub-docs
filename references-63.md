@@ -629,6 +629,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-7/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-8/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-crypto-and-web3-roundup-107-1/">digital tools online resources a crypto and web3 roundup 107</a> 
@@ -647,6 +648,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1/">digital tools online resources a practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1-2/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safety-roundup-107-1/">digital tools online resources a practical safety roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-everyday-toolkit-107-1/">digital tools online resources a smarter everyday toolkit 10</a> 
@@ -670,6 +672,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-safety-107-1/">digital tools online resources for crypto market safety 107 </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-news-and-security-107-1/">digital tools online resources for crypto news and security </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
 <a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
-<a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
-<a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-and-why-it-matters-2/">how to find reliable how to guides and why it matters 2</a> 
-<a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-and-why-it-matters/">how to find reliable how to guides and why it matters</a> 
