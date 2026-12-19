@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-the-basic/">how to evaluate online reviews and recommendations the basic</a> 
+<a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
 <a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
@@ -788,6 +791,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-6/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-7/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-8/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-9/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-better-crypto-learning-path-108-2/">guides reviews how tos a better crypto learning path 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-conisec-com-roundup-108-2/">guides reviews how tos a practical conisec com roundup 108 2</a> 
@@ -798,7 +802,3 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-roundup-of-crypto-essentials-108-2/">guides reviews how tos a roundup of crypto essentials 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-learning-guide-108-2/">guides reviews how tos a smarter crypto learning guide 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-reading-list-108-2/">guides reviews how tos a smarter crypto reading list 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-reader-s-roadmap-108-2/">guides reviews how tos a smarter reader s roadmap 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-affiliate-and-crypto-checks-108-2/">guides reviews how tos affiliate and crypto checks 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-amas-twitter-spaces-kols-crypto-pr-108-2/">guides reviews how tos amas twitter spaces kols crypto pr 10</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-amms-fee-tiers-and-hypepresss-108-2/">guides reviews how tos amms fee tiers and hypepresss 108 2</a> 
