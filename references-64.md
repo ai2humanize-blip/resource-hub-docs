@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
+<a href="https://madeleine-dore.com/how-to-safeguard-your-digital-life-essential-apps-and-strate/">how to safeguard your digital life essential apps and strate</a> 
+<a href="https://madeleine-dore.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-2/">how to spot low quality content online 2</a> 
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
@@ -774,6 +777,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-online-decision-roundup-108-2/">guides reviews how tos a practical online decision roundup 1</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-roundup-for-readers-108-2/">guides reviews how tos a practical roundup for readers 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-a-reader-s-essential-toolkit-108-2/">guides reviews how tos a reader s essential toolkit 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-roundup-of-crypto-essentials-108-2/">guides reviews how tos a roundup of crypto essentials 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-reader-s-roadmap-108-2/">guides reviews how tos a smarter reader s roadmap 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-affiliate-and-crypto-checks-108-2/">guides reviews how tos affiliate and crypto checks 108 2</a> 
@@ -791,14 +795,10 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-sustainable-tech-108-2/">guides reviews how tos for crypto and sustainable tech 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-web-publishing-108-2/">guides reviews how tos for crypto and web publishing 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-web3-readers-108-2/">guides reviews how tos for crypto and web3 readers 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-pow-vs-pos-compared-108-2/">guides reviews how tos for crypto pow vs pos compared 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-retirement-and-casinos-108-2/">guides reviews how tos for crypto retirement and casinos 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-genuinely-cheap-flights-108-7/">guides reviews how tos for genuinely cheap flights 108 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-gme-ondo-hbar-and-crypto-108-2/">guides reviews how tos for gme ondo hbar and crypto 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-independent-websites-108-7/">guides reviews how tos for independent websites 108 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-news-finance-and-crypto-108-7/">guides reviews how tos for news finance and crypto 108 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-safer-crypto-decisions-108-2/">guides reviews how tos for safer crypto decisions 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-10/">guides reviews how tos for smarter crypto decisions 108 2 10</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-2/">guides reviews how tos for smarter crypto decisions 108 2 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-3/">guides reviews how tos for smarter crypto decisions 108 2 3</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-4/">guides reviews how tos for smarter crypto decisions 108 2 4</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-smarter-crypto-decisions-108-2-5/">guides reviews how tos for smarter crypto decisions 108 2 5</a> 
