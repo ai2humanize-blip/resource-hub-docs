@@ -626,6 +626,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-5/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-6/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-7/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-crypto-and-web3-roundup-107-1/">digital tools online resources a crypto and web3 roundup 107</a> 
@@ -682,6 +684,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-decisions-107-1/">digital tools online resources for smarter crypto decisions </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-2/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-3/">digital tools online resources for smarter crypto research 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-4/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-choices-107-1/">digital tools online resources for smarter online choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides/">how to find reliable how to guides</a> 
 <a href="https://madeleine-dore.com/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
 <a href="https://madeleine-dore.com/how-to-maximize-your-digital-experience-with-essential-apps/">how to maximize your digital experience with essential apps</a> 
-<a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
-<a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
-<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-2/">how to read the news without getting overwhelmed 2</a> 

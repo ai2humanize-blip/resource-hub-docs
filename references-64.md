@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-a-practical/">how to organize the information you find online a practical</a> 
+<a href="https://madeleine-dore.com/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
+<a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-2/">how to read the news without getting overwhelmed 2</a> 
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-2/">how to read the news without getting overwhelmed a quick gui</a> 
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-3/">how to read the news without getting overwhelmed a quick gui</a> 
 <a href="https://madeleine-dore.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
@@ -572,6 +575,7 @@
 <a href="https://marketingslave.com/business-finance-productivity-tools-for-smarter-decisions-108-4/">business finance productivity tools for smarter decisions 10</a> 
 <a href="https://marketingslave.com/business-finance-productivity-useful-ideas-for-work-108-9/">business finance productivity useful ideas for work 108 9</a> 
 <a href="https://marketingslave.com/casino-guides-reviews-how-tos-for-gaming-and-travel-108-2/">casino guides reviews how tos for gaming and travel 108 2</a> 
+<a href="https://marketingslave.com/casino-guides-reviews-how-tos-for-smarter-player-choices-108-2/">casino guides reviews how tos for smarter player choices 108</a> 
 <a href="https://marketingslave.com/common-crypto-scams-and-how-to-avoid-them/">common crypto scams and how to avoid them</a> 
 <a href="https://marketingslave.com/common-questions-about-daily-prayer-times-answered/">common questions about daily prayer times answered</a> 
 <a href="https://marketingslave.com/common-questions-about-indonesian-documents-and-services-ans/">common questions about indonesian documents and services ans</a> 
@@ -798,7 +802,3 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-bitcoin-etfs-108-2/">guides reviews how tos for crypto and bitcoin etfs 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-sustainable-tech-108-2/">guides reviews how tos for crypto and sustainable tech 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-web-publishing-108-2/">guides reviews how tos for crypto and web publishing 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-and-web3-readers-108-2/">guides reviews how tos for crypto and web3 readers 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-pow-vs-pos-compared-108-2/">guides reviews how tos for crypto pow vs pos compared 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-retirement-and-casinos-108-2/">guides reviews how tos for crypto retirement and casinos 108</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-for-genuinely-cheap-flights-108-7/">guides reviews how tos for genuinely cheap flights 108 7</a> 
