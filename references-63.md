@@ -622,6 +622,7 @@
 <a href="https://madeleine-dore.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-fresh-g-107-7/">demystifying cryptocurrency bitcoin and blockchain a fresh g</a> 
 <a href="https://madeleine-dore.com/digital-literacy-read-smarter-for-business-productivity-107-5/">digital literacy read smarter for business productivity 107 </a> 
 <a href="https://madeleine-dore.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -675,6 +676,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-news-and-security-107-1/">digital tools online resources for crypto news and security </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-research-and-pr-107-1/">digital tools online resources for crypto research and pr 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-teams-107-1/">digital tools online resources for crypto teams 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-global-understanding-107-1/">digital tools online resources for global understanding 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-decisions-107-1/">digital tools online resources for safer crypto decisions 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-crypto-learning-107-1/">digital tools online resources for safer crypto learning 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-safer-smarter-casino-play-107-1/">digital tools online resources for safer smarter casino play</a> 
@@ -695,6 +697,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-decisions-107-1/">digital tools online resources for smarter safer decisions 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-store-growth-107-1/">digital tools online resources for smarter store growth 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-smart-crypto-roundup-107-1/">digital tools online resources smart crypto roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-worth-exploring-today-107-1/">digital tools online resources worth exploring today 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-the-basic/">how to evaluate online reviews and recommendations the basic</a> 
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
-<a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
-<a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://madeleine-dore.com/how-to-find-reliable-how-to-guides-a-practical-guide-2/">how to find reliable how to guides a practical guide 2</a> 
