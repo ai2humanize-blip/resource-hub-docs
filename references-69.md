@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-70.md) · [‹ prev](references-68.md)
 
+<a href="https://montanagreenpower.org/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://montanagreenpower.org/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
+<a href="https://montanagreenpower.org/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://montanagreenpower.org/how-to-build-a-personal-reading-list-explained-simply/">how to build a personal reading list explained simply</a> 
+<a href="https://montanagreenpower.org/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://montanagreenpower.org/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://montanagreenpower.org/how-to-evaluate-online-reviews-and-recommendations-and-why-i/">how to evaluate online reviews and recommendations and why i</a> 
+<a href="https://montanagreenpower.org/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://montanagreenpower.org/how-to-fact-check-something-in-five-minutes-2/">how to fact check something in five minutes 2</a> 
+<a href="https://montanagreenpower.org/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
+<a href="https://montanagreenpower.org/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
+<a href="https://montanagreenpower.org/how-to-find-balanced-coverage-of-a-topic-and-why-it-matters/">how to find balanced coverage of a topic and why it matters</a> 
 <a href="https://montanagreenpower.org/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
 <a href="https://montanagreenpower.org/how-to-find-reliable-how-to-guides-and-why-it-matters/">how to find reliable how to guides and why it matters</a> 
 <a href="https://montanagreenpower.org/how-to-find-reliable-how-to-guides-the-basics/">how to find reliable how to guides the basics</a> 
@@ -790,15 +802,3 @@
 <a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-for-the-mod-34-10/">mastering web tech content a comprehensive guide for the mod</a> 
 <a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-crypto-a-34-10/">mastering web tech content a comprehensive guide to crypto a</a> 
 <a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-digital-34-10-2/">mastering web tech content a comprehensive guide to digital </a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-digital-34-10/">mastering web tech content a comprehensive guide to digital </a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-informed-34-10/">mastering web tech content a comprehensive guide to informed</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-navigati-34-10-2/">mastering web tech content a comprehensive guide to navigati</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-navigati-34-10-3/">mastering web tech content a comprehensive guide to navigati</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-navigati-34-10-4/">mastering web tech content a comprehensive guide to navigati</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-navigati-34-10/">mastering web tech content a comprehensive guide to navigati</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-off-page-34-10/">mastering web tech content a comprehensive guide to off page</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-online-l-34-10-2/">mastering web tech content a comprehensive guide to online l</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-online-l-34-10-3/">mastering web tech content a comprehensive guide to online l</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-online-l-34-10/">mastering web tech content a comprehensive guide to online l</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-reliable-34-10/">mastering web tech content a comprehensive guide to reliable</a> 
-<a href="https://myclassnews.it.com/mastering-web-tech-content-a-comprehensive-guide-to-seo-fash-34-10/">mastering web tech content a comprehensive guide to seo fash</a> 

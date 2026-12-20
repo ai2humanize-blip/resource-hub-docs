@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-ai-driven-apps-are-transforming-our-daily-digital-experi/">how ai driven apps are transforming our daily digital experi</a> 
+<a href="https://madeleine-dore.com/how-ai-is-revolutionizing-news-reporting-and-consumption/">how ai is revolutionizing news reporting and consumption</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-3/">how ai powered apps are transforming daily life and work 3</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-4/">how ai powered apps are transforming daily life and work 4</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
 <a href="https://marketingslave.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
 <a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
-<a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
-<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 

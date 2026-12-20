@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-66.md) · [‹ prev](references-64.md)
 
+<a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
+<a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-10/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-11/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
@@ -26,6 +29,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-reader-s-essential-toolkit-108-2/">guides reviews how tos a reader s essential toolkit 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-roundup-of-crypto-essentials-108-2/">guides reviews how tos a roundup of crypto essentials 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-learning-guide-108-2/">guides reviews how tos a smarter crypto learning guide 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-playbook-108-2/">guides reviews how tos a smarter crypto playbook 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-reading-list-108-2/">guides reviews how tos a smarter crypto reading list 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-reader-s-roadmap-108-2/">guides reviews how tos a smarter reader s roadmap 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-reader-s-roundup-108-2/">guides reviews how tos a smarter reader s roundup 108 2</a> 
@@ -56,6 +60,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-pow-vs-pos-compared-108-2/">guides reviews how tos for crypto pow vs pos compared 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-prices-etfs-and-valuation-108-2/">guides reviews how tos for crypto prices etfs and valuation </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-crypto-retirement-and-casinos-108-2/">guides reviews how tos for crypto retirement and casinos 108</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-for-digital-money-home-and-ai-108-2/">guides reviews how tos for digital money home and ai 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-genuinely-cheap-flights-108-7/">guides reviews how tos for genuinely cheap flights 108 7</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-gme-ondo-hbar-and-crypto-108-2/">guides reviews how tos for gme ondo hbar and crypto 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-for-independent-websites-108-7/">guides reviews how tos for independent websites 108 7</a> 
@@ -90,6 +95,7 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-india-s-institutions-money-and-news-108-2/">guides reviews how tos india s institutions money and news 1</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-make-smarter-crypto-decisions-108-2/">guides reviews how tos make smarter crypto decisions 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-news-reports-and-turf-tips-108-2/">guides reviews how tos news reports and turf tips 108 2</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-para-bitcoin-e-mercado-cripto-108-2/">guides reviews how tos para bitcoin e mercado cripto 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-practical-answers-explained-108-2/">guides reviews how tos practical answers explained 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-smarter-crypto-and-stock-insights-108-2/">guides reviews how tos smarter crypto and stock insights 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-that-save-time-and-avoid-errors-108-2/">guides reviews how tos that save time and avoid errors 108 2</a> 
@@ -538,6 +544,8 @@
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3-5/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3-6/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3-7/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3-8/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-50-resources-worth-bookmarking-109-8/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-crypto-and-data-roundup-109-3/">business finance productivity a crypto and data roundup 109 </a> 
@@ -581,6 +589,7 @@
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-site-roundup-109-3/">business finance productivity a practical site roundup 109 3</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-themed-roundup-109-3/">business finance productivity a practical themed roundup 109</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-tokenspin-roundup-109-3/">business finance productivity a practical tokenspin roundup </a> 
+<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-practical-topic-roundup-109-3/">business finance productivity a practical topic roundup 109 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-roundup-worth-your-time-109-3/">business finance productivity a roundup worth your time 109 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-crypto-workflow-109-3/">business finance productivity a smarter crypto workflow 109 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-daily-roundup-109-3/">business finance productivity a smarter daily roundup 109 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-tech-and-crypto-explained-109-4/">digital tools online resources tech and crypto explained 109</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-the-essential-practical-round-109-4/">digital tools online resources the essential practical round</a> 
 <a href="https://marlonwayansnetworth.com/digital-tools-online-resources-the-newzcryptos-roundup-109-4-2/">digital tools online resources the newzcryptos roundup 109 4</a> 
-<a href="https://marlonwayansnetworth.com/digital-tools-online-resources-the-newzcryptos-roundup-109-4/">digital tools online resources the newzcryptos roundup 109 4</a> 
-<a href="https://marlonwayansnetworth.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
-<a href="https://marlonwayansnetworth.com/discover-unique-event-ideas-and-expert-planning-tips-for-mem-109-9/">discover unique event ideas and expert planning tips for mem</a> 
-<a href="https://marlonwayansnetworth.com/discovering-the-future-of-technology-apps-shaping-the-digita/">discovering the future of technology apps shaping the digita</a> 
-<a href="https://marlonwayansnetworth.com/essential-digital-tools-online-resources-for-business-growth-109-9/">essential digital tools online resources for business growth</a> 
-<a href="https://marlonwayansnetworth.com/everyday-reference-tools-dictionaries-calendars-and-converte/">everyday reference tools dictionaries calendars and converte</a> 
-<a href="https://marlonwayansnetworth.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://marlonwayansnetworth.com/exploring-diverse-topics-web-tech-content-for-a-well-informe-109-10/">exploring diverse topics web tech content for a well informe</a> 
-<a href="https://marlonwayansnetworth.com/exploring-essential-digital-tools-online-resources-for-moder-109-9-2/">exploring essential digital tools online resources for moder</a> 
