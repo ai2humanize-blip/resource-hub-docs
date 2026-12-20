@@ -626,6 +626,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-12/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-13/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-14/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-15/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -657,6 +659,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1/">digital tools online resources a practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-you-107-1/">digital tools online resources a practical roundup for you 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1-2/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safety-roundup-107-1/">digital tools online resources a practical safety roundup 10</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-our-daily-digital-inter/">how ai powered apps are transforming our daily digital inter</a> 
 <a href="https://madeleine-dore.com/how-popular-baby-names-change-over-the-decades-explained-sim/">how popular baby names change over the decades explained sim</a> 
 <a href="https://madeleine-dore.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://madeleine-dore.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
-<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
-<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 

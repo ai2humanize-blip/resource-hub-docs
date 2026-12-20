@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matters/">how to bookmark and revisit useful resources and why it matt</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl-2/">how to bookmark and revisit useful resources explained simpl</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
@@ -796,9 +799,6 @@
 <a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-10/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-11/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-12/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-2/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-3/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-4/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-5/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-6/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-7/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
