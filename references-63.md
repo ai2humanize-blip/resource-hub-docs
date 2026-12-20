@@ -624,6 +624,7 @@
 <a href="https://madeleine-dore.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-11/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-12/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -640,6 +641,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-crypto-guide-107-1/">digital tools online resources a practical crypto guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-crypto-roundup-107-1/">digital tools online resources a practical crypto roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-industry-guide-107-1/">digital tools online resources a practical industry guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-2/">digital tools online resources a practical roundup 107 1 2</a> 
@@ -701,6 +703,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-everyday-decision-107-1/">digital tools online resources for smarter everyday decision</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-choices-107-1/">digital tools online resources for smarter online choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-work-107-1/">digital tools online resources for smarter online work 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-decisions-107-1/">digital tools online resources for smarter safer decisions 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-store-growth-107-1/">digital tools online resources for smarter store growth 107 </a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matters/">how to bookmark and revisit useful resources and why it matt</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl-2/">how to bookmark and revisit useful resources explained simpl</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
-<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
-<a href="https://madeleine-dore.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
-<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-practical-guide/">how to compare sources on the same story a practical guide</a> 

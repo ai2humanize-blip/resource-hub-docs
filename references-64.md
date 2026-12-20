@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
+<a href="https://madeleine-dore.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-practical-guide/">how to compare sources on the same story a practical guide</a> 
 <a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
@@ -622,6 +625,7 @@
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-a-practical-roundup-108-2/">crypto guides reviews how tos a practical roundup 108 2</a> 
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-a-smarter-research-roadmap-108-2/">crypto guides reviews how tos a smarter research roadmap 108</a> 
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-for-bitcoin-etf-and-xrp-news-108-2/">crypto guides reviews how tos for bitcoin etf and xrp news 1</a> 
+<a href="https://marketingslave.com/crypto-guides-reviews-how-tos-for-smarter-market-decisions-108-2/">crypto guides reviews how tos for smarter market decisions 1</a> 
 <a href="https://marketingslave.com/crypto-guides-reviews-how-tos-for-smarter-web3-decisions-108-2/">crypto guides reviews how tos for smarter web3 decisions 108</a> 
 <a href="https://marketingslave.com/crypto-pr-guides-reviews-and-how-tos-for-smarter-decisions-108-2/">crypto pr guides reviews and how tos for smarter decisions 1</a> 
 <a href="https://marketingslave.com/custodial-vs-self-custodial-crypto-cards-explained/">custodial vs self custodial crypto cards explained</a> 
@@ -798,7 +802,3 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-9/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2/">guides reviews how tos 50 resources worth bookmarking 108 2</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-better-crypto-learning-path-108-2/">guides reviews how tos a better crypto learning path 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-conisec-com-roundup-108-2/">guides reviews how tos a practical conisec com roundup 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-online-decision-roundup-108-2/">guides reviews how tos a practical online decision roundup 1</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-roundup-for-readers-108-2/">guides reviews how tos a practical roundup for readers 108 2</a> 
