@@ -647,6 +647,9 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-4/">digital tools online resources a practical roundup 107 1 4</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-5/">digital tools online resources a practical roundup 107 1 5</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-6/">digital tools online resources a practical roundup 107 1 6</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-7/">digital tools online resources a practical roundup 107 1 7</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-8/">digital tools online resources a practical roundup 107 1 8</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-9/">digital tools online resources a practical roundup 107 1 9</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1/">digital tools online resources a practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-reade-107-1/">digital tools online resources a practical roundup for reade</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-for-work-107-1/">digital tools online resources a practical roundup for work </a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources/">how to bookmark and revisit useful resources</a> 
 <a href="https://madeleine-dore.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-practical-guide/">how to compare sources on the same story a practical guide</a> 
-<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
-<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
-<a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 

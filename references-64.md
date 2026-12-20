@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://madeleine-dore.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
+<a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://madeleine-dore.com/how-to-evaluate-online-reviews-and-recommendations-the-basic/">how to evaluate online reviews and recommendations the basic</a> 
 <a href="https://madeleine-dore.com/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
@@ -784,6 +787,7 @@
 <a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
 <a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
+<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-10/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-2/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-3/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-4/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
@@ -798,7 +802,3 @@
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-crypto-reader-s-guide-108-2/">guides reviews how tos a practical crypto reader s guide 108</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-online-decision-roundup-108-2/">guides reviews how tos a practical online decision roundup 1</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-a-practical-roundup-for-readers-108-2/">guides reviews how tos a practical roundup for readers 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-reader-s-essential-toolkit-108-2/">guides reviews how tos a reader s essential toolkit 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-roundup-of-crypto-essentials-108-2/">guides reviews how tos a roundup of crypto essentials 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-learning-guide-108-2/">guides reviews how tos a smarter crypto learning guide 108 2</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-a-smarter-crypto-reading-list-108-2/">guides reviews how tos a smarter crypto reading list 108 2</a> 
