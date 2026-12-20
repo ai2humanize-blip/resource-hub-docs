@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-our-daily-digital-inter/">how ai powered apps are transforming our daily digital inter</a> 
+<a href="https://madeleine-dore.com/how-popular-baby-names-change-over-the-decades-explained-sim/">how popular baby names change over the decades explained sim</a> 
+<a href="https://madeleine-dore.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
 <a href="https://madeleine-dore.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
 <a href="https://madeleine-dore.com/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-10/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
 <a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-11/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-12/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-2/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-3/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 

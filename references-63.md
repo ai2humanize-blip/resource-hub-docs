@@ -628,6 +628,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-13/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-14/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-15/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-16/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-17/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -714,6 +716,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-safer-reading-107-6/">digital tools online resources for smarter safer reading 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-store-growth-107-1/">digital tools online resources for smarter store growth 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-roundup-news-turf-finance-107-1/">digital tools online resources roundup news turf finance 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-smart-crypto-roundup-107-1/">digital tools online resources smart crypto roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-worth-exploring-today-107-1/">digital tools online resources worth exploring today 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-write-for-us-and-consensus-gu-107-1/">digital tools online resources write for us and consensus gu</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-3/">how ai powered apps are transforming daily life and work 3</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-4/">how ai powered apps are transforming daily life and work 4</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-our-daily-digital-inter/">how ai powered apps are transforming our daily digital inter</a> 
-<a href="https://madeleine-dore.com/how-popular-baby-names-change-over-the-decades-explained-sim/">how popular baby names change over the decades explained sim</a> 
-<a href="https://madeleine-dore.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 

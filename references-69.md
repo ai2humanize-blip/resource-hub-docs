@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-70.md) · [‹ prev](references-68.md)
 
+<a href="https://montanagreenpower.org/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
+<a href="https://montanagreenpower.org/how-to-spot-low-quality-content-online-the-basics-2/">how to spot low quality content online the basics 2</a> 
+<a href="https://montanagreenpower.org/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
+<a href="https://montanagreenpower.org/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://montanagreenpower.org/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
+<a href="https://montanagreenpower.org/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat-2/">how to tell explainer journalism from opinion and why it mat</a> 
+<a href="https://montanagreenpower.org/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat/">how to tell explainer journalism from opinion and why it mat</a> 
+<a href="https://montanagreenpower.org/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
+<a href="https://montanagreenpower.org/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://montanagreenpower.org/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
+<a href="https://montanagreenpower.org/how-to-tell-if-a-website-is-trustworthy-the-basics-2/">how to tell if a website is trustworthy the basics 2</a> 
+<a href="https://montanagreenpower.org/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
 <a href="https://montanagreenpower.org/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
 <a href="https://montanagreenpower.org/how-to-watch-a-movie-franchise-in-the-right-order/">how to watch a movie franchise in the right order</a> 
 <a href="https://montanagreenpower.org/idiominsider-net-resource-3/">idiominsider net resource 3</a> 
@@ -790,15 +802,3 @@
 <a href="https://myclassnews.it.com/maximize-your-event-experience-insider-tips-for-planning-and/">maximize your event experience insider tips for planning and</a> 
 <a href="https://myclassnews.it.com/maximizing-your-online-experience-guides-reviews-and-how-tos-34-1/">maximizing your online experience guides reviews and how tos</a> 
 <a href="https://myclassnews.it.com/maximizing-your-website-s-potential-a-comprehensive-guide-to-34-10/">maximizing your website s potential a comprehensive guide to</a> 
-<a href="https://myclassnews.it.com/navigating-career-changes-expert-tips-for-a-smooth-transitio/">navigating career changes expert tips for a smooth transitio</a> 
-<a href="https://myclassnews.it.com/navigating-career-transitions-and-legal-news-strategies-for-34-10/">navigating career transitions and legal news strategies for </a> 
-<a href="https://myclassnews.it.com/navigating-crypto-crisis-smart-contracts-nfts-more-a-deep-di-34-10/">navigating crypto crisis smart contracts nfts more a deep di</a> 
-<a href="https://myclassnews.it.com/navigating-the-complex-world-of-web-tech-content-a-comprehen-34-10/">navigating the complex world of web tech content a comprehen</a> 
-<a href="https://myclassnews.it.com/navigating-the-crypto-landscape-a-practical-guide-to-bitcoin/">navigating the crypto landscape a practical guide to bitcoin</a> 
-<a href="https://myclassnews.it.com/navigating-the-crypto-market-a-deep-dive-into-price-volume-a-34-10/">navigating the crypto market a deep dive into price volume a</a> 
-<a href="https://myclassnews.it.com/navigating-the-cryptocurrency-landscape-bitcoin-blockchain-a/">navigating the cryptocurrency landscape bitcoin blockchain a</a> 
-<a href="https://myclassnews.it.com/navigating-the-digital-landscape-web-tech-and-content-insigh-34-10-2/">navigating the digital landscape web tech and content insigh</a> 
-<a href="https://myclassnews.it.com/navigating-the-digital-landscape-web-tech-and-content-insigh-34-10/">navigating the digital landscape web tech and content insigh</a> 
-<a href="https://myclassnews.it.com/navigating-the-digital-world-guides-reviews-how-tos-for-info-34-1/">navigating the digital world guides reviews how tos for info</a> 
-<a href="https://myclassnews.it.com/navigating-the-digital-world-guides-reviews-how-tos-for-smar-34-1/">navigating the digital world guides reviews how tos for smar</a> 
-<a href="https://myclassnews.it.com/navigating-the-evolving-landscape-of-news-consumption-in-202-34-10/">navigating the evolving landscape of news consumption in 202</a> 
