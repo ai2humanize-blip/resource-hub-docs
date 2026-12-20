@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-3/">how ai powered apps are transforming daily life and work 3</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work-4/">how ai powered apps are transforming daily life and work 4</a> 
+<a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
 <a href="https://madeleine-dore.com/how-ai-powered-apps-are-transforming-our-daily-digital-inter/">how ai powered apps are transforming our daily digital inter</a> 
 <a href="https://madeleine-dore.com/how-popular-baby-names-change-over-the-decades-explained-sim/">how popular baby names change over the decades explained sim</a> 
 <a href="https://madeleine-dore.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right-2/">getting the value of slow careful reading right 2</a> 
 <a href="https://marketingslave.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
-<a href="https://marketingslave.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-10/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
-<a href="https://marketingslave.com/guides-reviews-how-tos-50-resources-worth-bookmarking-108-2-11/">guides reviews how tos 50 resources worth bookmarking 108 2 </a> 
