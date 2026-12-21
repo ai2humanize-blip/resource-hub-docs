@@ -640,6 +640,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-24/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-25/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-26/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-27/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-5/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -659,6 +660,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-industry-guide-107-1/">digital tools online resources a practical industry guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reading-guide-107-1/">digital tools online resources a practical reading guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-10/">digital tools online resources a practical roundup 107 1 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-11/">digital tools online resources a practical roundup 107 1 11</a> 
@@ -729,6 +731,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-5/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-everyday-decision-107-1/">digital tools online resources for smarter everyday decision</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-learning-107-1/">digital tools online resources for smarter learning 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-choices-107-1/">digital tools online resources for smarter online choices 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-research-107-6/">digital tools online resources for smarter online research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-online-work-107-1/">digital tools online resources for smarter online work 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-roundup-107-3/">guides reviews how tos a practical roundup 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-practical-roundup-for-readers-107-3/">guides reviews how tos a practical roundup for readers 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-a-reader-s-guide-to-smart-research-107-8/">guides reviews how tos a reader s guide to smart research 10</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-crypto-resource-guide-107-3/">guides reviews how tos a smarter crypto resource guide 107 3</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-reader-s-roundup-107-3/">guides reviews how tos a smarter reader s roundup 107 3</a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-a-smarter-way-to-read-online-107-8/">guides reviews how tos a smarter way to read online 107 8</a> 

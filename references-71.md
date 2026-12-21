@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/discover-the-art-of-mindful-decluttering-transform-your-spac/">discover the art of mindful decluttering transform your spac</a> 
+<a href="https://myfitbodygoals.com/discover-the-art-of-mindful-living-a-practical-guide-for-eve/">discover the art of mindful living a practical guide for eve</a> 
+<a href="https://myfitbodygoals.com/discover-the-benefits-of-community-gardens-a-fresh-take-on-u/">discover the benefits of community gardens a fresh take on u</a> 
+<a href="https://myfitbodygoals.com/discover-the-best-apps-for-boosting-your-digital-life-in-202/">discover the best apps for boosting your digital life in 202</a> 
+<a href="https://myfitbodygoals.com/discover-unique-event-planning-ideas-and-activities-for-ever/">discover unique event planning ideas and activities for ever</a> 
+<a href="https://myfitbodygoals.com/discovering-the-best-coffee-shops-a-guide-to-finding-your-pe/">discovering the best coffee shops a guide to finding your pe</a> 
+<a href="https://myfitbodygoals.com/discovering-the-pulse-of-independent-music-culture-a-deep-di/">discovering the pulse of independent music culture a deep di</a> 
+<a href="https://myfitbodygoals.com/everyday-reference-tools-dictionaries-calendars-and-converte/">everyday reference tools dictionaries calendars and converte</a> 
+<a href="https://myfitbodygoals.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://myfitbodygoals.com/exploring-the-best-digital-tools-online-resources-for-modern-112-6/">exploring the best digital tools online resources for modern</a> 
+<a href="https://myfitbodygoals.com/exploring-the-best-guides-reviews-and-how-tos-for-a-better-l-112-8/">exploring the best guides reviews and how tos for a better l</a> 
+<a href="https://myfitbodygoals.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://myfitbodygoals.com/flight-deal-hunting-timing-tools-and-traps-to-avoid/">flight deal hunting timing tools and traps to avoid</a> 
+<a href="https://myfitbodygoals.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://myfitbodygoals.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
 <a href="https://myfitbodygoals.com/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
 <a href="https://myfitbodygoals.com/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
 <a href="https://myfitbodygoals.com/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
@@ -787,18 +802,3 @@
 <a href="https://mylaunchpadnetwork.com/how-to-get-the-most-out-of-online-guides-explained-simply/">how to get the most out of online guides explained simply</a> 
 <a href="https://mylaunchpadnetwork.com/how-to-get-the-most-out-of-online-guides-the-basics/">how to get the most out of online guides the basics</a> 
 <a href="https://mylaunchpadnetwork.com/how-to-get-the-most-out-of-online-guides/">how to get the most out of online guides</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-keep-an-older-laptop-running-smoothly-for-longer/">how to keep an older laptop running smoothly for longer</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-leverage-free-technology-tools-for-personal-and-profe/">how to leverage free technology tools for personal and profe</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-organize-the-information-you-find-online-the-basics/">how to organize the information you find online the basics</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-research-a-name-s-history-and-meaning-explained-simpl/">how to research a name s history and meaning explained simpl</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-spot-low-quality-content-online-a-practical-guide/">how to spot low quality content online a practical guide</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-explainer-journalism-from-opinion-a-quick-guide/">how to tell explainer journalism from opinion a quick guide</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat-2/">how to tell explainer journalism from opinion and why it mat</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-explainer-journalism-from-opinion-and-why-it-mat/">how to tell explainer journalism from opinion and why it mat</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-if-a-website-is-trustworthy-explained-simply/">how to tell if a website is trustworthy explained simply</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-tell-if-a-website-is-trustworthy/">how to tell if a website is trustworthy</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://mylaunchpadnetwork.com/how-to-watch-a-movie-franchise-in-the-right-order/">how to watch a movie franchise in the right order</a> 
