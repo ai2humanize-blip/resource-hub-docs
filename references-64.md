@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-everyday-decisions-107-3/">guides reviews how tos for smarter everyday decisions 107 3</a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-smarter-news-reading-in-2026-107-8/">guides reviews how tos for smarter news reading in 2026 107 </a> 
+<a href="https://madeleine-dore.com/guides-reviews-how-tos-for-zakat-and-baby-name-choices-107-3/">guides reviews how tos for zakat and baby name choices 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-gold-air-dates-fuel-107-3/">guides reviews how tos gold air dates fuel 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-hijri-dates-and-daily-namaz-107-3/">guides reviews how tos hijri dates and daily namaz 107 3</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-instagram-and-indonesian-services-107-3/">guides reviews how tos instagram and indonesian services 107</a> 
@@ -796,9 +799,6 @@
 <a href="https://marketingslave.com/exploring-the-intersection-of-web-tech-and-content-for-moder-108-1/">exploring the intersection of web tech and content for moder</a> 
 <a href="https://marketingslave.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://marketingslave.com/football-guides-reviews-how-tos-for-smarter-analysis-108-2/">football guides reviews how tos for smarter analysis 108 2</a> 
+<a href="https://marketingslave.com/footyntel-guides-reviews-how-tos-a-football-reader-s-guide-108-2/">footyntel guides reviews how tos a football reader s guide 1</a> 
 <a href="https://marketingslave.com/gender-neutral-baby-names-explained-the-basics/">gender neutral baby names explained the basics</a> 
 <a href="https://marketingslave.com/getting-a-simple-framework-for-researching-any-topic-online-2/">getting a simple framework for researching any topic online </a> 
-<a href="https://marketingslave.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://marketingslave.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://marketingslave.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
-<a href="https://marketingslave.com/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
