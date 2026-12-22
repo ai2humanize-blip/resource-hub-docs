@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
+<a href="https://madeleine-dore.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
+<a href="https://madeleine-dore.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-2/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-3/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-4/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-and-research-108-5/">digital tools online resources for smarter news and research</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-reading-108-5/">digital tools online resources for smarter news reading 108 </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-online-learning-108-5-2/">digital tools online resources for smarter online learning 1</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-online-learning-108-5/">digital tools online resources for smarter online learning 1</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-online-research-108-5/">digital tools online resources for smarter online research 1</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-reading-108-5-2/">digital tools online resources for smarter reading 108 5 2</a> 

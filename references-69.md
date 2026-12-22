@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-70.md) · [‹ prev](references-68.md)
 
+<a href="https://moneynewsweb.co.in/web-resources-tools-directory/">web resources tools directory</a> 
+<a href="https://moneynewsweb.co.in/web-tech-content-50-resources-worth-bookmarking-21-3/">web tech content 50 resources worth bookmarking 21 3</a> 
+<a href="https://moneynewsweb.co.in/what-is-a-panchang-tithi-nakshatra-yoga-and-karana-explained/">what is a panchang tithi nakshatra yoga and karana explained</a> 
+<a href="https://moneynewsweb.co.in/what-is-zakat-and-how-the-nisab-threshold-is-determined-2/">what is zakat and how the nisab threshold is determined 2</a> 
+<a href="https://moneynewsweb.co.in/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-2/">what makes an explainer article genuinely useful 2</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-a-quick-gui-2/">what makes an explainer article genuinely useful a quick gui</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-and-why-it-2/">what makes an explainer article genuinely useful and why it </a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-and-why-it/">what makes an explainer article genuinely useful and why it</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful-explained-s/">what makes an explainer article genuinely useful explained s</a> 
+<a href="https://moneynewsweb.co.in/what-makes-an-explainer-article-genuinely-useful/">what makes an explainer article genuinely useful</a> 
 <a href="https://moneynewsweb.co.in/what-to-know-about-building-a-healthy-daily-reading-habit/">what to know about building a healthy daily reading habit</a> 
 <a href="https://moneynewsweb.co.in/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
 <a href="https://moneynewsweb.co.in/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
@@ -790,15 +802,3 @@
 <a href="https://myclassnews.it.com/instagram-bio-line-break-generator/">instagram bio line break generator</a> 
 <a href="https://myclassnews.it.com/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
 <a href="https://myclassnews.it.com/kerala-lottery-results-and-how-the-draws-work-what-to-know/">kerala lottery results and how the draws work what to know</a> 
-<a href="https://myclassnews.it.com/le-turf-pour-d-butants-lire-et-suivre-les-courses-hippiques/">le turf pour d butants lire et suivre les courses hippiques</a> 
-<a href="https://myclassnews.it.com/licensing-and-player-protections-in-regulated-gambling-marke/">licensing and player protections in regulated gambling marke</a> 
-<a href="https://myclassnews.it.com/link-insertion-examples/">link insertion examples</a> 
-<a href="https://myclassnews.it.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
-<a href="https://myclassnews.it.com/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
-<a href="https://myclassnews.it.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
-<a href="https://myclassnews.it.com/making-sense-of-today-s-fast-paced-news-cycle-a-comprehensiv-34-10/">making sense of today s fast paced news cycle a comprehensiv</a> 
-<a href="https://myclassnews.it.com/making-sense-of-web-tech-content-a-practical-guide-to-online-34-10/">making sense of web tech content a practical guide to online</a> 
-<a href="https://myclassnews.it.com/marketing-seo-growth-27-resources-worth-bookmarking-34-17/">marketing seo growth 27 resources worth bookmarking 34 17</a> 
-<a href="https://myclassnews.it.com/marketing-seo-growth-strategies-for-success-in-the-digital-a-34-2/">marketing seo growth strategies for success in the digital a</a> 
-<a href="https://myclassnews.it.com/master-guides-reviews-how-tos-your-ultimate-resource-for-lea-34-1/">master guides reviews how tos your ultimate resource for lea</a> 
-<a href="https://myclassnews.it.com/master-online-guides-reviews-how-tos-a-comprehensive-roundup-34-1/">master online guides reviews how tos a comprehensive roundup</a> 
