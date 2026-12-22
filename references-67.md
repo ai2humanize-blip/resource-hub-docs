@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-68.md) · [‹ prev](references-66.md)
 
+<a href="https://modernwritingdesk.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://modernwritingdesk.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-explaine/">a simple framework for researching any topic online explaine</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
+<a href="https://modernwritingdesk.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
+<a href="https://modernwritingdesk.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
+<a href="https://modernwritingdesk.com/bettingagescom-net-resource-3/">bettingagescom net resource 3</a> 
+<a href="https://modernwritingdesk.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://modernwritingdesk.com/boosting-your-child-s-early-development-proven-strategies-fo/">boosting your child s early development proven strategies fo</a> 
 <a href="https://modernwritingdesk.com/breaking-down-the-latest-news-and-analysis-what-you-need-to/">breaking down the latest news and analysis what you need to</a> 
 <a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
@@ -589,6 +598,7 @@
 <a href="https://modernwritingdesk.com/web-tech-content-50-resources-worth-bookmarking-110-4-9/">web tech content 50 resources worth bookmarking 110 4 9</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-50-resources-worth-bookmarking-110-4/">web tech content 50 resources worth bookmarking 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-50-resources-worth-bookmarking-110-9/">web tech content 50 resources worth bookmarking 110 9</a> 
+<a href="https://modernwritingdesk.com/web-tech-content-a-casino-and-crypto-evaluation-guide-110-4/">web tech content a casino and crypto evaluation guide 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-bitcointalk-roundup-110-4-2/">web tech content a practical bitcointalk roundup 110 4 2</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-bitcointalk-roundup-110-4/">web tech content a practical bitcointalk roundup 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-crypto-fundamentals-roundup-110-4/">web tech content a practical crypto fundamentals roundup 110</a> 
@@ -640,6 +650,7 @@
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-claims-layers-and-bridges-110-4/">web tech content crypto claims layers and bridges 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-claims-miners-and-consensus-110-4/">web tech content crypto claims miners and consensus 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-concepts-explained-clearly-110-4/">web tech content crypto concepts explained clearly 110 4</a> 
+<a href="https://modernwritingdesk.com/web-tech-content-crypto-data-charts-and-web-tools-110-4/">web tech content crypto data charts and web tools 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-finance-and-privacy-roundup-110-4/">web tech content crypto finance and privacy roundup 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-media-community-kol-guide-110-4/">web tech content crypto media community kol guide 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-crypto-mining-insurance-and-tokens-110-4/">web tech content crypto mining insurance and tokens 110 4</a> 
@@ -685,6 +696,7 @@
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-crypto-privacy-and-legal-guides-110-4/">web tech content roundup crypto privacy and legal guides 110</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-essential-trends-and-ideas-110-4/">web tech content roundup essential trends and ideas 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-insurance-crypto-mining-110-4/">web tech content roundup insurance crypto mining 110 4</a> 
+<a href="https://modernwritingdesk.com/web-tech-content-roundup-news-law-and-prediction-110-4/">web tech content roundup news law and prediction 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-news-panchang-jobs-lottery-110-4/">web tech content roundup news panchang jobs lottery 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-safer-crypto-decisions-110-4/">web tech content roundup safer crypto decisions 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-roundup-satsspin-de-com-and-bitcoinprime-110-4/">web tech content roundup satsspin de com and bitcoinprime 11</a> 
@@ -790,15 +802,3 @@
 <a href="https://moneynewsweb.co.in/boosting-business-finance-productivity-with-classic-and-free-21-1/">boosting business finance productivity with classic and free</a> 
 <a href="https://moneynewsweb.co.in/boosting-business-finance-productivity-with-islamic-practice-21-1/">boosting business finance productivity with islamic practice</a> 
 <a href="https://moneynewsweb.co.in/boosting-your-business-finance-and-productivity-a-comprehens-21-1-2/">boosting your business finance and productivity a comprehens</a> 
-<a href="https://moneynewsweb.co.in/boosting-your-business-finance-and-productivity-a-comprehens-21-1/">boosting your business finance and productivity a comprehens</a> 
-<a href="https://moneynewsweb.co.in/boosting-your-business-finance-and-productivity-expert-tips-21-1/">boosting your business finance and productivity expert tips </a> 
-<a href="https://moneynewsweb.co.in/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
-<a href="https://moneynewsweb.co.in/building-a-healthy-daily-reading-habit-a-quick-guide/">building a healthy daily reading habit a quick guide</a> 
-<a href="https://moneynewsweb.co.in/building-digital-skills-through-community-learning/">building digital skills through community learning</a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-1-resources-worth-bookmarking-21-1/">business finance productivity 1 resources worth bookmarking </a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-12-resources-worth-bookmarking-21-6/">business finance productivity 12 resources worth bookmarking</a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-4-resources-worth-bookmarking-21-1/">business finance productivity 4 resources worth bookmarking </a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-48-resources-worth-bookmarking-21-1/">business finance productivity 48 resources worth bookmarking</a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-5-celebrity-life-lessons-21-1/">business finance productivity 5 celebrity life lessons 21 1</a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-5-resources-worth-bookmarking-21-1/">business finance productivity 5 resources worth bookmarking </a> 
-<a href="https://moneynewsweb.co.in/business-finance-productivity-50-resources-worth-bookmarking-21-1-10/">business finance productivity 50 resources worth bookmarking</a> 

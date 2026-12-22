@@ -622,6 +622,7 @@
 <a href="https://madeleine-dore.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-fresh-g-107-7/">demystifying cryptocurrency bitcoin and blockchain a fresh g</a> 
 <a href="https://madeleine-dore.com/digital-literacy-read-smarter-for-business-productivity-107-5/">digital literacy read smarter for business productivity 107 </a> 
 <a href="https://madeleine-dore.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://madeleine-dore.com/digital-tools-and-online-resources-a-research-guide-107-1/">digital tools and online resources a research guide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-12/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -689,6 +690,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-everyday-toolkit-107-1/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-reading-guide-107-1/">digital tools online resources a smarter reading guide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-reading-roundup-107-1/">digital tools online resources a smarter reading roundup 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-1-2/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-1/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-research-guide-107-6/">digital tools online resources a smarter research guide 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-way-to-read-107-1/">digital tools online resources a smarter way to read 107 1</a> 
@@ -751,6 +753,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-travel-107-1/">digital tools online resources for smarter travel 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-tracking-new-releases-107-1/">digital tools online resources for tracking new releases 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-read-learn-and-decide-107-1/">digital tools online resources read learn and decide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-research-learn-107-1/">digital tools online resources read research learn 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-smarter-and-stay-safe-107-1/">digital tools online resources read smarter and stay safe 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-smarter-online-107-1/">digital tools online resources read smarter online 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-2/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-3/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
 <a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-4/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-5/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-6/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
-<a href="https://madeleine-dore.com/guides-reviews-how-tos-50-resources-worth-bookmarking-107-3-7/">guides reviews how tos 50 resources worth bookmarking 107 3 </a> 
