@@ -2,6 +2,27 @@
 
 [index](README.md) · [next ›](references-75.md) · [‹ prev](references-73.md)
 
+<a href="https://obesetuber.com/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-surnames-get-their-meanings/">a closer look at how surnames get their meanings</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-bookmark-and-revisit-useful-resource/">a closer look at how to bookmark and revisit useful resource</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommen/">a closer look at how to evaluate online reviews and recommen</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini-2/">a closer look at how to tell explainer journalism from opini</a> 
+<a href="https://obesetuber.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
+<a href="https://obesetuber.com/a-closer-look-at-the-difference-between-skimming-and-deep-re-2/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://obesetuber.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://obesetuber.com/a-closer-look-at-what-to-look-for-in-a-good-news-website/">a closer look at what to look for in a good news website</a> 
+<a href="https://obesetuber.com/a-closer-look-at-why-context-matters-when-reading-online-2/">a closer look at why context matters when reading online 2</a> 
+<a href="https://obesetuber.com/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
+<a href="https://obesetuber.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find-2/">a closer look at why primary sources matter and how to find </a> 
+<a href="https://obesetuber.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find/">a closer look at why primary sources matter and how to find</a> 
+<a href="https://obesetuber.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://obesetuber.com/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://obesetuber.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://obesetuber.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://obesetuber.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://obesetuber.com/a-simple-framework-for-researching-any-topic-online-a-practical-guide/">a simple framework for researching any topic online a practi</a> 
 <a href="https://obesetuber.com/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
 <a href="https://obesetuber.com/aavot-app-the-honest-current-status/">aavot app the honest current status</a> 
@@ -79,6 +100,7 @@
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-18/">digital tools online resources a practical roundup 115 8 18</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-19/">digital tools online resources a practical roundup 115 8 19</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-2/">digital tools online resources a practical roundup 115 8 2</a> 
+<a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-20/">digital tools online resources a practical roundup 115 8 20</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-3/">digital tools online resources a practical roundup 115 8 3</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-4/">digital tools online resources a practical roundup 115 8 4</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-a-practical-roundup-115-8-5/">digital tools online resources a practical roundup 115 8 5</a> 
@@ -132,7 +154,9 @@
 <a href="https://obesetuber.com/digital-tools-online-resources-for-phone-speaker-fixes-115-8-2/">digital tools online resources for phone speaker fixes 115 8</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-phone-speaker-fixes-115-8-3/">digital tools online resources for phone speaker fixes 115 8</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-phone-speaker-fixes-115-8/">digital tools online resources for phone speaker fixes 115 8</a> 
+<a href="https://obesetuber.com/digital-tools-online-resources-for-poker-slots-resorts-115-8/">digital tools online resources for poker slots resorts 115 8</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-quran-duas-and-zakat-115-8/">digital tools online resources for quran duas and zakat 115 </a> 
+<a href="https://obesetuber.com/digital-tools-online-resources-for-safer-gambling-decisions-115-8/">digital tools online resources for safer gambling decisions </a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-smarter-city-life-115-8/">digital tools online resources for smarter city life 115 8</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-smarter-city-travel-115-8/">digital tools online resources for smarter city travel 115 8</a> 
 <a href="https://obesetuber.com/digital-tools-online-resources-for-smarter-crypto-cards-115-8/">digital tools online resources for smarter crypto cards 115 </a> 
@@ -685,6 +709,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-23/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-24/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-25/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-26/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-3/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-4/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-50-resources-worth-bookmarking-116-9-5/">guides reviews how tos 50 resources worth bookmarking 116 9 </a> 
@@ -725,6 +750,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-guide-to-online-choices-116-9/">guides reviews how tos a smarter guide to online choices 116</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-guide-to-online-reading-116-9/">guides reviews how tos a smarter guide to online reading 116</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-guide-to-online-research-116-9/">guides reviews how tos a smarter guide to online research 11</a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-reader-s-roundup-116-9/">guides reviews how tos a smarter reader s roundup 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-roundup-for-readers-116-9/">guides reviews how tos a smarter roundup for readers 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-way-to-learn-online-116-9/">guides reviews how tos a smarter way to learn online 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-way-to-read-online-116-9-2/">guides reviews how tos a smarter way to read online 116 9 2</a> 
@@ -757,6 +783,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-philippine-public-services-116-9/">guides reviews how tos for philippine public services 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-poetry-islam-and-aed-to-pkr-116-9/">guides reviews how tos for poetry islam and aed to pkr 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-red-sky-sun-and-dark-names-116-9/">guides reviews how tos for red sky sun and dark names 116 9</a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-satta-charts-and-teckjb-116-9/">guides reviews how tos for satta charts and teckjb 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-satta-matka-explained-116-9/">guides reviews how tos for satta matka explained 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-air-quality-choices-116-9/">guides reviews how tos for smarter air quality choices 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-blogger-outreach-116-9/">guides reviews how tos for smarter blogger outreach 116 9</a> 
@@ -775,30 +802,3 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-online-research-116-9/">guides reviews how tos for smarter online research 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-safer-online-reading-116-9/">guides reviews how tos for smarter safer online reading 116 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-seo-and-ai-search-116-9/">guides reviews how tos for smarter seo and ai search 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-seo-and-style-choices-116-9/">guides reviews how tos for smarter seo and style choices 116</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-travel-decisions-116-9/">guides reviews how tos for smarter travel decisions 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-urdu-poetry-and-better-learning-116-9/">guides reviews how tos for urdu poetry and better learning 1</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-zakat-and-baby-naming-decisions-116-9/">guides reviews how tos for zakat and baby naming decisions 1</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-how-to-read-online-content-well-116-9/">guides reviews how tos how to read online content well 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-instagram-and-indonesian-services-116-9/">guides reviews how tos instagram and indonesian services 116</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-lotteries-crypto-and-idioms-116-9/">guides reviews how tos lotteries crypto and idioms 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-practical-checks-for-everyday-life-116-9/">guides reviews how tos practical checks for everyday life 11</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-practical-resources-for-readers-116-9/">guides reviews how tos practical resources for readers 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-rare-names-zakat-and-shab-e-qadr-116-9/">guides reviews how tos rare names zakat and shab e qadr 116 </a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-read-research-and-browse-smarter-116-9/">guides reviews how tos read research and browse smarter 116 </a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-restore-your-phone-s-sound-116-9/">guides reviews how tos restore your phone s sound 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-smarter-ways-to-learn-online-116-9/">guides reviews how tos smarter ways to learn online 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-sports-betting-ages-and-ai-policy-116-9/">guides reviews how tos sports betting ages and ai policy 116</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-streaming-premiere-dates-decoded-116-9/">guides reviews how tos streaming premiere dates decoded 116 </a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-the-essential-reader-roundup-116-9/">guides reviews how tos the essential reader roundup 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-the-essential-resource-roundup-116-9/">guides reviews how tos the essential resource roundup 116 9</a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-the-essential-techvantor-roundup-116-9/">guides reviews how tos the essential techvantor roundup 116 </a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-the-sattapedia-satta-matka-guide-116-9/">guides reviews how tos the sattapedia satta matka guide 116 </a> 
-<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-your-practical-reading-roundup-116-9/">guides reviews how tos your practical reading roundup 116 9</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-and-apps-are-transforming-our-daily-lives-a-deep-dive/">how ai and apps are transforming our daily lives a deep dive</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
-<a href="https://oceaniccleaningservice.com/how-ai-powered-apps-are-transforming-our-digital-lives/">how ai powered apps are transforming our digital lives</a> 
-<a href="https://oceaniccleaningservice.com/how-backlink-discovery-and-indexing-actually-work/">how backlink discovery and indexing actually work</a> 
