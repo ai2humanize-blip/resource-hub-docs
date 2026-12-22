@@ -645,6 +645,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-28/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-29/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-30/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-5/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-50-resources-worth-bookmarkin-107-1-6/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -664,6 +665,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-industry-guide-107-1/">digital tools online resources a practical industry guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reading-guide-107-1/">digital tools online resources a practical reading guide 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-1/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-6/">digital tools online resources a practical research guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-10/">digital tools online resources a practical roundup 107 1 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-11/">digital tools online resources a practical roundup 107 1 11</a> 
@@ -758,6 +760,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-store-growth-107-1/">digital tools online resources for smarter store growth 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-travel-107-1/">digital tools online resources for smarter travel 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-tracking-new-releases-107-1/">digital tools online resources for tracking new releases 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-learn-verify-organize-107-1/">digital tools online resources learn verify organize 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-learn-and-decide-107-1/">digital tools online resources read learn and decide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-research-learn-107-1/">digital tools online resources read research learn 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right-2/">getting how to tell if a website is trustworthy right 2</a> 
 <a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
 <a href="https://madeleine-dore.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
-<a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
-<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
-<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 

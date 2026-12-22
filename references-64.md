@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
+<a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://madeleine-dore.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
 <a href="https://madeleine-dore.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://madeleine-dore.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-browsing-108-5/">digital tools online resources for smarter browsing 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-crypto-research-108-5/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-learning-108-5/">digital tools online resources for smarter learning 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-and-research-108-5/">digital tools online resources for smarter news and research</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-news-reading-108-5/">digital tools online resources for smarter news reading 108 </a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-online-learning-108-5-2/">digital tools online resources for smarter online learning 1</a> 
