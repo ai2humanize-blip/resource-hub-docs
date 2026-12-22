@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-70.md) · [‹ prev](references-68.md)
 
+<a href="https://moneynewsweb.co.in/understanding-hogatoga-a-practical-guide/">understanding hogatoga a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-how-search-engines-rank-pages-and-why-it-matte/">understanding how search engines rank pages and why it matte</a> 
+<a href="https://moneynewsweb.co.in/understanding-how-search-engines-rank-pages-the-basics/">understanding how search engines rank pages the basics</a> 
+<a href="https://moneynewsweb.co.in/understanding-how-search-engines-rank-pages/">understanding how search engines rank pages</a> 
+<a href="https://moneynewsweb.co.in/understanding-janibd-a-practical-guide/">understanding janibd a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-litigationlawyer-a-practical-guide/">understanding litigationlawyer a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-newsrealtors-a-practical-guide/">understanding newsrealtors a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-optimistindia-a-practical-guide/">understanding optimistindia a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-oxpoll-a-practical-guide/">understanding oxpoll a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-quikconsolecom-a-practical-guide/">understanding quikconsolecom a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-sabiguide-a-practical-guide/">understanding sabiguide a practical guide</a> 
+<a href="https://moneynewsweb.co.in/understanding-serpinsight-a-practical-guide/">understanding serpinsight a practical guide</a> 
 <a href="https://moneynewsweb.co.in/understanding-staycluedup-a-practical-guide/">understanding staycluedup a practical guide</a> 
 <a href="https://moneynewsweb.co.in/understanding-techvantor-a-practical-guide/">understanding techvantor a practical guide</a> 
 <a href="https://moneynewsweb.co.in/understanding-the-air-quality-index-aqi-and-what-it-measures/">understanding the air quality index aqi and what it measures</a> 
@@ -790,15 +802,3 @@
 <a href="https://myclassnews.it.com/how-to-play-at-casinos-without-spelpaus-restrictions/">how to play at casinos without spelpaus restrictions</a> 
 <a href="https://myclassnews.it.com/how-to-read-choghadiya-and-auspicious-daily-timings/">how to read choghadiya and auspicious daily timings</a> 
 <a href="https://myclassnews.it.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui-2/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://myclassnews.it.com/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://myclassnews.it.com/how-to-read-the-news-without-getting-overwhelmed-the-basics/">how to read the news without getting overwhelmed the basics</a> 
-<a href="https://myclassnews.it.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
-<a href="https://myclassnews.it.com/how-to-safely-follow-an-app-that-s-still-in-development-2/">how to safely follow an app that s still in development 2</a> 
-<a href="https://myclassnews.it.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
-<a href="https://myclassnews.it.com/how-to-spot-low-quality-content-online-and-why-it-matters/">how to spot low quality content online and why it matters</a> 
-<a href="https://myclassnews.it.com/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
-<a href="https://myclassnews.it.com/how-to-stay-ahead-with-the-latest-sports-news-and-analysis/">how to stay ahead with the latest sports news and analysis</a> 
-<a href="https://myclassnews.it.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
-<a href="https://myclassnews.it.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://myclassnews.it.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://myclassnews.it.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 

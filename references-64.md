@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right-2/">getting how to tell if a website is trustworthy right 2</a> 
+<a href="https://madeleine-dore.com/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
 <a href="https://madeleine-dore.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
 <a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
 <a href="https://madeleine-dore.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-for-government-services-108-5/">digital tools online resources for government services 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-number-games-in-india-108-5/">digital tools online resources for number games in india 108</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-play-charts-results-108-5/">digital tools online resources for play charts results 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-browsing-108-5/">digital tools online resources for smarter browsing 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-crypto-research-108-5/">digital tools online resources for smarter crypto research 1</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-smarter-learning-108-5/">digital tools online resources for smarter learning 108 5</a> 
