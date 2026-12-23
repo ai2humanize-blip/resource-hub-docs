@@ -2,6 +2,30 @@
 
 [index](README.md) · [next ›](references-76.md) · [‹ prev](references-74.md)
 
+<a href="https://obesetuber.com/why-niche-blogs-still-matter-a-practical-guide/">why niche blogs still matter a practical guide</a> 
+<a href="https://obesetuber.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
+<a href="https://obesetuber.com/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
+<a href="https://obesetuber.com/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
+<a href="https://oceaniccleaningservice.com/5-proven-strategies-to-skyrocket-your-website-s-seo-ranking/">5 proven strategies to skyrocket your website s seo ranking</a> 
+<a href="https://oceaniccleaningservice.com/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-building-a-healthy-daily-reading-habit-2/">a closer look at building a healthy daily reading habit 2</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic/">a closer look at how to find balanced coverage of a topic</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides-2/">a closer look at how to get the most out of online guides 2</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-get-the-most-out-of-online-guides/">a closer look at how to get the most out of online guides</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-how-to-use-the-web-to-learn-a-new-skill/">a closer look at how to use the web to learn a new skill</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 
+<a href="https://oceaniccleaningservice.com/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
+<a href="https://oceaniccleaningservice.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://oceaniccleaningservice.com/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://oceaniccleaningservice.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://oceaniccleaningservice.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://oceaniccleaningservice.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://oceaniccleaningservice.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
 <a href="https://oceaniccleaningservice.com/a-simple-framework-for-researching-any-topic-online-a-quick/">a simple framework for researching any topic online a quick</a> 
 <a href="https://oceaniccleaningservice.com/a-simple-framework-for-researching-any-topic-online-and-why-2/">a simple framework for researching any topic online and why </a> 
@@ -130,6 +154,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-guide-to-online-research-116-9/">guides reviews how tos a smarter guide to online research 11</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-reader-s-roundup-116-9/">guides reviews how tos a smarter reader s roundup 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-roundup-for-readers-116-9/">guides reviews how tos a smarter roundup for readers 116 9</a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-scenefordummies-roundup-116-9/">guides reviews how tos a smarter scenefordummies roundup 116</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-tashbazzi-roundup-116-9/">guides reviews how tos a smarter tashbazzi roundup 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-way-to-learn-online-116-9/">guides reviews how tos a smarter way to learn online 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-a-smarter-way-to-read-online-116-9-2/">guides reviews how tos a smarter way to read online 116 9 2</a> 
@@ -168,6 +193,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-blogger-outreach-116-9/">guides reviews how tos for smarter blogger outreach 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-consumer-decisions-116-9/">guides reviews how tos for smarter consumer decisions 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-crypto-decisions-116-9/">guides reviews how tos for smarter crypto decisions 116 9</a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-digital-decisions-116-9/">guides reviews how tos for smarter digital decisions 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-everyday-decisions-116-9/">guides reviews how tos for smarter everyday decisions 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-internet-reading-116-9-2/">guides reviews how tos for smarter internet reading 116 9 2</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-for-smarter-internet-reading-116-9-3/">guides reviews how tos for smarter internet reading 116 9 3</a> 
@@ -193,6 +219,7 @@
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-rare-names-zakat-and-shab-e-qadr-116-9/">guides reviews how tos rare names zakat and shab e qadr 116 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-read-research-and-browse-smarter-116-9/">guides reviews how tos read research and browse smarter 116 </a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-restore-your-phone-s-sound-116-9/">guides reviews how tos restore your phone s sound 116 9</a> 
+<a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-scenefordummies-and-newzcryptos-116-9/">guides reviews how tos scenefordummies and newzcryptos 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-smarter-ways-to-learn-online-116-9/">guides reviews how tos smarter ways to learn online 116 9</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-sports-betting-ages-and-ai-policy-116-9/">guides reviews how tos sports betting ages and ai policy 116</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-how-tos-staycluedup-and-getgabay-116-9/">guides reviews how tos staycluedup and getgabay 116 9</a> 
@@ -775,30 +802,3 @@
 <a href="https://palacsintarecept.hu.net/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-why-niche-blogs-still-matter/">what to know about why niche blogs still matter</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
-<a href="https://palacsintarecept.hu.net/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
-<a href="https://palacsintarecept.hu.net/what-to-look-for-in-a-good-news-website-explained-simply-2/">what to look for in a good news website explained simply 2</a> 
-<a href="https://palacsintarecept.hu.net/what-to-look-for-in-a-good-news-website-explained-simply/">what to look for in a good news website explained simply</a> 
-<a href="https://palacsintarecept.hu.net/what-to-look-for-when-evaluating-a-link-building-service/">what to look for when evaluating a link building service</a> 
-<a href="https://palacsintarecept.hu.net/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://palacsintarecept.hu.net/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
-<a href="https://palacsintarecept.hu.net/why-context-matters-when-reading-online-and-why-it-matters-2/">why context matters when reading online and why it matters 2</a> 
-<a href="https://palacsintarecept.hu.net/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
-<a href="https://palacsintarecept.hu.net/why-context-matters-when-reading-online-explained-simply/">why context matters when reading online explained simply</a> 
-<a href="https://palacsintarecept.hu.net/why-context-matters-when-reading-online/">why context matters when reading online</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-a-practical-guide/">why niche blogs still matter a practical guide</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-a-quick-guide-2/">why niche blogs still matter a quick guide 2</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-explained-simply-2/">why niche blogs still matter explained simply 2</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
-<a href="https://palacsintarecept.hu.net/why-niche-blogs-still-matter-the-basics/">why niche blogs still matter the basics</a> 
-<a href="https://palacsintarecept.hu.net/why-primary-sources-matter-and-how-to-find-them-a-practical/">why primary sources matter and how to find them a practical</a> 
-<a href="https://palacsintarecept.hu.net/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
-<a href="https://papaya-blini-d4f131.netlify.app/footyntel.html">footyntel</a> 
-<a href="https://paper.wf/1mother/a-reading-list-of-independent-news-and-finance-sites">a reading list of independent news and finance sites</a> 
-<a href="https://paper.wf/1mother/a-useful-resource-what-to-do-after-a-data-breach">a useful resource what to do after a data breach</a> 
-<a href="https://paper.wf/1mother/independent-crypto-and-finance-publications-to-bookmark">independent crypto and finance publications to bookmark</a> 
-<a href="https://paper.wf/1mother/independent-websites-worth-bookmarking">independent websites worth bookmarking</a> 
-<a href="https://paper.wf/1mother/more-independent-websites-worth-exploring">more independent websites worth exploring</a> 
-<a href="https://paper.wf/1mother/useful-independent-sites-tools-and-crypto-resources">useful independent sites tools and crypto resources</a> 
-<a href="https://pastebin.com/0FQdJ0Br">0FQdJ0Br</a> 

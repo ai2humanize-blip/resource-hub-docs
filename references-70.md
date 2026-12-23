@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-71.md) · [‹ prev](references-69.md)
 
+<a href="https://myclassnews.it.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
+<a href="https://myclassnews.it.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
+<a href="https://myclassnews.it.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
+<a href="https://myclassnews.it.com/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
+<a href="https://myclassnews.it.com/getting-why-context-matters-when-reading-online-right/">getting why context matters when reading online right</a> 
+<a href="https://myclassnews.it.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://myclassnews.it.com/guides-reviews-how-tos-a-smarter-resource-roundup-34-6/">guides reviews how tos a smarter resource roundup 34 6</a> 
+<a href="https://myclassnews.it.com/how-ai-and-machine-learning-are-transforming-everyday-apps-f/">how ai and machine learning are transforming everyday apps f</a> 
+<a href="https://myclassnews.it.com/how-ai-generated-news-is-transforming-journalism-opportuniti/">how ai generated news is transforming journalism opportuniti</a> 
+<a href="https://myclassnews.it.com/how-ai-is-transforming-news-consumption-and-analysis-in-2023/">how ai is transforming news consumption and analysis in 2023</a> 
+<a href="https://myclassnews.it.com/how-ai-powered-apps-are-transforming-daily-life-and-work/">how ai powered apps are transforming daily life and work</a> 
+<a href="https://myclassnews.it.com/how-ai-powered-apps-are-transforming-everyday-life-2/">how ai powered apps are transforming everyday life 2</a> 
 <a href="https://myclassnews.it.com/how-ai-powered-apps-are-transforming-everyday-life/">how ai powered apps are transforming everyday life</a> 
 <a href="https://myclassnews.it.com/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
 <a href="https://myclassnews.it.com/how-classic-card-games-are-played/">how classic card games are played</a> 
@@ -721,6 +733,7 @@
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-blockchain-roundup-112-5/">business finance productivity a practical blockchain roundup</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-casino-guide-112-5/">business finance productivity a practical casino guide 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-crypto-guide-112-5-2/">business finance productivity a practical crypto guide 112 5</a> 
+<a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-crypto-guide-112-5-3/">business finance productivity a practical crypto guide 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-crypto-guide-112-5/">business finance productivity a practical crypto guide 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-crypto-round-up-112-5/">business finance productivity a practical crypto round up 11</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-crypto-roundup-112-5-2/">business finance productivity a practical crypto roundup 112</a> 
@@ -789,16 +802,3 @@
 <a href="https://myfitbodygoals.com/business-finance-productivity-an-india-jobs-roadmap-112-5/">business finance productivity an india jobs roadmap 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-apps-security-and-cash-112-5/">business finance productivity apps security and cash 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-bitcoin-and-etf-insights-112-5/">business finance productivity bitcoin and etf insights 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-bitcoin-and-web3-guide-112-5/">business finance productivity bitcoin and web3 guide 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-bitcoin-etf-and-pi-outlook-112-5/">business finance productivity bitcoin etf and pi outlook 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-bitcoin-xrp-crypto-guides-112-5/">business finance productivity bitcoin xrp crypto guides 112 </a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-camo-crypt-and-up-satta-king-112-5/">business finance productivity camo crypt and up satta king 1</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-careers-and-legal-news-112-10/">business finance productivity careers and legal news 112 10</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-etf-insights-112-5/">business finance productivity crypto and etf insights 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-fintech-guide-112-5/">business finance productivity crypto and fintech guide 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-gme-signals-112-5/">business finance productivity crypto and gme signals 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-market-insights-112-5/">business finance productivity crypto and market insights 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-market-signals-112-5/">business finance productivity crypto and market signals 112 </a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-and-stock-watch-112-5/">business finance productivity crypto and stock watch 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-betting-and-art-112-5/">business finance productivity crypto betting and art 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-crypto-decisions-explained-112-5-2/">business finance productivity crypto decisions explained 112</a> 
