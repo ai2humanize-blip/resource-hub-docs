@@ -724,6 +724,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-better-polls-and-research-107-1/">digital tools online resources for better polls and research</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-bitcoin-product-filings-107-1/">digital tools online resources for bitcoin product filings 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-bitcoin-research-107-1/">digital tools online resources for bitcoin research 107 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-celebrity-research-107-1/">digital tools online resources for celebrity research 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-consensus-and-smart-audit-107-1/">digital tools online resources for consensus and smart audit</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-and-privacy-107-1/">digital tools online resources for crypto and privacy 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-crypto-market-insight-107-1/">digital tools online resources for crypto market insight 107</a> 
@@ -751,6 +752,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-3/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-4/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-5/">digital tools online resources for smarter crypto research 1</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1-6/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-crypto-research-107-1/">digital tools online resources for smarter crypto research 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-everyday-decision-107-1/">digital tools online resources for smarter everyday decision</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-learning-107-1/">digital tools online resources for smarter learning 107 1</a> 
@@ -765,6 +767,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-store-growth-107-1/">digital tools online resources for smarter store growth 107 </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-smarter-travel-107-1/">digital tools online resources for smarter travel 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-for-tracking-new-releases-107-1/">digital tools online resources for tracking new releases 107</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-for-work-learning-and-play-107-1/">digital tools online resources for work learning and play 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-learn-verify-organize-107-1/">digital tools online resources learn verify organize 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-play-learn-stay-safe-107-1/">digital tools online resources play learn stay safe 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-read-learn-and-decide-107-1/">digital tools online resources read learn and decide 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
 <a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
 <a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
-<a href="https://madeleine-dore.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-2/">getting how to get the most out of online guides right 2</a> 
-<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-3/">getting how to get the most out of online guides right 3</a> 

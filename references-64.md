@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-2/">getting how to get the most out of online guides right 2</a> 
+<a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-3/">getting how to get the most out of online guides right 3</a> 
 <a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
 <a href="https://madeleine-dore.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
 <a href="https://madeleine-dore.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-news-habits-108-10/">digital tools online resources for better news habits 108 10</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-reading-108-5/">digital tools online resources for better online reading 108</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-research-108-5/">digital tools online resources for better online research 10</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-display-advertising-108-5/">digital tools online resources for display advertising 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-everyday-nigerian-tasks-108-5/">digital tools online resources for everyday nigerian tasks 1</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-gambling-and-crypto-108-5/">digital tools online resources for gambling and crypto 108 5</a> 
