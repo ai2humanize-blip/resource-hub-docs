@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
+<a href="https://madeleine-dore.com/exploring-the-world-of-guides-reviews-how-tos-from-coffee-to-107-8/">exploring the world of guides reviews how tos from coffee to</a> 
+<a href="https://madeleine-dore.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
 <a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
 <a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
@@ -607,6 +610,7 @@
 <a href="https://marketingslave.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
 <a href="https://marketingslave.com/bettingagescom-net-resource-3/">bettingagescom net resource 3</a> 
 <a href="https://marketingslave.com/bitcoin-guides-reviews-how-tos-a-smarter-reader-s-roundup-108-2/">bitcoin guides reviews how tos a smarter reader s roundup 10</a> 
+<a href="https://marketingslave.com/blogsternation-guides-reviews-how-tos-a-practical-roundup-108-2/">blogsternation guides reviews how tos a practical roundup 10</a> 
 <a href="https://marketingslave.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://marketingslave.com/boosting-productivity-top-apps-for-managing-your-digital-lif/">boosting productivity top apps for managing your digital lif</a> 
 <a href="https://marketingslave.com/boosting-your-business-and-personal-finance-with-strategic-m/">boosting your business and personal finance with strategic m</a> 
@@ -798,7 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-way-to-learn-108-5-2/">digital tools online resources a smarter way to learn 108 5 </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-way-to-learn-108-5-3/">digital tools online resources a smarter way to learn 108 5 </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-way-to-learn-108-5/">digital tools online resources a smarter way to learn 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-web-guide-108-5-2/">digital tools online resources a smarter web guide 108 5 2</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-web-guide-108-5/">digital tools online resources a smarter web guide 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-crypto-bitcoin-casino-guides-108-10/">digital tools online resources crypto bitcoin casino guides </a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-essential-roundup-guide-108-5/">digital tools online resources essential roundup guide 108 5</a> 

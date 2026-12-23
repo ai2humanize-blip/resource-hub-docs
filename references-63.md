@@ -666,6 +666,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-decision-guide-107-1/">digital tools online resources a practical decision guide 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-field-guide-107-1/">digital tools online resources a practical field guide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-industry-guide-107-1/">digital tools online resources a practical industry guide 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-palette-press-gui-107-1/">digital tools online resources a practical palette press gui</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reader-roundup-107-1/">digital tools online resources a practical reader roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-reading-guide-107-1/">digital tools online resources a practical reading guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-research-guide-107-1/">digital tools online resources a practical research guide 10</a> 
@@ -694,6 +695,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-guide-107-1/">digital tools online resources a practical roundup guide 107</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safar-guide-107-1/">digital tools online resources a practical safar guide 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-safety-roundup-107-1/">digital tools online resources a practical safety roundup 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-shopping-roundup-107-1/">digital tools online resources a practical shopping roundup </a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-token-times-round-107-1/">digital tools online resources a practical token times round</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-everyday-toolkit-107-1/">digital tools online resources a smarter everyday toolkit 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-smarter-reading-guide-107-1-2/">digital tools online resources a smarter reading guide 107 1</a> 
@@ -780,6 +782,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-satta-result-and-chart-roundu-107-1/">digital tools online resources satta result and chart roundu</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-smart-crypto-roundup-107-1/">digital tools online resources smart crypto roundup 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-the-blogsternation-roundup-107-1/">digital tools online resources the blogsternation roundup 10</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-the-haunted-palace-roundup-107-1/">digital tools online resources the haunted palace roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-worth-exploring-today-107-1/">digital tools online resources worth exploring today 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-write-for-us-and-consensus-gu-107-1/">digital tools online resources write for us and consensus gu</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-your-practical-roundup-107-1/">digital tools online resources your practical roundup 107 1</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/exploring-the-future-of-news-ai-trends-and-reliable-sources-107-8/">exploring the future of news ai trends and reliable sources </a> 
 <a href="https://madeleine-dore.com/exploring-the-intersection-of-business-finance-and-productiv-107-10/">exploring the intersection of business finance and productiv</a> 
 <a href="https://madeleine-dore.com/exploring-the-intersection-of-business-finance-productivity-107-10/">exploring the intersection of business finance productivity </a> 
-<a href="https://madeleine-dore.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
-<a href="https://madeleine-dore.com/exploring-the-world-of-guides-reviews-how-tos-from-coffee-to-107-8/">exploring the world of guides reviews how tos from coffee to</a> 
-<a href="https://madeleine-dore.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
