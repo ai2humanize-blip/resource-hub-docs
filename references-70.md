@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-71.md) · [‹ prev](references-69.md)
 
+<a href="https://myclassnews.it.com/gender-neutral-baby-names-explained-and-why-it-matters/">gender neutral baby names explained and why it matters</a> 
+<a href="https://myclassnews.it.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://myclassnews.it.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
+<a href="https://myclassnews.it.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://myclassnews.it.com/getting-how-to-avoid-misinformation-and-hype-right-2/">getting how to avoid misinformation and hype right 2</a> 
+<a href="https://myclassnews.it.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
+<a href="https://myclassnews.it.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
+<a href="https://myclassnews.it.com/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
+<a href="https://myclassnews.it.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://myclassnews.it.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://myclassnews.it.com/getting-how-to-spot-low-quality-content-online-right/">getting how to spot low quality content online right</a> 
+<a href="https://myclassnews.it.com/getting-simple-habits-of-a-smart-internet-reader-right/">getting simple habits of a smart internet reader right</a> 
 <a href="https://myclassnews.it.com/getting-understanding-digital-literacy-right-2/">getting understanding digital literacy right 2</a> 
 <a href="https://myclassnews.it.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://myclassnews.it.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
@@ -756,9 +768,11 @@
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-digital-guide-112-5/">business finance productivity a practical digital guide 112 </a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-field-guide-112-5/">business finance productivity a practical field guide 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-global-roundup-112-5/">business finance productivity a practical global roundup 112</a> 
+<a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-growth-playbook-112-5-2/">business finance productivity a practical growth playbook 11</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-growth-playbook-112-5/">business finance productivity a practical growth playbook 11</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-growth-roundup-112-5/">business finance productivity a practical growth roundup 112</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-guide-for-better-w-112-5/">business finance productivity a practical guide for better w</a> 
+<a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-guide-to-digital-l-112-5/">business finance productivity a practical guide to digital l</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-industry-guide-112-5/">business finance productivity a practical industry guide 112</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-industry-roundup-112-5/">business finance productivity a practical industry roundup 1</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-market-roundup-112-5-2/">business finance productivity a practical market roundup 112</a> 
@@ -788,17 +802,3 @@
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-practical-workday-toolkit-112-5/">business finance productivity a practical workday toolkit 11</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-round-up-that-pays-off-112-5/">business finance productivity a round up that pays off 112 5</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-a-safe-crypto-roadmap-112-5/">business finance productivity a safe crypto roadmap 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-crypto-casino-guide-112-5/">business finance productivity a smarter crypto casino guide </a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-daily-toolkit-112-5/">business finance productivity a smarter daily toolkit 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-decision-guide-112-5-2/">business finance productivity a smarter decision guide 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-decision-guide-112-5/">business finance productivity a smarter decision guide 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-decision-roundup-112-5-2/">business finance productivity a smarter decision roundup 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-decision-roundup-112-5/">business finance productivity a smarter decision roundup 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-digital-money-guide-112-5/">business finance productivity a smarter digital money guide </a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-headline-roundup-112-5/">business finance productivity a smarter headline roundup 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-a-smarter-market-outlook-112-5/">business finance productivity a smarter market outlook 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-ai-news-and-wellness-guide-112-10/">business finance productivity ai news and wellness guide 112</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-an-ecommerce-decision-guide-112-5/">business finance productivity an ecommerce decision guide 11</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-an-india-jobs-roadmap-112-5/">business finance productivity an india jobs roadmap 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-apps-security-and-cash-112-5/">business finance productivity apps security and cash 112 5</a> 
-<a href="https://myfitbodygoals.com/business-finance-productivity-bitcoin-and-etf-insights-112-5/">business finance productivity bitcoin and etf insights 112 5</a> 
