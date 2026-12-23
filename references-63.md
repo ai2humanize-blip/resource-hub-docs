@@ -674,6 +674,8 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-11/">digital tools online resources a practical roundup 107 1 11</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-12/">digital tools online resources a practical roundup 107 1 12</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-13/">digital tools online resources a practical roundup 107 1 13</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-14/">digital tools online resources a practical roundup 107 1 14</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-15/">digital tools online resources a practical roundup 107 1 15</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-2/">digital tools online resources a practical roundup 107 1 2</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-3/">digital tools online resources a practical roundup 107 1 3</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-a-practical-roundup-107-1-4/">digital tools online resources a practical roundup 107 1 4</a> 
@@ -780,6 +782,7 @@
 <a href="https://madeleine-dore.com/digital-tools-online-resources-the-blogsternation-roundup-107-1/">digital tools online resources the blogsternation roundup 10</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-worth-exploring-today-107-1/">digital tools online resources worth exploring today 107 1</a> 
 <a href="https://madeleine-dore.com/digital-tools-online-resources-write-for-us-and-consensus-gu-107-1/">digital tools online resources write for us and consensus gu</a> 
+<a href="https://madeleine-dore.com/digital-tools-online-resources-your-practical-roundup-107-1/">digital tools online resources your practical roundup 107 1</a> 
 <a href="https://madeleine-dore.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
 <a href="https://madeleine-dore.com/discover-the-best-digital-tools-online-resources-for-success-107-1/">discover the best digital tools online resources for success</a> 
 <a href="https://madeleine-dore.com/discover-unique-event-ideas-and-expert-planning-tips-for-mem-107-8/">discover unique event ideas and expert planning tips for mem</a> 
@@ -799,6 +802,3 @@
 <a href="https://madeleine-dore.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
 <a href="https://madeleine-dore.com/exploring-the-world-of-guides-reviews-how-tos-from-coffee-to-107-8/">exploring the world of guides reviews how tos from coffee to</a> 
 <a href="https://madeleine-dore.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
-<a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 

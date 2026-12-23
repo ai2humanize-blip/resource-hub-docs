@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-65.md) · [‹ prev](references-63.md)
 
+<a href="https://madeleine-dore.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
+<a href="https://madeleine-dore.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://madeleine-dore.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
 <a href="https://madeleine-dore.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
 <a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-2/">getting how to get the most out of online guides right 2</a> 
 <a href="https://madeleine-dore.com/getting-how-to-get-the-most-out-of-online-guides-right-3/">getting how to get the most out of online guides right 3</a> 
@@ -799,6 +802,3 @@
 <a href="https://marketingslave.com/digital-tools-online-resources-a-smarter-web-guide-108-5/">digital tools online resources a smarter web guide 108 5</a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-crypto-bitcoin-casino-guides-108-10/">digital tools online resources crypto bitcoin casino guides </a> 
 <a href="https://marketingslave.com/digital-tools-online-resources-essential-roundup-guide-108-5/">digital tools online resources essential roundup guide 108 5</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-better-news-habits-108-10/">digital tools online resources for better news habits 108 10</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-reading-108-5/">digital tools online resources for better online reading 108</a> 
-<a href="https://marketingslave.com/digital-tools-online-resources-for-better-online-research-108-5/">digital tools online resources for better online research 10</a> 
