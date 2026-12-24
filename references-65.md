@@ -592,6 +592,7 @@
 <a href="https://marketingslave.com/web-tech-content-a-guide-to-reading-online-smarter-108-6/">web tech content a guide to reading online smarter 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-digital-life-108-6/">web tech content a practical guide to better digital life 10</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-online-reading-108-6/">web tech content a practical guide to better online reading </a> 
+<a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-online-research-108-1/">web tech content a practical guide to better online research</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-better-research-108-6/">web tech content a practical guide to better research 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-reading-108-6/">web tech content a practical guide to online reading 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-a-practical-guide-to-online-research-108-6/">web tech content a practical guide to online research 108 6</a> 
@@ -616,6 +617,8 @@
 <a href="https://marketingslave.com/web-tech-content-a-smarter-guide-to-research-online-108-6/">web tech content a smarter guide to research online 108 6</a> 
 <a href="https://marketingslave.com/web-tech-content-crypto-cards-tutuapp-haunted-palace-108-1/">web tech content crypto cards tutuapp haunted palace 108 1</a> 
 <a href="https://marketingslave.com/web-tech-content-how-to-read-learn-and-browse-smarter-108-6/">web tech content how to read learn and browse smarter 108 6</a> 
+<a href="https://marketingslave.com/web-tech-content-roundup-guides-sources-and-signals-108-1/">web tech content roundup guides sources and signals 108 1</a> 
+<a href="https://marketingslave.com/web-tech-content-roundup-tools-facts-and-digital-culture-108-1/">web tech content roundup tools facts and digital culture 108</a> 
 <a href="https://marketingslave.com/web-tech-content-shopwowwee-and-sea-breeze-roundup-108-1/">web tech content shopwowwee and sea breeze roundup 108 1</a> 
 <a href="https://marketingslave.com/what-makes-a-website-easy-and-pleasant-to-read/">what makes a website easy and pleasant to read</a> 
 <a href="https://marketingslave.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui-2/">what makes an explainer article genuinely useful a quick gui</a> 
@@ -799,6 +802,3 @@
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-reading-guide-109-3-3/">business finance productivity a smarter reading guide 109 3 </a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-reading-guide-109-3/">business finance productivity a smarter reading guide 109 3</a> 
 <a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-reading-roundup-109-3/">business finance productivity a smarter reading roundup 109 </a> 
-<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-research-guide-109-3/">business finance productivity a smarter research guide 109 3</a> 
-<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-research-playbook-109-3/">business finance productivity a smarter research playbook 10</a> 
-<a href="https://marlonwayansnetworth.com/business-finance-productivity-a-smarter-way-to-read-online-109-3/">business finance productivity a smarter way to read online 1</a> 
