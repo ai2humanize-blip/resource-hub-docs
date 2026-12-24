@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-74.md) · [‹ prev](references-72.md)
 
+<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-tell-explainer-journalism-from-opinion/">a closer look at how to tell explainer journalism from opini</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://newslikeyou.com.se/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://newslikeyou.com.se/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://newslikeyou.com.se/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://newslikeyou.com.se/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://newslikeyou.com.se/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://newslikeyou.com.se/air-quality-in-hyderabad-understanding-the-daily-readings/">air quality in hyderabad understanding the daily readings</a> 
 <a href="https://newslikeyou.com.se/arcenturf-co-resource-1/">arcenturf co resource 1</a> 
 <a href="https://newslikeyou.com.se/bettingagescom-net-resource-1/">bettingagescom net resource 1</a> 
 <a href="https://newslikeyou.com.se/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
@@ -790,15 +802,3 @@
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-5/">web tech content 50 resources worth bookmarking 114 10 5</a> 
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-6/">web tech content 50 resources worth bookmarking 114 10 6</a> 
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-7/">web tech content 50 resources worth bookmarking 114 10 7</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-8/">web tech content 50 resources worth bookmarking 114 10 8</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-9/">web tech content 50 resources worth bookmarking 114 10 9</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10/">web tech content 50 resources worth bookmarking 114 10</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-5/">web tech content 50 resources worth bookmarking 114 5</a> 
-<a href="https://newswada.com/web-tech-content-a-beginner-s-guide-to-better-websites-114-10/">web tech content a beginner s guide to better websites 114 1</a> 
-<a href="https://newswada.com/web-tech-content-a-beginner-s-guide-to-crypto-and-blockchain-114-10/">web tech content a beginner s guide to crypto and blockchain</a> 
-<a href="https://newswada.com/web-tech-content-a-guide-to-live-crypto-market-data-114-5/">web tech content a guide to live crypto market data 114 5</a> 
-<a href="https://newswada.com/web-tech-content-a-guide-to-understanding-legal-news-114-10/">web tech content a guide to understanding legal news 114 10</a> 
-<a href="https://newswada.com/web-tech-content-a-practical-guide-for-safer-digital-life-114-10/">web tech content a practical guide for safer digital life 11</a> 
-<a href="https://newswada.com/web-tech-content-a-practical-guide-for-smart-readers-114-10/">web tech content a practical guide for smart readers 114 10</a> 
-<a href="https://newswada.com/web-tech-content-a-practical-guide-to-better-online-reading-114-10-2/">web tech content a practical guide to better online reading </a> 
-<a href="https://newswada.com/web-tech-content-a-practical-guide-to-better-online-reading-114-10-3/">web tech content a practical guide to better online reading </a> 

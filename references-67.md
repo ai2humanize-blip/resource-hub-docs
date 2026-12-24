@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-68.md) · [‹ prev](references-66.md)
 
+<a href="https://metromsk.se.net/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations-a-quick-g/">how to evaluate online reviews and recommendations a quick g</a> 
 <a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
 <a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
 <a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
@@ -209,6 +212,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-digital-guide-110-7/">business finance productivity a practical digital guide 110 </a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-digital-playbook-110-7/">business finance productivity a practical digital playbook 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-learning-guide-110-7/">business finance productivity a practical learning guide 110</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-reading-guide-110-2/">business finance productivity a practical reading guide 110 </a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-reading-guide-110-7-2/">business finance productivity a practical reading guide 110 </a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-reading-guide-110-7/">business finance productivity a practical reading guide 110 </a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-resource-roundup-110-7-2/">business finance productivity a practical resource roundup 1</a> 
@@ -228,6 +232,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-internet-guide-110-7/">business finance productivity a smarter internet guide 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-news-guide-110-7-2/">business finance productivity a smarter news guide 110 7 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-news-guide-110-7/">business finance productivity a smarter news guide 110 7</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-2-2/">business finance productivity a smarter online guide 110 2 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-2/">business finance productivity a smarter online guide 110 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-7-10/">business finance productivity a smarter online guide 110 7 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-7-11/">business finance productivity a smarter online guide 110 7 1</a> 
@@ -248,6 +253,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-reading-guide-110-7/">business finance productivity a smarter reading guide 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-research-guide-110-7/">business finance productivity a smarter research guide 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-research-playbook-110-7/">business finance productivity a smarter research playbook 11</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-research-routine-110-2/">business finance productivity a smarter research routine 110</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-way-to-learn-110-7/">business finance productivity a smarter way to learn 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-way-to-read-online-110-7-2/">business finance productivity a smarter way to read online 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-way-to-read-online-110-7/">business finance productivity a smarter way to read online 1</a> 
@@ -796,9 +802,3 @@
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-essential-resources-110-4/">web tech content a practical guide to essential resources 11</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-essential-site-pages-110-4/">web tech content a practical guide to essential site pages 1</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-etherelysium-110-4/">web tech content a practical guide to etherelysium 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-everyday-tech-110-4/">web tech content a practical guide to everyday tech 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-getting-out-of-debt-110-4/">web tech content a practical guide to getting out of debt 11</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-growth-and-finance-110-4/">web tech content a practical guide to growth and finance 110</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-modern-learning-110-4/">web tech content a practical guide to modern learning 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-online-research-110-4/">web tech content a practical guide to online research 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-reading-online-110-4-2/">web tech content a practical guide to reading online 110 4 2</a> 
