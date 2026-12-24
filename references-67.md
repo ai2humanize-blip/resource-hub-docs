@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-68.md) · [‹ prev](references-66.md)
 
+<a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations-explained/">how to evaluate online reviews and recommendations explained</a> 
+<a href="https://metromsk.se.net/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
+<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
 <a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
 <a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-explained-simply-2/">how to fact check something in five minutes explained simply</a> 
 <a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
@@ -211,6 +214,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-resource-roundup-110-7-2/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-resource-roundup-110-7-3/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-resource-roundup-110-7/">business finance productivity a practical resource roundup 1</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-roundup-110-2/">business finance productivity a practical roundup 110 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-site-roundup-110-7-2/">business finance productivity a practical site roundup 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-site-roundup-110-7-3/">business finance productivity a practical site roundup 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-practical-site-roundup-110-7/">business finance productivity a practical site roundup 110 7</a> 
@@ -224,6 +228,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-internet-guide-110-7/">business finance productivity a smarter internet guide 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-news-guide-110-7-2/">business finance productivity a smarter news guide 110 7 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-news-guide-110-7/">business finance productivity a smarter news guide 110 7</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-2/">business finance productivity a smarter online guide 110 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-7-10/">business finance productivity a smarter online guide 110 7 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-7-11/">business finance productivity a smarter online guide 110 7 1</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-a-smarter-online-guide-110-7-12/">business finance productivity a smarter online guide 110 7 1</a> 
@@ -253,6 +258,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-digital-literacy-essentials-110-7/">business finance productivity digital literacy essentials 11</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-digital-literacy-roundup-110-7/">business finance productivity digital literacy roundup 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-digital-reading-essentials-110-7/">business finance productivity digital reading essentials 110</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-habits-that-save-time-110-2/">business finance productivity habits that save time 110 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-navigating-online-casinos-and-110-2/">business finance productivity navigating online casinos and </a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-online-learning-essentials-110-7/">business finance productivity online learning essentials 110</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-learn-decide-better-110-7/">business finance productivity read learn decide better 110 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-modern-learning-110-4/">web tech content a practical guide to modern learning 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-online-research-110-4/">web tech content a practical guide to online research 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-reading-online-110-4-2/">web tech content a practical guide to reading online 110 4 2</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-reading-online-110-4/">web tech content a practical guide to reading online 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-reading-smarter-110-4-2/">web tech content a practical guide to reading smarter 110 4 </a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-reading-smarter-110-4/">web tech content a practical guide to reading smarter 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-smarter-choices-110-4/">web tech content a practical guide to smarter choices 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-token-times-110-4/">web tech content a practical guide to token times 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-better-reading-110-4/">web tech content a practical roundup for better reading 110 </a> 
