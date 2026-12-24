@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-74.md) · [‹ prev](references-72.md)
 
+<a href="https://newslikeyou.com.se/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
+<a href="https://newslikeyou.com.se/techvantor-xyz-resource-1/">techvantor xyz resource 1</a> 
+<a href="https://newslikeyou.com.se/the-basics-of-staying-safe-while-browsing-a-quick-guide/">the basics of staying safe while browsing a quick guide</a> 
+<a href="https://newslikeyou.com.se/the-basics-of-staying-safe-while-browsing-explained-simply/">the basics of staying safe while browsing explained simply</a> 
+<a href="https://newslikeyou.com.se/the-basics-of-staying-safe-while-browsing/">the basics of staying safe while browsing</a> 
+<a href="https://newslikeyou.com.se/the-difference-between-skimming-and-deep-reading-online-a-practical-guide/">the difference between skimming and deep reading online a pr</a> 
+<a href="https://newslikeyou.com.se/the-difference-between-skimming-and-deep-reading-online-a-qu/">the difference between skimming and deep reading online a qu</a> 
+<a href="https://newslikeyou.com.se/the-difference-between-skimming-and-deep-reading-online-explained-simply/">the difference between skimming and deep reading online expl</a> 
+<a href="https://newslikeyou.com.se/the-difference-between-skimming-and-deep-reading-online/">the difference between skimming and deep reading online</a> 
+<a href="https://newslikeyou.com.se/the-value-of-slow-careful-reading-a-practical-guide-2/">the value of slow careful reading a practical guide 2</a> 
+<a href="https://newslikeyou.com.se/the-value-of-slow-careful-reading-a-practical-guide/">the value of slow careful reading a practical guide</a> 
+<a href="https://newslikeyou.com.se/thefontworld-net-resource-1/">thefontworld net resource 1</a> 
+<a href="https://newslikeyou.com.se/tlt-ng-resource-1/">tlt ng resource 1</a> 
+<a href="https://newslikeyou.com.se/todaykeralalotteryresult-net-resource-1/">todaykeralalotteryresult net resource 1</a> 
+<a href="https://newslikeyou.com.se/ttweakflight-cc-resource-1/">ttweakflight cc resource 1</a> 
 <a href="https://newslikeyou.com.se/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://newslikeyou.com.se/understanding-666game-a-practical-guide/">understanding 666game a practical guide</a> 
 <a href="https://newslikeyou.com.se/understanding-aavotcom-a-practical-guide/">understanding aavotcom a practical guide</a> 
@@ -290,7 +305,10 @@
 <a href="https://newswada.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://newswada.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://newswada.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
+<a href="https://newswada.com/guides-reviews-how-tos-50-resources-worth-bookmarking-114-6/">guides reviews how tos 50 resources worth bookmarking 114 6</a> 
+<a href="https://newswada.com/guides-reviews-how-tos-a-practical-internetchicks-roadmap-114-6/">guides reviews how tos a practical internetchicks roadmap 11</a> 
 <a href="https://newswada.com/guides-reviews-how-tos-navigating-online-casinos-and-crypto-114-6/">guides reviews how tos navigating online casinos and crypto </a> 
+<a href="https://newswada.com/guides-reviews-how-tos-that-make-complex-topics-clear-114-6/">guides reviews how tos that make complex topics clear 114 6</a> 
 <a href="https://newswada.com/how-ai-and-machine-learning-are-transforming-everyday-apps/">how ai and machine learning are transforming everyday apps</a> 
 <a href="https://newswada.com/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
 <a href="https://newswada.com/how-ai-is-revolutionizing-the-future-of-news-reporting-and-a/">how ai is revolutionizing the future of news reporting and a</a> 
@@ -784,21 +802,3 @@
 <a href="https://newswada.com/what-to-know-about-building-a-healthy-daily-reading-habit/">what to know about building a healthy daily reading habit</a> 
 <a href="https://newswada.com/what-to-know-about-how-to-build-a-personal-reading-list-2/">what to know about how to build a personal reading list 2</a> 
 <a href="https://newswada.com/what-to-know-about-how-to-build-a-personal-reading-list/">what to know about how to build a personal reading list</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm-2/">what to know about how to evaluate online reviews and recomm</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-tell-explainer-journalism-from-opi/">what to know about how to tell explainer journalism from opi</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-tell-if-a-website-is-trustworthy/">what to know about how to tell if a website is trustworthy</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill-2/">what to know about how to use the web to learn a new skill 2</a> 
-<a href="https://newswada.com/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
-<a href="https://newswada.com/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
-<a href="https://newswada.com/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
-<a href="https://newswada.com/what-to-know-about-understanding-digital-literacy/">what to know about understanding digital literacy</a> 
-<a href="https://newswada.com/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
-<a href="https://newswada.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
-<a href="https://newswada.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin-2/">what to know about why primary sources matter and how to fin</a> 
-<a href="https://newswada.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
-<a href="https://newswada.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
-<a href="https://newswada.com/what-to-look-for-in-a-good-news-website-the-basics-2/">what to look for in a good news website the basics 2</a> 
-<a href="https://newswada.com/what-to-look-for-in-a-good-news-website-the-basics/">what to look for in a good news website the basics</a> 
-<a href="https://newswada.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
