@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-68.md) · [‹ prev](references-66.md)
 
+<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
+<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes-explained-simply-2/">how to fact check something in five minutes explained simply</a> 
+<a href="https://metromsk.se.net/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
 <a href="https://metromsk.se.net/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
 <a href="https://metromsk.se.net/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
 <a href="https://metromsk.se.net/how-to-find-reliable-how-to-guides-and-why-it-matters-2/">how to find reliable how to guides and why it matters 2</a> 
@@ -164,6 +167,8 @@
 <a href="https://modernwritingdesk.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://modernwritingdesk.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-15-practical-editor-s-picks-110-7/">business finance productivity 15 practical editor s picks 11</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-50-resources-worth-bookmarking-110-2-2/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-50-resources-worth-bookmarking-110-2-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-50-resources-worth-bookmarking-110-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-50-resources-worth-bookmarking-110-7-10/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-50-resources-worth-bookmarking-110-7-11/">business finance productivity 50 resources worth bookmarking</a> 
@@ -254,6 +259,7 @@
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-online-with-confidence-110-7/">business finance productivity read online with confidence 11</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-act-better-110-7/">business finance productivity read smarter act better 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-every-day-110-7/">business finance productivity read smarter every day 110 7</a> 
+<a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-online-110-2/">business finance productivity read smarter online 110 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-online-110-7-2/">business finance productivity read smarter online 110 7 2</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-online-110-7/">business finance productivity read smarter online 110 7</a> 
 <a href="https://modernwritingdesk.com/business-finance-productivity-read-smarter-work-better-110-7/">business finance productivity read smarter work better 110 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-smarter-choices-110-4/">web tech content a practical guide to smarter choices 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-guide-to-token-times-110-4/">web tech content a practical guide to token times 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-better-reading-110-4/">web tech content a practical roundup for better reading 110 </a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-digital-readers-110-4-2/">web tech content a practical roundup for digital readers 110</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-digital-readers-110-4/">web tech content a practical roundup for digital readers 110</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-modern-readers-110-4-2/">web tech content a practical roundup for modern readers 110 </a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-modern-readers-110-4/">web tech content a practical roundup for modern readers 110 </a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-roundup-for-traders-and-readers-110-4/">web tech content a practical roundup for traders and readers</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-safari-roundup-for-you-110-4/">web tech content a practical safari roundup for you 110 4</a> 
