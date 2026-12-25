@@ -587,6 +587,7 @@
 <a href="https://modernwritingdesk.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-5-crypto-headlines-to-turn-into-traffic-110-1/">marketing seo growth 5 crypto headlines to turn into traffic</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-50-resources-worth-bookmarking-110-1-2/">marketing seo growth 50 resources worth bookmarking 110 1 2</a> 
+<a href="https://modernwritingdesk.com/marketing-seo-growth-50-resources-worth-bookmarking-110-1-3/">marketing seo growth 50 resources worth bookmarking 110 1 3</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-50-resources-worth-bookmarking-110-1/">marketing seo growth 50 resources worth bookmarking 110 1</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-50-resources-worth-bookmarking-110-6-2/">marketing seo growth 50 resources worth bookmarking 110 6 2</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-50-resources-worth-bookmarking-110-6-3/">marketing seo growth 50 resources worth bookmarking 110 6 3</a> 
@@ -619,8 +620,10 @@
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-resource-roundup-110-6-4/">marketing seo growth a practical resource roundup 110 6 4</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-resource-roundup-110-6/">marketing seo growth a practical resource roundup 110 6</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-roadmap-to-results-110-1/">marketing seo growth a practical roadmap to results 110 1</a> 
+<a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-roundup-for-brands-110-1/">marketing seo growth a practical roundup for brands 110 1</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-roundup-for-modern-teams-110-6/">marketing seo growth a practical roundup for modern teams 11</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-roundup-for-site-owners-110-1/">marketing seo growth a practical roundup for site owners 110</a> 
+<a href="https://modernwritingdesk.com/marketing-seo-growth-a-practical-roundup-of-useful-guides-110-1/">marketing seo growth a practical roundup of useful guides 11</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-reader-s-map-of-the-useful-web-110-6-2/">marketing seo growth a reader s map of the useful web 110 6 </a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-reader-s-map-of-the-useful-web-110-6/">marketing seo growth a reader s map of the useful web 110 6</a> 
 <a href="https://modernwritingdesk.com/marketing-seo-growth-a-reader-s-map-of-useful-websites-110-6/">marketing seo growth a reader s map of useful websites 110 6</a> 
@@ -799,6 +802,3 @@
 <a href="https://modernwritingdesk.com/web-tech-content-50-resources-worth-bookmarking-110-4/">web tech content 50 resources worth bookmarking 110 4</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-50-resources-worth-bookmarking-110-9/">web tech content 50 resources worth bookmarking 110 9</a> 
 <a href="https://modernwritingdesk.com/web-tech-content-a-casino-and-crypto-evaluation-guide-110-4/">web tech content a casino and crypto evaluation guide 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-bitcointalk-roundup-110-4-2/">web tech content a practical bitcointalk roundup 110 4 2</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-bitcointalk-roundup-110-4/">web tech content a practical bitcointalk roundup 110 4</a> 
-<a href="https://modernwritingdesk.com/web-tech-content-a-practical-crypto-fundamentals-roundup-110-4/">web tech content a practical crypto fundamentals roundup 110</a> 
