@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-71.md) · [‹ prev](references-69.md)
 
+<a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-43/">exploring the intersection of web tech and content a compreh</a> 
+<a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-44/">exploring the intersection of web tech and content a compreh</a> 
+<a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-45/">exploring the intersection of web tech and content a compreh</a> 
 <a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-46/">exploring the intersection of web tech and content a compreh</a> 
 <a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-47/">exploring the intersection of web tech and content a compreh</a> 
 <a href="https://myclassnews.it.com/exploring-the-intersection-of-web-tech-and-content-a-compreh-34-10-48/">exploring the intersection of web tech and content a compreh</a> 
@@ -799,6 +802,3 @@
 <a href="https://myfitbodygoals.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
 <a href="https://myfitbodygoals.com/a-practical-introduction-to-travel-insurance-for-internation/">a practical introduction to travel insurance for internation</a> 
 <a href="https://myfitbodygoals.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://myfitbodygoals.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://myfitbodygoals.com/a-simple-framework-for-researching-any-topic-online-explained-simply/">a simple framework for researching any topic online explaine</a> 
-<a href="https://myfitbodygoals.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
