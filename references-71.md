@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://myfitbodygoals.com/a-practical-introduction-to-travel-insurance-for-internation/">a practical introduction to travel insurance for internation</a> 
+<a href="https://myfitbodygoals.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://myfitbodygoals.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://myfitbodygoals.com/a-simple-framework-for-researching-any-topic-online-explained-simply/">a simple framework for researching any topic online explaine</a> 
 <a href="https://myfitbodygoals.com/arcenturf-co-resource-3/">arcenturf co resource 3</a> 
@@ -729,6 +732,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-3/">web tech content 50 resources worth bookmarking 112 2 3</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-4/">web tech content 50 resources worth bookmarking 112 2 4</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-5/">web tech content 50 resources worth bookmarking 112 2 5</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-6/">web tech content 50 resources worth bookmarking 112 2 6</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2/">web tech content 50 resources worth bookmarking 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-10/">web tech content 50 resources worth bookmarking 112 7 10</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-2/">web tech content 50 resources worth bookmarking 112 7 2</a> 
@@ -740,6 +744,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-8/">web tech content 50 resources worth bookmarking 112 7 8</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-9/">web tech content 50 resources worth bookmarking 112 7 9</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7/">web tech content 50 resources worth bookmarking 112 7</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-haunted-palace-creative-roundup-112-2/">web tech content a haunted palace creative roundup 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-reading-112-2/">web tech content a practical guide to better online reading </a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-reading-112-7/">web tech content a practical guide to better online reading </a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-work-112-7/">web tech content a practical guide to better online work 112</a> 
@@ -750,6 +755,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-online-reading-112-7/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-reading-112-7/">web tech content a practical guide to smarter reading 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-research-112-2/">web tech content a practical guide to smarter research 112 2</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-crypto-card-hub-112-2/">web tech content a practical guide to the crypto card hub 11</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-independent-web-112-7/">web tech content a practical guide to the independent web 11</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-online-world-112-2/">web tech content a practical guide to the online world 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-useful-web-112-7-2/">web tech content a practical guide to the useful web 112 7 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://myfitbodygoals.com/what-to-know-about-what-to-look-for-in-a-good-news-website-3/">what to know about what to look for in a good news website 3</a> 
 <a href="https://myfitbodygoals.com/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
 <a href="https://myfitbodygoals.com/what-to-look-for-in-a-good-news-website-a-practical-guide-2/">what to look for in a good news website a practical guide 2</a> 
-<a href="https://myfitbodygoals.com/what-to-look-for-in-a-good-news-website-a-practical-guide/">what to look for in a good news website a practical guide</a> 
-<a href="https://myfitbodygoals.com/what-to-look-for-in-a-good-news-website-and-why-it-matters/">what to look for in a good news website and why it matters</a> 
-<a href="https://myfitbodygoals.com/what-to-look-for-in-a-good-news-website-explained-simply/">what to look for in a good news website explained simply</a> 
-<a href="https://myfitbodygoals.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://myfitbodygoals.com/why-niche-blogs-still-matter-a-practical-guide-2/">why niche blogs still matter a practical guide 2</a> 
-<a href="https://myfitbodygoals.com/why-niche-blogs-still-matter-a-practical-guide-3/">why niche blogs still matter a practical guide 3</a> 
