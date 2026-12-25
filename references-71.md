@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-and-why-it-matters-3/">building a healthy daily reading habit and why it matters 3</a> 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://myfitbodygoals.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-10/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-11/">business finance productivity 50 resources worth bookmarking</a> 
@@ -728,6 +731,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-reading-online-112-7/">web tech content a practical guide to reading online 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-online-reading-112-7/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-reading-112-7/">web tech content a practical guide to smarter reading 112 7</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-smarter-research-112-2/">web tech content a practical guide to smarter research 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-independent-web-112-7/">web tech content a practical guide to the independent web 11</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-useful-web-112-7-2/">web tech content a practical guide to the useful web 112 7 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-the-useful-web-112-7/">web tech content a practical guide to the useful web 112 7</a> 
@@ -738,6 +742,8 @@
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-of-useful-online-resources-112-7/">web tech content a reader s map of useful online resources 1</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-to-the-useful-web-112-7-2/">web tech content a reader s map to the useful web 112 7 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-to-the-useful-web-112-7/">web tech content a reader s map to the useful web 112 7</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-smarter-guide-to-news-online-112-2/">web tech content a smarter guide to news online 112 2</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-smarter-guide-to-online-research-112-2/">web tech content a smarter guide to online research 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-smarter-guide-to-reading-online-112-2/">web tech content a smarter guide to reading online 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-essential-sites-for-digital-readers-112-7/">web tech content essential sites for digital readers 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-how-to-read-trust-and-organize-online-112-7/">web tech content how to read trust and organize online 112 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-2/">a closer look at how to spot low quality content online 2</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-3/">a closer look at how to spot low quality content online 3</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-4/">a closer look at how to spot low quality content online 4</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages-2/">a closer look at understanding how search engines rank pages</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
