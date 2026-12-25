@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-74.md) · [‹ prev](references-72.md)
 
+<a href="https://mylaunchpadnetwork.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
+<a href="https://mylaunchpadnetwork.com/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
+<a href="https://mylaunchpadnetwork.com/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview/">zakat al fitr and the lunar calendar a practical overview</a> 
+<a href="https://n8casino.de.com/gindex.html">gindex</a> 
+<a href="https://n8casino.de.com/picks.html">picks</a> 
+<a href="https://neon-centaur-f89b1d.netlify.app/how-to-spot-low-quality-content-online-a-practical-guide.html">how to spot low quality content online a practical guide</a> 
+<a href="https://neon-clafoutis-21134d.netlify.app/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre.html">understanding cryptocurrency bitcoin and blockchain a compre</a> 
+<a href="https://newslikeyou.com.se/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://newslikeyou.com.se/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
 <a href="https://newslikeyou.com.se/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
 <a href="https://newslikeyou.com.se/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
 <a href="https://newslikeyou.com.se/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
@@ -343,6 +352,7 @@
 <a href="https://newswada.com/digital-tools-online-resources-50-resources-worth-bookmarkin-114-9-5/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://newswada.com/digital-tools-online-resources-50-resources-worth-bookmarkin-114-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-better-research-guide-114-9/">digital tools online resources a better research guide 114 9</a> 
+<a href="https://newswada.com/digital-tools-online-resources-a-practical-crypto-card-guide-114-4/">digital tools online resources a practical crypto card guide</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-field-guide-114-9/">digital tools online resources a practical field guide 114 9</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-guide-to-learning-114-9/">digital tools online resources a practical guide to learning</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-research-guide-114-9/">digital tools online resources a practical research guide 11</a> 
@@ -350,6 +360,7 @@
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-roundup-114-9-3/">digital tools online resources a practical roundup 114 9 3</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-roundup-114-9/">digital tools online resources a practical roundup 114 9</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-practical-roundup-guide-114-9/">digital tools online resources a practical roundup guide 114</a> 
+<a href="https://newswada.com/digital-tools-online-resources-a-practical-safar-guide-114-4/">digital tools online resources a practical safar guide 114 4</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-safer-smarter-reading-guide-114-9/">digital tools online resources a safer smarter reading guide</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-smart-reader-s-guide-114-9/">digital tools online resources a smart reader s guide 114 9</a> 
 <a href="https://newswada.com/digital-tools-online-resources-a-smarter-reading-guide-114-9-2/">digital tools online resources a smarter reading guide 114 9</a> 
@@ -370,6 +381,7 @@
 <a href="https://newswada.com/digital-tools-online-resources-for-smarter-reading-114-9/">digital tools online resources for smarter reading 114 9</a> 
 <a href="https://newswada.com/digital-tools-online-resources-for-smarter-safer-browsing-114-9-2/">digital tools online resources for smarter safer browsing 11</a> 
 <a href="https://newswada.com/digital-tools-online-resources-for-smarter-safer-browsing-114-9/">digital tools online resources for smarter safer browsing 11</a> 
+<a href="https://newswada.com/digital-tools-online-resources-for-smarter-travel-114-4/">digital tools online resources for smarter travel 114 4</a> 
 <a href="https://newswada.com/digital-tools-online-resources-how-to-read-the-web-well-114-9/">digital tools online resources how to read the web well 114 </a> 
 <a href="https://newswada.com/digital-tools-online-resources-read-smarter-online-114-9/">digital tools online resources read smarter online 114 9</a> 
 <a href="https://newswada.com/digital-tools-online-resources-safer-smarter-reading-114-9/">digital tools online resources safer smarter reading 114 9</a> 
@@ -790,15 +802,3 @@
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-15/">web tech content 50 resources worth bookmarking 114 10 15</a> 
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-16/">web tech content 50 resources worth bookmarking 114 10 16</a> 
 <a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-17/">web tech content 50 resources worth bookmarking 114 10 17</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-18/">web tech content 50 resources worth bookmarking 114 10 18</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-19/">web tech content 50 resources worth bookmarking 114 10 19</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-2/">web tech content 50 resources worth bookmarking 114 10 2</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-20/">web tech content 50 resources worth bookmarking 114 10 20</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-21/">web tech content 50 resources worth bookmarking 114 10 21</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-22/">web tech content 50 resources worth bookmarking 114 10 22</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-23/">web tech content 50 resources worth bookmarking 114 10 23</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-3/">web tech content 50 resources worth bookmarking 114 10 3</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-4/">web tech content 50 resources worth bookmarking 114 10 4</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-5/">web tech content 50 resources worth bookmarking 114 10 5</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-6/">web tech content 50 resources worth bookmarking 114 10 6</a> 
-<a href="https://newswada.com/web-tech-content-50-resources-worth-bookmarking-114-10-7/">web tech content 50 resources worth bookmarking 114 10 7</a> 

@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-10/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-11/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-12/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-13/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://myfitbodygoals.com/business-finance-productivity-50-resources-worth-bookmarking-112-5-14/">business finance productivity 50 resources worth bookmarking</a> 
@@ -707,6 +710,7 @@
 <a href="https://myfitbodygoals.com/unpacking-today-s-top-news-in-depth-analysis-and-expert-insi/">unpacking today s top news in depth analysis and expert insi</a> 
 <a href="https://myfitbodygoals.com/wallets-and-self-custody-the-safety-first-basics-2/">wallets and self custody the safety first basics 2</a> 
 <a href="https://myfitbodygoals.com/wallets-and-self-custody-the-safety-first-basics/">wallets and self custody the safety first basics</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2/">web tech content 50 resources worth bookmarking 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-10/">web tech content 50 resources worth bookmarking 112 7 10</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-2/">web tech content 50 resources worth bookmarking 112 7 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-3/">web tech content 50 resources worth bookmarking 112 7 3</a> 
@@ -717,6 +721,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-8/">web tech content 50 resources worth bookmarking 112 7 8</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-9/">web tech content 50 resources worth bookmarking 112 7 9</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7/">web tech content 50 resources worth bookmarking 112 7</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-reading-112-2/">web tech content a practical guide to better online reading </a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-reading-112-7/">web tech content a practical guide to better online reading </a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-better-online-work-112-7/">web tech content a practical guide to better online work 112</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-practical-guide-to-reading-online-112-7-2/">web tech content a practical guide to reading online 112 7 2</a> 
@@ -733,6 +738,7 @@
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-of-useful-online-resources-112-7/">web tech content a reader s map of useful online resources 1</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-to-the-useful-web-112-7-2/">web tech content a reader s map to the useful web 112 7 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-a-reader-s-map-to-the-useful-web-112-7/">web tech content a reader s map to the useful web 112 7</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-a-smarter-guide-to-reading-online-112-2/">web tech content a smarter guide to reading online 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-essential-sites-for-digital-readers-112-7/">web tech content essential sites for digital readers 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-how-to-read-trust-and-organize-online-112-7/">web tech content how to read trust and organize online 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-read-research-and-learn-online-112-7/">web tech content read research and learn online 112 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages-2/">a closer look at understanding how search engines rank pages</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
-<a href="https://mylaunchpadnetwork.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://mylaunchpadnetwork.com/a-practical-guide-to-following-new-movie-and-series-releases/">a practical guide to following new movie and series releases</a> 
-<a href="https://mylaunchpadnetwork.com/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
-<a href="https://mylaunchpadnetwork.com/a-practical-guide-to-reading-cryptocurrency-price-informatio/">a practical guide to reading cryptocurrency price informatio</a> 
-<a href="https://mylaunchpadnetwork.com/a-practical-guide-to-reading-football-league-tables-and-stan/">a practical guide to reading football league tables and stan</a> 
-<a href="https://mylaunchpadnetwork.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
