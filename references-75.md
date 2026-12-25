@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-76.md) · [‹ prev](references-74.md)
 
+<a href="https://obesetuber.com/how-daily-result-updates-work-and-where-to-check-them-online/">how daily result updates work and where to check them online</a> 
+<a href="https://obesetuber.com/how-football-league-projections-and-season-simulations-work/">how football league projections and season simulations work</a> 
+<a href="https://obesetuber.com/how-live-cryptocurrency-prices-are-tracked-and-reported/">how live cryptocurrency prices are tracked and reported</a> 
+<a href="https://obesetuber.com/how-lottery-style-result-charts-are-organized-and-read/">how lottery style result charts are organized and read</a> 
+<a href="https://obesetuber.com/how-online-urdu-english-dictionaries-and-translation-tools-w/">how online urdu english dictionaries and translation tools w</a> 
+<a href="https://obesetuber.com/how-small-business-owners-can-master-personal-finance-and-ma/">how small business owners can master personal finance and ma</a> 
+<a href="https://obesetuber.com/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
+<a href="https://obesetuber.com/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
+<a href="https://obesetuber.com/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-a-practical-guide-2/">how to avoid misinformation and hype a practical guide 2</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-a-quick-guide/">how to avoid misinformation and hype a quick guide</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-and-why-it-matters-2/">how to avoid misinformation and hype and why it matters 2</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://obesetuber.com/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
 <a href="https://obesetuber.com/how-to-bookmark-and-revisit-useful-resources-2/">how to bookmark and revisit useful resources 2</a> 
 <a href="https://obesetuber.com/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
 <a href="https://obesetuber.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
@@ -402,6 +417,7 @@
 <a href="https://oceaniccleaningservice.com/building-a-healthy-daily-reading-habit-and-why-it-matters-2/">building a healthy daily reading habit and why it matters 2</a> 
 <a href="https://oceaniccleaningservice.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://oceaniccleaningservice.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://oceaniccleaningservice.com/business-finance-productivity-50-resources-worth-bookmarking-116-6-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-50-resources-worth-bookmarking-116-6/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-crypto-investment-guide-116-6/">business finance productivity a crypto investment guide 116 </a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-crypto-guide-116-6/">business finance productivity a practical crypto guide 116 6</a> 
@@ -409,12 +425,14 @@
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-decision-roundup-116-6/">business finance productivity a practical decision roundup 1</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-digital-guide-116-6/">business finance productivity a practical digital guide 116 </a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-online-guide-116-6/">business finance productivity a practical online guide 116 6</a> 
+<a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-reader-s-roundup-116-6/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-116-6-2/">business finance productivity a practical roundup 116 6 2</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-116-6-3/">business finance productivity a practical roundup 116 6 3</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-116-6-4/">business finance productivity a practical roundup 116 6 4</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-116-6-5/">business finance productivity a practical roundup 116 6 5</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-116-6/">business finance productivity a practical roundup 116 6</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-practical-roundup-guide-116-6/">business finance productivity a practical roundup guide 116 </a> 
+<a href="https://oceaniccleaningservice.com/business-finance-productivity-a-smart-casino-guide-116-6/">business finance productivity a smart casino guide 116 6</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-smarter-everyday-guide-116-6/">business finance productivity a smarter everyday guide 116 6</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-a-smarter-growth-roundup-116-6/">business finance productivity a smarter growth roundup 116 6</a> 
 <a href="https://oceaniccleaningservice.com/business-finance-productivity-android-security-roundup-116-6/">business finance productivity android security roundup 116 6</a> 
@@ -784,21 +802,3 @@
 <a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-practical-web-literacy-guide-116-10/">marketing seo growth a practical web literacy guide 116 10</a> 
 <a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-responsible-gambling-news-roundup-116-10/">marketing seo growth a responsible gambling news roundup 116</a> 
 <a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-responsible-online-casino-news-guide-116-10/">marketing seo growth a responsible online casino news guide </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-roundup-for-smart-internet-readers-116-10/">marketing seo growth a roundup for smart internet readers 11</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-roundup-of-smart-reading-habits-116-10/">marketing seo growth a roundup of smart reading habits 116 1</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-roundup-of-smarter-online-research-116-10/">marketing seo growth a roundup of smarter online research 11</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smart-guide-to-online-reading-116-10/">marketing seo growth a smart guide to online reading 116 10</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smart-reader-s-field-guide-116-10/">marketing seo growth a smart reader s field guide 116 10</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smart-reader-s-practical-guide-116-10/">marketing seo growth a smart reader s practical guide 116 10</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-digital-reading-guide-116-10-2/">marketing seo growth a smarter digital reading guide 116 10 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-digital-reading-guide-116-10/">marketing seo growth a smarter digital reading guide 116 10</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-diigo-resource-roundup-116-10/">marketing seo growth a smarter diigo resource roundup 116 10</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-news-and-sources-116-10/">marketing seo growth a smarter guide to news and sources 116</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-content-116-10/">marketing seo growth a smarter guide to online content 116 1</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-reading-116-10/">marketing seo growth a smarter guide to online reading 116 1</a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-research-116-10-2/">marketing seo growth a smarter guide to online research 116 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-research-116-10-3/">marketing seo growth a smarter guide to online research 116 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-research-116-10-4/">marketing seo growth a smarter guide to online research 116 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-research-116-10-5/">marketing seo growth a smarter guide to online research 116 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-online-research-116-10/">marketing seo growth a smarter guide to online research 116 </a> 
-<a href="https://oceaniccleaningservice.com/marketing-seo-growth-a-smarter-guide-to-the-web-116-10/">marketing seo growth a smarter guide to the web 116 10</a> 
