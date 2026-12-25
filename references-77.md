@@ -2,6 +2,24 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pharmacoplus.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
+<a href="https://pharmacoplus.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://pharmacoplus.com/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
+<a href="https://pharmacoplus.com/how-to-use-technology-to-enhance-your-digital-privacy-and-se/">how to use technology to enhance your digital privacy and se</a> 
+<a href="https://pharmacoplus.com/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
+<a href="https://pharmacoplus.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
+<a href="https://pharmacoplus.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
+<a href="https://pharmacoplus.com/le-quint-comprendre-le-pari-hippique-le-plus-suivi/">le quint comprendre le pari hippique le plus suivi</a> 
+<a href="https://pharmacoplus.com/making-sense-of-complex-topics-online-2/">making sense of complex topics online 2</a> 
+<a href="https://pharmacoplus.com/making-sense-of-complex-topics-online-a-quick-guide/">making sense of complex topics online a quick guide</a> 
+<a href="https://pharmacoplus.com/making-sense-of-complex-topics-online-and-why-it-matters-2/">making sense of complex topics online and why it matters 2</a> 
+<a href="https://pharmacoplus.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
+<a href="https://pharmacoplus.com/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
+<a href="https://pharmacoplus.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://pharmacoplus.com/master-personal-finance-for-business-growth-a-marketing-pers/">master personal finance for business growth a marketing pers</a> 
+<a href="https://pharmacoplus.com/master-the-art-of-business-and-personal-finance-marketing-wi/">master the art of business and personal finance marketing wi</a> 
+<a href="https://pharmacoplus.com/mastering-local-seo-a-comprehensive-guide-for-small-business/">mastering local seo a comprehensive guide for small business</a> 
+<a href="https://pharmacoplus.com/mastering-the-art-of-business-finance-and-marketing-a-compre/">mastering the art of business finance and marketing a compre</a> 
 <a href="https://pharmacoplus.com/mastering-the-art-of-business-growth-personal-finance-and-ma/">mastering the art of business growth personal finance and ma</a> 
 <a href="https://pharmacoplus.com/mastering-the-intersection-of-business-personal-finance-and/">mastering the intersection of business personal finance and</a> 
 <a href="https://pharmacoplus.com/mastering-time-management-boost-productivity-with-these-prov/">mastering time management boost productivity with these prov</a> 
@@ -784,21 +802,3 @@
 <a href="https://playboicartinetworth.com/digital-tools-online-resources-for-a-smarter-digital-life-118-10/">digital tools online resources for a smarter digital life 11</a> 
 <a href="https://playboicartinetworth.com/digital-tools-online-resources-for-an-ai-powered-future-118-10/">digital tools online resources for an ai powered future 118 </a> 
 <a href="https://playboicartinetworth.com/digital-tools-online-resources-for-apps-ai-and-growth-118-10/">digital tools online resources for apps ai and growth 118 10</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-online-decisions-118-10/">digital tools online resources for better online decisions 1</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-online-judgment-118-10/">digital tools online resources for better online judgment 11</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-online-reading-118-10-2/">digital tools online resources for better online reading 118</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-online-reading-118-10/">digital tools online resources for better online reading 118</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-online-research-118-10/">digital tools online resources for better online research 11</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-research-118-10/">digital tools online resources for better research 118 10</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-research-and-learn-118-10/">digital tools online resources for better research and learn</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-better-web-design-118-10/">digital tools online resources for better web design 118 10</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-creators-and-nigerians-118-10/">digital tools online resources for creators and nigerians 11</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-crypto-a-practical-guide-118-10/">digital tools online resources for crypto a practical guide </a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-crypto-and-blockchain-118-10/">digital tools online resources for crypto and blockchain 118</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-crypto-and-finance-118-10/">digital tools online resources for crypto and finance 118 10</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-cryptocurrency-beginners-118-10/">digital tools online resources for cryptocurrency beginners </a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-events-and-daily-life-118-10/">digital tools online resources for events and daily life 118</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-learning-and-travel-118-10/">digital tools online resources for learning and travel 118 1</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-legal-news-and-updates-118-10/">digital tools online resources for legal news and updates 11</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-modern-finance-118-10/">digital tools online resources for modern finance 118 10</a> 
-<a href="https://playboicartinetworth.com/digital-tools-online-resources-for-music-creativity-and-ai-118-10/">digital tools online resources for music creativity and ai 1</a> 

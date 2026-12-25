@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-72.md) · [‹ prev](references-70.md)
 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-a-practical-guide-2/">building a healthy daily reading habit a practical guide 2</a> 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
+<a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-and-why-it-matters-2/">building a healthy daily reading habit and why it matters 2</a> 
 <a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-and-why-it-matters-3/">building a healthy daily reading habit and why it matters 3</a> 
 <a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://myfitbodygoals.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
@@ -713,6 +716,9 @@
 <a href="https://myfitbodygoals.com/unpacking-today-s-top-news-in-depth-analysis-and-expert-insi/">unpacking today s top news in depth analysis and expert insi</a> 
 <a href="https://myfitbodygoals.com/wallets-and-self-custody-the-safety-first-basics-2/">wallets and self custody the safety first basics 2</a> 
 <a href="https://myfitbodygoals.com/wallets-and-self-custody-the-safety-first-basics/">wallets and self custody the safety first basics</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-2/">web tech content 50 resources worth bookmarking 112 2 2</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-3/">web tech content 50 resources worth bookmarking 112 2 3</a> 
+<a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2-4/">web tech content 50 resources worth bookmarking 112 2 4</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-2/">web tech content 50 resources worth bookmarking 112 2</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-10/">web tech content 50 resources worth bookmarking 112 7 10</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-50-resources-worth-bookmarking-112-7-2/">web tech content 50 resources worth bookmarking 112 7 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-evaluate-online-reviews-and-recommendations/">a closer look at how to evaluate online reviews and recommen</a> 
 <a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic/">a closer look at how to find balanced coverage of a topic</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh-2/">a closer look at how to read the news without getting overwh</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-read-the-news-without-getting-overwh/">a closer look at how to read the news without getting overwh</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-2/">a closer look at how to spot low quality content online 2</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-3/">a closer look at how to spot low quality content online 3</a> 
-<a href="https://mylaunchpadnetwork.com/a-closer-look-at-how-to-spot-low-quality-content-online-4/">a closer look at how to spot low quality content online 4</a> 
