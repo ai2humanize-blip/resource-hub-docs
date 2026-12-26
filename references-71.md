@@ -237,6 +237,7 @@
 <a href="https://myfitbodygoals.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://myfitbodygoals.com/digital-tools-and-online-resources-a-practical-roundup-112-6/">digital tools and online resources a practical roundup 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-5-guides-worth-bookmarking-112-6/">digital tools online resources 5 guides worth bookmarking 11</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-1/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-11/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-12/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -268,6 +269,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-learning-roundup-112-6/">digital tools online resources a practical learning roundup </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-linux-guide-112-6/">digital tools online resources a practical linux guide 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-linux-roundup-112-6/">digital tools online resources a practical linux roundup 112</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-lumora-guide-112-1/">digital tools online resources a practical lumora guide 112 </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-newsgiga-roundup-112-6-2/">digital tools online resources a practical newsgiga roundup </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-newsgiga-roundup-112-6/">digital tools online resources a practical newsgiga roundup </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-oxpoll-guide-112-6/">digital tools online resources a practical oxpoll guide 112 </a> 
@@ -314,6 +316,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-ai-art-a-beginner-s-round-112-6/">digital tools online resources for ai art a beginner s round</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-ai-art-and-better-spaces-112-6/">digital tools online resources for ai art and better spaces </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-aqi-hijri-cities-112-6/">digital tools online resources for aqi hijri cities 112 6</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-for-better-creative-work-112-1/">digital tools online resources for better creative work 112 </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-cars-and-android-112-6/">digital tools online resources for cars and android 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-casino-gaming-guides-112-6/">digital tools online resources for casino gaming guides 112 </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-for-cities-air-phones-112-6/">digital tools online resources for cities air phones 112 6</a> 
@@ -799,6 +802,3 @@
 <a href="https://myfitbodygoals.com/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
 <a href="https://myfitbodygoals.com/what-to-know-about-how-to-fact-check-something-in-five-minut/">what to know about how to fact check something in five minut</a> 
 <a href="https://myfitbodygoals.com/what-to-know-about-how-to-fact-check-something-in-five-minutes/">what to know about how to fact check something in five minut</a> 
-<a href="https://myfitbodygoals.com/what-to-know-about-how-to-find-balanced-coverage-of-a-topic/">what to know about how to find balanced coverage of a topic</a> 
-<a href="https://myfitbodygoals.com/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
-<a href="https://myfitbodygoals.com/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
