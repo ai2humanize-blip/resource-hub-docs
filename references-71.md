@@ -239,6 +239,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-5-guides-worth-bookmarking-112-6/">digital tools online resources 5 guides worth bookmarking 11</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-1-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-1-3/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-1-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-1/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-10/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-11/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -276,6 +277,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-newsgiga-roundup-112-6/">digital tools online resources a practical newsgiga roundup </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-oxpoll-guide-112-6/">digital tools online resources a practical oxpoll guide 112 </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-reader-s-map-112-6/">digital tools online resources a practical reader s map 112 </a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-research-roundup-112-1/">digital tools online resources a practical research roundup </a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-roundup-112-6-10/">digital tools online resources a practical roundup 112 6 10</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-roundup-112-6-11/">digital tools online resources a practical roundup 112 6 11</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-roundup-112-6-12/">digital tools online resources a practical roundup 112 6 12</a> 
@@ -305,6 +307,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-reader-s-guide-to-the-web-112-6/">digital tools online resources a reader s guide to the web 1</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-reader-s-web-toolkit-112-6/">digital tools online resources a reader s web toolkit 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-roundup-for-curious-readers-112-6/">digital tools online resources a roundup for curious readers</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-a-see-the-light-shine-guide-112-1/">digital tools online resources a see the light shine guide 1</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-smarter-troubleshooting-gui-112-6/">digital tools online resources a smarter troubleshooting gui</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-staycluedup-roundup-112-6/">digital tools online resources a staycluedup roundup 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-techvantor-roundup-112-6/">digital tools online resources a techvantor roundup 112 6</a> 
@@ -799,6 +802,3 @@
 <a href="https://myfitbodygoals.com/web-tech-content-useful-online-resources-worth-bookmarking-112-7/">web tech content useful online resources worth bookmarking 1</a> 
 <a href="https://myfitbodygoals.com/web3-and-blockchain-policy-what-everyday-investors-should-kn/">web3 and blockchain policy what everyday investors should kn</a> 
 <a href="https://myfitbodygoals.com/what-a-baby-name-s-meaning-can-tell-you-a-practical-guide/">what a baby name s meaning can tell you a practical guide</a> 
-<a href="https://myfitbodygoals.com/what-makes-an-explainer-article-genuinely-useful-a-practical/">what makes an explainer article genuinely useful a practical</a> 
-<a href="https://myfitbodygoals.com/what-makes-an-explainer-article-genuinely-useful-and-why-it/">what makes an explainer article genuinely useful and why it</a> 
-<a href="https://myfitbodygoals.com/what-to-know-about-a-simple-framework-for-researching-any-topic-online/">what to know about a simple framework for researching any to</a> 
