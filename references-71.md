@@ -265,6 +265,7 @@
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-8/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-50-resources-worth-bookmarkin-112-6/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://myfitbodygoals.com/digital-tools-online-resources-a-home-repair-guide-112-1/">digital tools online resources a home repair guide 112 1</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-art-guide-112-6/">digital tools online resources a practical art guide 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-guide-112-6/">digital tools online resources a practical guide 112 6</a> 
 <a href="https://myfitbodygoals.com/digital-tools-online-resources-a-practical-guide-and-roundup-112-6/">digital tools online resources a practical guide and roundup</a> 
@@ -801,4 +802,3 @@
 <a href="https://myfitbodygoals.com/web-tech-content-roundup-15-useful-sites-explained-112-7/">web tech content roundup 15 useful sites explained 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-roundup-15-websites-worth-exploring-112-7/">web tech content roundup 15 websites worth exploring 112 7</a> 
 <a href="https://myfitbodygoals.com/web-tech-content-roundup-shopwowwee-and-sea-breeze-seafood-112-2/">web tech content roundup shopwowwee and sea breeze seafood 1</a> 
-<a href="https://myfitbodygoals.com/web-tech-content-roundup-smart-resources-for-modern-life-112-7/">web tech content roundup smart resources for modern life 112</a> 
