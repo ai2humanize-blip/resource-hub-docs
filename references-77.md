@@ -2,6 +2,21 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pharmacoplus.com/a-closer-look-at-recognizing-credible-experts-online/">a closer look at recognizing credible experts online</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-the-difference-between-skimming-and-deep-reading-online/">a closer look at the difference between skimming and deep re</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-the-value-of-slow-careful-reading-2/">a closer look at the value of slow careful reading 2</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-the-value-of-slow-careful-reading/">a closer look at the value of slow careful reading</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-understanding-how-search-engines-rank-pages-2/">a closer look at understanding how search engines rank pages</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-what-makes-an-explainer-article-genuinely-u/">a closer look at what makes an explainer article genuinely u</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-why-context-matters-when-reading-online/">a closer look at why context matters when reading online</a> 
+<a href="https://pharmacoplus.com/a-closer-look-at-why-primary-sources-matter-and-how-to-find/">a closer look at why primary sources matter and how to find</a> 
+<a href="https://pharmacoplus.com/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://pharmacoplus.com/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://pharmacoplus.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://pharmacoplus.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://pharmacoplus.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://pharmacoplus.com/a-simple-framework-for-researching-any-topic-online-a-practi/">a simple framework for researching any topic online a practi</a> 
 <a href="https://pharmacoplus.com/a-simple-framework-for-researching-any-topic-online-explaine/">a simple framework for researching any topic online explaine</a> 
 <a href="https://pharmacoplus.com/a-simple-framework-for-researching-any-topic-online/">a simple framework for researching any topic online</a> 
@@ -787,18 +802,3 @@
 <a href="https://playboicartinetworth.com/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
 <a href="https://playboicartinetworth.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://playboicartinetworth.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-2/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-3/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-4/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-web-roundup-118-9/">business finance productivity a practical web roundup 118 9</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-of-the-web-118-9/">business finance productivity a reader s map of the web 118 </a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-online-118-9/">business finance productivity a reader s map online 118 9</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-guide-118-9/">business finance productivity a reader s web guide 118 9</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-toolkit-118-9/">business finance productivity a reader s web toolkit 118 9</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-key-strategies-for-success-in-118-4/">business finance productivity key strategies for success in </a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9-2/">business finance productivity useful online tools guides 118</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9/">business finance productivity useful online tools guides 118</a> 
-<a href="https://playboicartinetworth.com/business-finance-productivity-your-practical-web-toolkit-118-9/">business finance productivity your practical web toolkit 118</a> 
-<a href="https://playboicartinetworth.com/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
