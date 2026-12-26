@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://polovnakola.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
+<a href="https://polovnakola.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
+<a href="https://polovnakola.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
+<a href="https://polovnakola.com/how-to-stay-informed-navigating-today-s-news-landscape-with/">how to stay informed navigating today s news landscape with</a> 
+<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
+<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
+<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
+<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
+<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters-2/">how to tell if a website is trustworthy and why it matters 2</a> 
+<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
+<a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
+<a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
 <a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
 <a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
 <a href="https://polovnakola.com/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
@@ -148,7 +160,9 @@
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-10/">web tech content 50 resources worth bookmarking 119 10</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-2/">web tech content 50 resources worth bookmarking 119 5 2</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-3/">web tech content 50 resources worth bookmarking 119 5 3</a> 
+<a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-4/">web tech content 50 resources worth bookmarking 119 5 4</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5/">web tech content 50 resources worth bookmarking 119 5</a> 
+<a href="https://polovnakola.com/web-tech-content-a-practical-guide-to-better-research-119-5/">web tech content a practical guide to better research 119 5</a> 
 <a href="https://polovnakola.com/web-tech-content-a-practical-roundup-of-key-updates-119-10/">web tech content a practical roundup of key updates 119 10</a> 
 <a href="https://polovnakola.com/web-tech-content-a-smarter-guide-to-better-online-reading-119-5/">web tech content a smarter guide to better online reading 11</a> 
 <a href="https://polovnakola.com/web-tech-content-ai-apps-productivity-news-119-10/">web tech content ai apps productivity news 119 10</a> 
@@ -160,6 +174,7 @@
 <a href="https://polovnakola.com/web-tech-content-legal-news-and-safe-gambling-guide-119-10/">web tech content legal news and safe gambling guide 119 10</a> 
 <a href="https://polovnakola.com/web-tech-content-practical-ideas-for-growth-and-life-119-10/">web tech content practical ideas for growth and life 119 10</a> 
 <a href="https://polovnakola.com/web-tech-content-privacy-apps-for-a-smarter-digital-life-119-10/">web tech content privacy apps for a smarter digital life 119</a> 
+<a href="https://polovnakola.com/web-tech-content-read-online-sources-with-confidence-119-5/">web tech content read online sources with confidence 119 5</a> 
 <a href="https://polovnakola.com/web-tech-content-today-s-news-ai-and-media-insights-guide-119-10/">web tech content today s news ai and media insights guide 11</a> 
 <a href="https://polovnakola.com/web-tech-content-your-holistic-organic-living-roundup-119-10/">web tech content your holistic organic living roundup 119 10</a> 
 <a href="https://polovnakola.com/what-a-blockchain-actually-is-and-how-it-works/">what a blockchain actually is and how it works</a> 
@@ -787,18 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/10/18/marketing-seo-growth-50-resources-worth-bookmarking-35-1-5/">marketing seo growth 50 resources worth bookmarking 35 1 5</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/10/18/marketing-seo-growth-50-resources-worth-bookmarking-35-1-6/">marketing seo growth 50 resources worth bookmarking 35 1 6</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/10/18/marketing-seo-growth-50-resources-worth-bookmarking-35-1/">marketing seo growth 50 resources worth bookmarking 35 1</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-and-growth-strategies-for-business-s-35-1/">mastering marketing seo and growth strategies for business s</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-and-growth-strategies-for-success-35-1/">mastering marketing seo and growth strategies for success 35</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-35-1-6/">mastering marketing seo growth a comprehensive guide 35 1 6</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-35-1-7/">mastering marketing seo growth a comprehensive guide 35 1 7</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-35-1-8/">mastering marketing seo growth a comprehensive guide 35 1 8</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-35-1-9/">mastering marketing seo growth a comprehensive guide 35 1 9</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-for-suc-35-1-7/">mastering marketing seo growth a comprehensive guide for suc</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-a-comprehensive-guide-for-suc-35-1-8/">mastering marketing seo growth a comprehensive guide for suc</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-essential-strategies-for-succ-35-1/">mastering marketing seo growth essential strategies for succ</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-strategies-for-business-succe-35-1-6/">mastering marketing seo growth strategies for business succe</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-strategies-for-cities-like-ag-35-1/">mastering marketing seo growth strategies for cities like ag</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-strategies-for-success-35-1-12/">mastering marketing seo growth strategies for success 35 1 1</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-strategies-for-success-35-1-13/">mastering marketing seo growth strategies for success 35 1 1</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/18/mastering-marketing-seo-growth-strategies-for-success-in-div-35-1/">mastering marketing seo growth strategies for success in div</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/19/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 

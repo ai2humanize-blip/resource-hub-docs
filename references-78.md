@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/understanding-getjobsnews-a-practical-guide/">understanding getjobsnews a practical guide</a> 
+<a href="https://pixect.xyz/understanding-gpsiteslist-a-practical-guide/">understanding gpsiteslist a practical guide</a> 
+<a href="https://pixect.xyz/understanding-hogatoga-a-practical-guide/">understanding hogatoga a practical guide</a> 
+<a href="https://pixect.xyz/understanding-how-search-engines-rank-pages-the-basics/">understanding how search engines rank pages the basics</a> 
+<a href="https://pixect.xyz/understanding-janibd-a-practical-guide/">understanding janibd a practical guide</a> 
+<a href="https://pixect.xyz/understanding-litigationlawyer-a-practical-guide/">understanding litigationlawyer a practical guide</a> 
+<a href="https://pixect.xyz/understanding-newsrealtors-a-practical-guide/">understanding newsrealtors a practical guide</a> 
+<a href="https://pixect.xyz/understanding-optimistindia-a-practical-guide/">understanding optimistindia a practical guide</a> 
+<a href="https://pixect.xyz/understanding-sabiguide-a-practical-guide/">understanding sabiguide a practical guide</a> 
 <a href="https://pixect.xyz/understanding-serpinsight-a-practical-guide/">understanding serpinsight a practical guide</a> 
 <a href="https://pixect.xyz/understanding-staycluedup-a-practical-guide/">understanding staycluedup a practical guide</a> 
 <a href="https://pixect.xyz/understanding-the-air-quality-index-aqi-and-what-it-measures/">understanding the air quality index aqi and what it measures</a> 
@@ -23,6 +32,7 @@
 <a href="https://pixect.xyz/why-niche-blogs-still-matter/">why niche blogs still matter</a> 
 <a href="https://pixect.xyz/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
 <a href="https://playboicartinetworth.com/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://playboicartinetworth.com/a-business-finance-productivity-a-practical-rob-the-coins-gu-118-4/">a business finance productivity a practical rob the coins gu</a> 
 <a href="https://playboicartinetworth.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
 <a href="https://playboicartinetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype-2/">a closer look at how to avoid misinformation and hype 2</a> 
 <a href="https://playboicartinetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype-3/">a closer look at how to avoid misinformation and hype 3</a> 
@@ -71,12 +81,14 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-web-roundup-118-9/">business finance productivity a practical web roundup 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-of-the-web-118-9/">business finance productivity a reader s map of the web 118 </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-online-118-9/">business finance productivity a reader s map online 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-guide-118-9/">business finance productivity a reader s web guide 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-toolkit-118-9/">business finance productivity a reader s web toolkit 118 9</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-essential-phone-speaker-fixes-118-4-2/">business finance productivity essential phone speaker fixes </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-essential-phone-speaker-fixes-118-4/">business finance productivity essential phone speaker fixes </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-key-strategies-for-success-in-118-4/">business finance productivity key strategies for success in </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-practical-fixes-and-workflows-118-4/">business finance productivity practical fixes and workflows </a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/how-to-read-the-news-without-getting-overwhelmed-a-practical/">how to read the news without getting overwhelmed a practical</a> 
 <a href="https://polovnakola.com/how-to-read-the-news-without-getting-overwhelmed-and-why-it-matters/">how to read the news without getting overwhelmed and why it </a> 
 <a href="https://polovnakola.com/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
-<a href="https://polovnakola.com/how-to-read-the-news-without-getting-overwhelmed/">how to read the news without getting overwhelmed</a> 
-<a href="https://polovnakola.com/how-to-safely-follow-an-app-that-s-still-in-development/">how to safely follow an app that s still in development</a> 
-<a href="https://polovnakola.com/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 
-<a href="https://polovnakola.com/how-to-stay-informed-navigating-today-s-news-landscape-with/">how to stay informed navigating today s news landscape with</a> 
-<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion-2/">how to tell explainer journalism from opinion 2</a> 
-<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion-the-basics/">how to tell explainer journalism from opinion the basics</a> 
-<a href="https://polovnakola.com/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
-<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters-2/">how to tell if a website is trustworthy and why it matters 2</a> 
-<a href="https://polovnakola.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
-<a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
-<a href="https://polovnakola.com/how-to-use-the-web-to-learn-a-new-skill-explained-simply/">how to use the web to learn a new skill explained simply</a> 
