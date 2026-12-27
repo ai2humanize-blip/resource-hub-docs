@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://pixect.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://pixect.xyz/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
+<a href="https://pixect.xyz/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://pixect.xyz/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
+<a href="https://pixect.xyz/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
+<a href="https://pixect.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
+<a href="https://pixect.xyz/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
+<a href="https://pixect.xyz/how-ai-generated-art-is-made-models-prompts-and-workflows/">how ai generated art is made models prompts and workflows</a> 
 <a href="https://pixect.xyz/how-backlink-discovery-and-indexing-actually-work/">how backlink discovery and indexing actually work</a> 
 <a href="https://pixect.xyz/how-crypto-cards-work-spending-digital-assets-in-everyday-li/">how crypto cards work spending digital assets in everyday li</a> 
 <a href="https://pixect.xyz/how-crypto-debit-cards-work-and-what-the-fees-really-are/">how crypto debit cards work and what the fees really are</a> 
@@ -142,6 +151,7 @@
 <a href="https://playboicartinetworth.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-3/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-3/">business finance productivity 50 resources worth bookmarking</a> 
@@ -150,6 +160,7 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-creative-guide-118-4/">business finance productivity a practical creative guide 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-daily-roundup-118-4/">business finance productivity a practical daily roundup 118 </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-growth-roundup-118-4/">business finance productivity a practical growth roundup 118</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-guide-for-teams-118-4/">business finance productivity a practical guide for teams 11</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-janibd-roundup-118-4/">business finance productivity a practical janibd roundup 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-planning-guide-118-4/">business finance productivity a practical planning guide 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
@@ -158,6 +169,7 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-resource-roundup-118-4/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-roundup-guide-118-4-2/">business finance productivity a practical roundup guide 118 </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-roundup-guide-118-4/">business finance productivity a practical roundup guide 118 </a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-techvantor-guide-118-4/">business finance productivity a practical techvantor guide 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-teckjb-roundup-118-4/">business finance productivity a practical teckjb roundup 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-web-roundup-118-9/">business finance productivity a practical web roundup 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-of-the-web-118-9/">business finance productivity a reader s map of the web 118 </a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/discover-the-best-online-marketplaces-for-buying-and-selling/">discover the best online marketplaces for buying and selling</a> 
 <a href="https://polovnakola.com/discovering-the-best-link-building-strategies-for-2023/">discovering the best link building strategies for 2023</a> 
 <a href="https://polovnakola.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://polovnakola.com/exploring-the-best-in-web-tech-content-a-comprehensive-round-119-10/">exploring the best in web tech content a comprehensive round</a> 
-<a href="https://polovnakola.com/exploring-the-future-how-ai-driven-apps-are-transforming-our/">exploring the future how ai driven apps are transforming our</a> 
-<a href="https://polovnakola.com/exploring-the-intersection-of-business-finance-and-productiv-119-3/">exploring the intersection of business finance and productiv</a> 
-<a href="https://polovnakola.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
-<a href="https://polovnakola.com/finding-a-unique-baby-name-without-going-too-far-explained-s/">finding a unique baby name without going too far explained s</a> 
-<a href="https://polovnakola.com/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
-<a href="https://polovnakola.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://polovnakola.com/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
-<a href="https://polovnakola.com/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
-<a href="https://polovnakola.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://polovnakola.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://polovnakola.com/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
