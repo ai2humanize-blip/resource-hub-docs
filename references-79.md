@@ -2,6 +2,18 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
+<a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
+<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
+<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-2/">how to build a personal reading list 2</a> 
+<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-a-practical-guide-2/">how to build a personal reading list a practical guide 2</a> 
+<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
+<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-the-basics/">how to build a personal reading list the basics</a> 
+<a href="https://polovnakola.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
+<a href="https://polovnakola.com/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
+<a href="https://polovnakola.com/how-to-build-real-digital-skills-with-online-courses/">how to build real digital skills with online courses</a> 
 <a href="https://polovnakola.com/how-to-choose-a-baby-name-meaning-origin-and-sound/">how to choose a baby name meaning origin and sound</a> 
 <a href="https://polovnakola.com/how-to-choose-a-travel-esim-for-your-destination/">how to choose a travel esim for your destination</a> 
 <a href="https://polovnakola.com/how-to-choose-the-right-child-care-center-a-comprehensive-gu/">how to choose the right child care center a comprehensive gu</a> 
@@ -198,8 +210,11 @@
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-3/">web tech content 50 resources worth bookmarking 119 5 3</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-4/">web tech content 50 resources worth bookmarking 119 5 4</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-5/">web tech content 50 resources worth bookmarking 119 5 5</a> 
+<a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-6/">web tech content 50 resources worth bookmarking 119 5 6</a> 
+<a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5-7/">web tech content 50 resources worth bookmarking 119 5 7</a> 
 <a href="https://polovnakola.com/web-tech-content-50-resources-worth-bookmarking-119-5/">web tech content 50 resources worth bookmarking 119 5</a> 
 <a href="https://polovnakola.com/web-tech-content-a-practical-guide-to-better-research-119-5/">web tech content a practical guide to better research 119 5</a> 
+<a href="https://polovnakola.com/web-tech-content-a-practical-guide-to-reading-online-119-5/">web tech content a practical guide to reading online 119 5</a> 
 <a href="https://polovnakola.com/web-tech-content-a-practical-guide-to-reading-smarter-119-5/">web tech content a practical guide to reading smarter 119 5</a> 
 <a href="https://polovnakola.com/web-tech-content-a-practical-roundup-of-key-updates-119-10/">web tech content a practical roundup of key updates 119 10</a> 
 <a href="https://polovnakola.com/web-tech-content-a-smarter-guide-to-better-online-reading-119-5/">web tech content a smarter guide to better online reading 11</a> 
@@ -787,18 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/26/mastering-business-finance-productivity-a-comprehensive-roun-35-2-2/">mastering business finance productivity a comprehensive roun</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/26/mastering-business-finance-productivity-essential-strategies-35-2/">mastering business finance productivity essential strategies</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/26/mastering-daily-prayer-times-and-optimizing-instagram-for-bu-35-2/">mastering daily prayer times and optimizing instagram for bu</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/26/maximizing-business-finance-and-productivity-a-comprehensive-35-2-4/">maximizing business finance and productivity a comprehensive</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/26/maximizing-efficiency-business-finance-productivity-strategi-35-2/">maximizing efficiency business finance productivity strategi</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/26/navigating-business-finance-and-productivity-a-comprehensive-35-2/">navigating business finance and productivity a comprehensive</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/26/navigating-business-finance-productivity-a-comprehensive-gui-35-2-2/">navigating business finance productivity a comprehensive gui</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/28/boosting-business-finance-and-productivity-a-comprehensive-g-35-2-2/">boosting business finance and productivity a comprehensive g</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/01/mastering-business-finance-and-productivity-a-comprehensive-35-2-15/">mastering business finance and productivity a comprehensive </a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/01/mastering-business-finance-and-productivity-a-comprehensive-35-2-16/">mastering business finance and productivity a comprehensive </a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/exploring-the-interconnected-world-of-marketing-seo-growth-35-1/">exploring the interconnected world of marketing seo growth 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/exploring-the-world-of-crypto-cards-custodial-vs-self-custod-35-2/">exploring the world of crypto cards custodial vs self custod</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/03/mastering-marketing-seo-and-growth-a-comprehensive-guide-35-1-2/">mastering marketing seo and growth a comprehensive guide 35 </a> 

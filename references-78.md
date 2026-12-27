@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/how-to-get-the-most-out-of-online-guides-and-why-it-matters/">how to get the most out of online guides and why it matters</a> 
+<a href="https://pixect.xyz/how-to-get-the-most-out-of-online-guides-explained-simply/">how to get the most out of online guides explained simply</a> 
+<a href="https://pixect.xyz/how-to-organize-the-information-you-find-online-and-why-it-m/">how to organize the information you find online and why it m</a> 
+<a href="https://pixect.xyz/how-to-tell-explainer-journalism-from-opinion-explained-simp/">how to tell explainer journalism from opinion explained simp</a> 
+<a href="https://pixect.xyz/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
+<a href="https://pixect.xyz/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
+<a href="https://pixect.xyz/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
+<a href="https://pixect.xyz/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
+<a href="https://pixect.xyz/making-sense-of-complex-topics-online-a-practical-guide/">making sense of complex topics online a practical guide</a> 
 <a href="https://pixect.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://pixect.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
 <a href="https://pixect.xyz/oxpoll-cc-resource-1/">oxpoll cc resource 1</a> 
@@ -123,10 +132,13 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-map-online-118-9/">business finance productivity a reader s map online 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-guide-118-9/">business finance productivity a reader s web guide 118 9</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-reader-s-web-toolkit-118-9/">business finance productivity a reader s web toolkit 118 9</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-satta-and-sankranti-roundup-118-4/">business finance productivity a satta and sankranti roundup </a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-smarter-guide-to-matka-118-4/">business finance productivity a smarter guide to matka 118 4</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-essential-phone-speaker-fixes-118-4-2/">business finance productivity essential phone speaker fixes </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-essential-phone-speaker-fixes-118-4/">business finance productivity essential phone speaker fixes </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-key-strategies-for-success-in-118-4/">business finance productivity key strategies for success in </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-practical-fixes-and-workflows-118-4/">business finance productivity practical fixes and workflows </a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-satta-charts-and-teckjb-118-4/">business finance productivity satta charts and teckjb 118 4</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-the-custom-ai-art-guide-118-4/">business finance productivity the custom ai art guide 118 4</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9-2/">business finance productivity useful online tools guides 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9/">business finance productivity useful online tools guides 118</a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
 <a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype-and-why-it-matters-2/">how to avoid misinformation and hype and why it matters 2</a> 
 <a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
-<a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype-explained-simply/">how to avoid misinformation and hype explained simply</a> 
-<a href="https://polovnakola.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
-<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
-<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-explained-simpl/">how to bookmark and revisit useful resources explained simpl</a> 
-<a href="https://polovnakola.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
-<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-2/">how to build a personal reading list 2</a> 
-<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-a-practical-guide-2/">how to build a personal reading list a practical guide 2</a> 
-<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
-<a href="https://polovnakola.com/how-to-build-a-personal-reading-list-the-basics/">how to build a personal reading list the basics</a> 
-<a href="https://polovnakola.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
-<a href="https://polovnakola.com/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
-<a href="https://polovnakola.com/how-to-build-real-digital-skills-with-online-courses/">how to build real digital skills with online courses</a> 
