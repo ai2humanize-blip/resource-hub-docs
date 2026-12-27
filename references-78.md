@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
+<a href="https://pixect.xyz/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
+<a href="https://pixect.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://pixect.xyz/how-to-avoid-misinformation-and-hype-a-practical-guide-2/">how to avoid misinformation and hype a practical guide 2</a> 
+<a href="https://pixect.xyz/how-to-avoid-misinformation-and-hype-a-practical-guide/">how to avoid misinformation and hype a practical guide</a> 
+<a href="https://pixect.xyz/how-to-avoid-misinformation-and-hype-and-why-it-matters/">how to avoid misinformation and hype and why it matters</a> 
+<a href="https://pixect.xyz/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://pixect.xyz/how-to-bookmark-and-revisit-useful-resources-a-practical-gui/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://pixect.xyz/how-to-build-a-capsule-wardrobe-that-actually-works/">how to build a capsule wardrobe that actually works</a> 
 <a href="https://pixect.xyz/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
 <a href="https://pixect.xyz/how-to-choose-a-baby-name-meaning-origin-and-sound/">how to choose a baby name meaning origin and sound</a> 
 <a href="https://pixect.xyz/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
@@ -130,6 +139,8 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-creative-guide-118-4/">business finance productivity a practical creative guide 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-daily-roundup-118-4/">business finance productivity a practical daily roundup 118 </a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-growth-roundup-118-4/">business finance productivity a practical growth roundup 118</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-janibd-roundup-118-4/">business finance productivity a practical janibd roundup 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-planning-guide-118-4/">business finance productivity a practical planning guide 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
@@ -152,6 +163,7 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-practical-fixes-and-workflows-118-4/">business finance productivity practical fixes and workflows </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-satta-charts-and-teckjb-118-4/">business finance productivity satta charts and teckjb 118 4</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-the-custom-ai-art-guide-118-4/">business finance productivity the custom ai art guide 118 4</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-the-tashbazzi-playbook-118-4/">business finance productivity the tashbazzi playbook 118 4</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9-2/">business finance productivity useful online tools guides 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-useful-online-tools-guides-118-9/">business finance productivity useful online tools guides 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-your-practical-web-toolkit-118-9/">business finance productivity your practical web toolkit 118</a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
 <a href="https://polovnakola.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://polovnakola.com/getting-understanding-how-search-engines-rank-pages-right/">getting understanding how search engines rank pages right</a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-a-smarter-guide-to-online-information-119-6/">guides reviews how tos a smarter guide to online information</a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-a-smarter-way-to-research-online-119-6/">guides reviews how tos a smarter way to research online 119 </a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-for-smarter-online-reading-119-6/">guides reviews how tos for smarter online reading 119 6</a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-for-smarter-online-research-119-6/">guides reviews how tos for smarter online research 119 6</a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-how-to-read-the-web-smarter-119-6/">guides reviews how tos how to read the web smarter 119 6</a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-navigating-online-casinos-and-crypto-119-1/">guides reviews how tos navigating online casinos and crypto </a> 
-<a href="https://polovnakola.com/guides-reviews-how-tos-smarter-online-learning-and-research-119-6/">guides reviews how tos smarter online learning and research </a> 
-<a href="https://polovnakola.com/how-ai-driven-apps-are-transforming-our-daily-digital-experi/">how ai driven apps are transforming our daily digital experi</a> 
-<a href="https://polovnakola.com/how-ai-is-transforming-news-consumption-current-trends-and-f/">how ai is transforming news consumption current trends and f</a> 
-<a href="https://polovnakola.com/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://polovnakola.com/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://polovnakola.com/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
