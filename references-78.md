@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://pixect.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
+<a href="https://pixect.xyz/oxpoll-cc-resource-1/">oxpoll cc resource 1</a> 
+<a href="https://pixect.xyz/phonespeakerclean-com-resource-1/">phonespeakerclean com resource 1</a> 
+<a href="https://pixect.xyz/quikconsolecom-net-resource-1/">quikconsolecom net resource 1</a> 
+<a href="https://pixect.xyz/robthecoins-xyz-resource-1/">robthecoins xyz resource 1</a> 
+<a href="https://pixect.xyz/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
+<a href="https://pixect.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
+<a href="https://pixect.xyz/techvantor-xyz-resource-1/">techvantor xyz resource 1</a> 
 <a href="https://pixect.xyz/the-difference-between-skimming-and-deep-reading-online-a-qu/">the difference between skimming and deep reading online a qu</a> 
 <a href="https://pixect.xyz/thefontworld-net-resource-1/">thefontworld net resource 1</a> 
 <a href="https://pixect.xyz/tlt-ng-resource-1/">tlt ng resource 1</a> 
@@ -102,8 +111,11 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-creative-guide-118-4/">business finance productivity a practical creative guide 118</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-daily-roundup-118-4/">business finance productivity a practical daily roundup 118 </a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-planning-guide-118-4/">business finance productivity a practical planning guide 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-resource-roundup-118-4-2/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-resource-roundup-118-4/">business finance productivity a practical resource roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-roundup-guide-118-4/">business finance productivity a practical roundup guide 118 </a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-web-roundup-118-9/">business finance productivity a practical web roundup 118 9</a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://polovnakola.com/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
 <a href="https://polovnakola.com/how-to-build-real-digital-skills-with-online-courses/">how to build real digital skills with online courses</a> 
-<a href="https://polovnakola.com/how-to-choose-a-baby-name-meaning-origin-and-sound/">how to choose a baby name meaning origin and sound</a> 
-<a href="https://polovnakola.com/how-to-choose-a-travel-esim-for-your-destination/">how to choose a travel esim for your destination</a> 
-<a href="https://polovnakola.com/how-to-choose-the-right-child-care-center-a-comprehensive-gu/">how to choose the right child care center a comprehensive gu</a> 
-<a href="https://polovnakola.com/how-to-compare-sources-on-the-same-story-a-practical-guide/">how to compare sources on the same story a practical guide</a> 
-<a href="https://polovnakola.com/how-to-compare-sources-on-the-same-story-and-why-it-matters/">how to compare sources on the same story and why it matters</a> 
-<a href="https://polovnakola.com/how-to-compare-sources-on-the-same-story-explained-simply-3/">how to compare sources on the same story explained simply 3</a> 
-<a href="https://polovnakola.com/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
-<a href="https://polovnakola.com/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
-<a href="https://polovnakola.com/how-to-evaluate-online-reviews-and-recommendations-a-practic-2/">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://polovnakola.com/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://polovnakola.com/how-to-evaluate-online-reviews-and-recommendations-the-basics/">how to evaluate online reviews and recommendations the basic</a> 
-<a href="https://polovnakola.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 

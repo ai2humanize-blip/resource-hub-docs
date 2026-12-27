@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-76.md) · [‹ prev](references-74.md)
 
+<a href="https://obesetuber.com/everyday-consumer-technology-explained-simply/">everyday consumer technology explained simply</a> 
+<a href="https://obesetuber.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://obesetuber.com/exploring-the-best-digital-tools-online-resources-for-modern-115-8/">exploring the best digital tools online resources for modern</a> 
+<a href="https://obesetuber.com/exploring-the-future-how-ai-and-apps-are-transforming-our-di/">exploring the future how ai and apps are transforming our di</a> 
+<a href="https://obesetuber.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://obesetuber.com/getting-a-simple-framework-for-researching-any-topic-online/">getting a simple framework for researching any topic online</a> 
 <a href="https://obesetuber.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
 <a href="https://obesetuber.com/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
 <a href="https://obesetuber.com/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
@@ -796,9 +802,3 @@
 <a href="https://oceaniccleaningservice.com/how-to-evaluate-online-reviews-and-recommendations/">how to evaluate online reviews and recommendations</a> 
 <a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-a-quick-guide/">how to fact check something in five minutes a quick guide</a> 
 <a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
-<a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
-<a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-the-basics-2/">how to fact check something in five minutes the basics 2</a> 
-<a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-the-basics-3/">how to fact check something in five minutes the basics 3</a> 
-<a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://oceaniccleaningservice.com/how-to-fact-check-something-in-five-minutes/">how to fact check something in five minutes</a> 
-<a href="https://oceaniccleaningservice.com/how-to-find-balanced-coverage-of-a-topic-a-practical-guide-2/">how to find balanced coverage of a topic a practical guide 2</a> 

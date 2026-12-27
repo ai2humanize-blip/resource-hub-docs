@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://ph888com.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
+<a href="https://ph888com.xyz/getting-how-to-bookmark-and-revisit-useful-resources-right/">getting how to bookmark and revisit useful resources right</a> 
+<a href="https://ph888com.xyz/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
+<a href="https://ph888com.xyz/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
+<a href="https://ph888com.xyz/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://ph888com.xyz/getting-simple-habits-of-a-smart-internet-reader-right-2/">getting simple habits of a smart internet reader right 2</a> 
+<a href="https://ph888com.xyz/getting-simple-habits-of-a-smart-internet-reader-right/">getting simple habits of a smart internet reader right</a> 
+<a href="https://ph888com.xyz/getting-what-makes-an-explainer-article-genuinely-useful-rig/">getting what makes an explainer article genuinely useful rig</a> 
+<a href="https://ph888com.xyz/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
 <a href="https://ph888com.xyz/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
 <a href="https://ph888com.xyz/how-classic-card-games-are-played/">how classic card games are played</a> 
 <a href="https://ph888com.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
@@ -793,12 +802,3 @@
 <a href="https://pixect.xyz/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
 <a href="https://pixect.xyz/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
 <a href="https://pixect.xyz/making-sense-of-complex-topics-online-a-practical-guide/">making sense of complex topics online a practical guide</a> 
-<a href="https://pixect.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://pixect.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://pixect.xyz/oxpoll-cc-resource-1/">oxpoll cc resource 1</a> 
-<a href="https://pixect.xyz/phonespeakerclean-com-resource-1/">phonespeakerclean com resource 1</a> 
-<a href="https://pixect.xyz/quikconsolecom-net-resource-1/">quikconsolecom net resource 1</a> 
-<a href="https://pixect.xyz/robthecoins-xyz-resource-1/">robthecoins xyz resource 1</a> 
-<a href="https://pixect.xyz/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
-<a href="https://pixect.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
-<a href="https://pixect.xyz/techvantor-xyz-resource-1/">techvantor xyz resource 1</a> 
