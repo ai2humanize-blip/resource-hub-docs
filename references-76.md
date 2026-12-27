@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-77.md) · [‹ prev](references-75.md)
 
+<a href="https://oceaniccleaningservice.com/how-to-avoid-misinformation-and-hype/">how to avoid misinformation and hype</a> 
+<a href="https://oceaniccleaningservice.com/how-to-bookmark-and-revisit-useful-resources-a-practical-guide/">how to bookmark and revisit useful resources a practical gui</a> 
+<a href="https://oceaniccleaningservice.com/how-to-bookmark-and-revisit-useful-resources-the-basics/">how to bookmark and revisit useful resources the basics</a> 
+<a href="https://oceaniccleaningservice.com/how-to-build-a-capsule-wardrobe-that-actually-works/">how to build a capsule wardrobe that actually works</a> 
+<a href="https://oceaniccleaningservice.com/how-to-build-a-personal-reading-list-a-practical-guide-2/">how to build a personal reading list a practical guide 2</a> 
+<a href="https://oceaniccleaningservice.com/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
 <a href="https://oceaniccleaningservice.com/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
 <a href="https://oceaniccleaningservice.com/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://oceaniccleaningservice.com/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
@@ -340,9 +346,11 @@
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-personal-finance-roundup-116-3/">web tech content a practical personal finance roundup 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-roundup-for-readers-116-8/">web tech content a practical roundup for readers 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-tour-of-linux-and-security-116-3/">web tech content a practical tour of linux and security 116 </a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-ai-crypto-hbar-ondo-and-gme-outlook-116-3/">web tech content ai crypto hbar ondo and gme outlook 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-base64-urls-and-hashing-explained-116-8/">web tech content base64 urls and hashing explained 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-better-polls-audits-and-vote-security-116-8/">web tech content better polls audits and vote security 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-bitcoin-etf-and-xrp-market-insights-116-3/">web tech content bitcoin etf and xrp market insights 116 3</a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-bitcoin-xrp-and-blackrock-etf-market-news-116-3/">web tech content bitcoin xrp and blackrock etf market news 1</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-bitcoin-xrp-retirement-casino-guide-116-3/">web tech content bitcoin xrp retirement casino guide 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-casino-reviews-and-resort-guides-116-8/">web tech content casino reviews and resort guides 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-crypto-ai-and-clean-tech-roundup-116-3/">web tech content crypto ai and clean tech roundup 116 3</a> 
@@ -353,6 +361,7 @@
 <a href="https://oceaniccleaningservice.com/web-tech-content-finance-crypto-and-loan-guides-116-3/">web tech content finance crypto and loan guides 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-linux-kernels-signing-and-boring-software-116-8/">web tech content linux kernels signing and boring software 1</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-privacy-nfts-and-crypto-explained-116-3/">web tech content privacy nfts and crypto explained 116 3</a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-reviews-trading-and-bitcoin-guides-116-3/">web tech content reviews trading and bitcoin guides 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-roundup-better-guides-trust-analysis-116-3/">web tech content roundup better guides trust analysis 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-roundup-bitcoin-xrp-crypto-retirement-116-3/">web tech content roundup bitcoin xrp crypto retirement 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-roundup-crypto-casinos-and-blogs-116-8/">web tech content roundup crypto casinos and blogs 116 8</a> 
@@ -793,12 +802,3 @@
 <a href="https://ph777login.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://ph777login.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
 <a href="https://ph888com.xyz/a-closer-look-at-how-to-find-balanced-coverage-of-a-topic/">a closer look at how to find balanced coverage of a topic</a> 
-<a href="https://ph888com.xyz/a-closer-look-at-how-to-find-reliable-how-to-guides/">a closer look at how to find reliable how to guides</a> 
-<a href="https://ph888com.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://ph888com.xyz/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://ph888com.xyz/a-guide-to-guest-contributing-and-press-outreach/">a guide to guest contributing and press outreach</a> 
-<a href="https://ph888com.xyz/a-practical-guide-to-following-daily-results-and-live-update/">a practical guide to following daily results and live update</a> 
-<a href="https://ph888com.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://ph888com.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://ph888com.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://ph888com.xyz/a-short-introduction-to-urdu-poetry-and-its-major-poets/">a short introduction to urdu poetry and its major poets</a> 
