@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://ph11com.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://ph11com.xyz/hello-world/">hello world</a> 
+<a href="https://ph11com.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://ph11com.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
+<a href="https://ph11com.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://ph11com.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
 <a href="https://ph11com.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://ph11com.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://ph11com.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
 <a href="https://pinasscatter.xyz/the-value-of-slow-careful-reading-a-practical-guide/">the value of slow careful reading a practical guide</a> 
 <a href="https://pinasscatter.xyz/thefontworld-net-resource-2/">thefontworld net resource 2</a> 
-<a href="https://pinasscatter.xyz/tlt-ng-resource-2/">tlt ng resource 2</a> 
-<a href="https://pinasscatter.xyz/todaykeralalotteryresult-net-resource-2/">todaykeralalotteryresult net resource 2</a> 
-<a href="https://pinasscatter.xyz/travel-authorisations-compared-etias-esta-and-the-uk-eta/">travel authorisations compared etias esta and the uk eta</a> 
-<a href="https://pinasscatter.xyz/ttweakflight-cc-resource-2/">ttweakflight cc resource 2</a> 
-<a href="https://pinasscatter.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
-<a href="https://pinasscatter.xyz/understanding-cpm-viewability-and-ad-fraud-in-display-advert/">understanding cpm viewability and ad fraud in display advert</a> 
