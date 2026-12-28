@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
+<a href="https://pinasscatter.xyz/what-makes-a-baby-name-feel-timeless/">what makes a baby name feel timeless</a> 
+<a href="https://pinasscatter.xyz/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
+<a href="https://pinasscatter.xyz/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
+<a href="https://pinasscatter.xyz/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
+<a href="https://pinasscatter.xyz/what-to-know-about-why-niche-blogs-still-matter/">what to know about why niche blogs still matter</a> 
 <a href="https://pinasscatter.xyz/what-to-look-for-in-a-good-news-website-a-practical-guide-2/">what to look for in a good news website a practical guide 2</a> 
 <a href="https://pinasscatter.xyz/what-to-look-for-in-a-good-news-website-a-practical-guide/">what to look for in a good news website a practical guide</a> 
 <a href="https://pinasscatter.xyz/what-to-look-for-when-evaluating-a-link-building-service/">what to look for when evaluating a link building service</a> 
@@ -550,12 +556,14 @@
 <a href="https://playboicartinetworth.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://playboicartinetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-2/">marketing seo growth 50 resources worth bookmarking 118 3 2</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-3/">marketing seo growth 50 resources worth bookmarking 118 3 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3/">marketing seo growth 50 resources worth bookmarking 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-8/">marketing seo growth 50 resources worth bookmarking 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-118-8/">marketing seo growth a bookmark worthy reader s map 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-web-roundup-118-8/">marketing seo growth a bookmark worthy web roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-camo-crypt-roundup-guide-118-3/">marketing seo growth a practical camo crypt roundup guide 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-fact-checked-playbook-118-3/">marketing seo growth a practical fact checked playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-playbook-for-newzcryptos-118-3/">marketing seo growth a practical playbook for newzcryptos 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-reader-s-map-of-the-web-118-8/">marketing seo growth a practical reader s map of the web 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-resource-roundup-118-8/">marketing seo growth a practical resource roundup 118 8</a> 
@@ -571,6 +579,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-guides-for-better-results-118-8/">marketing seo growth practical guides for better results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-ideas-for-lasting-results-118-8/">marketing seo growth practical ideas for lasting results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-tools-and-ad-buying-guide-118-8/">marketing seo growth practical tools and ad buying guide 118</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-signals-risk-and-digital-assets-118-3/">marketing seo growth signals risk and digital assets 118 3</a> 
 <a href="https://playboicartinetworth.com/mastering-app-mastery-navigating-the-digital-world-with-conf/">mastering app mastery navigating the digital world with conf</a> 
 <a href="https://playboicartinetworth.com/mastering-business-finance-productivity-essential-resources-118-9/">mastering business finance productivity essential resources </a> 
 <a href="https://playboicartinetworth.com/mastering-local-seo-a-comprehensive-guide-for-small-business/">mastering local seo a comprehensive guide for small business</a> 
@@ -793,12 +802,3 @@
 <a href="https://polovnakola.com/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
 <a href="https://polovnakola.com/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
 <a href="https://polovnakola.com/bitcoin-and-blockchain-guide-a-beginner-s-guide-to-crypto-fi-119-8/">bitcoin and blockchain guide a beginner s guide to crypto fi</a> 
-<a href="https://polovnakola.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://polovnakola.com/boosting-your-business-and-personal-finances-with-strategic/">boosting your business and personal finances with strategic</a> 
-<a href="https://polovnakola.com/boosting-your-business-with-strategic-personal-finance-and-m/">boosting your business with strategic personal finance and m</a> 
-<a href="https://polovnakola.com/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
-<a href="https://polovnakola.com/building-a-daily-reading-habit-with-short-explainers/">building a daily reading habit with short explainers</a> 
-<a href="https://polovnakola.com/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
-<a href="https://polovnakola.com/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://polovnakola.com/business-finance-productivity-50-resources-worth-bookmarking-119-8-2/">business finance productivity 50 resources worth bookmarking</a> 
-<a href="https://polovnakola.com/business-finance-productivity-50-resources-worth-bookmarking-119-8-3/">business finance productivity 50 resources worth bookmarking</a> 
