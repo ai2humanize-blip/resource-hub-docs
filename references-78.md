@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/understanding-cryptocurrency-a-plain-language-introduction-f/">understanding cryptocurrency a plain language introduction f</a> 
+<a href="https://pinasscatter.xyz/understanding-digital-literacy/">understanding digital literacy</a> 
+<a href="https://pinasscatter.xyz/understanding-fabric-types-and-how-to-care-for-them/">understanding fabric types and how to care for them</a> 
+<a href="https://pinasscatter.xyz/understanding-french-horse-racing-and-turf-guides-what-to-kn/">understanding french horse racing and turf guides what to kn</a> 
+<a href="https://pinasscatter.xyz/understanding-the-air-quality-index-aqi-how-to-read-it-and-w/">understanding the air quality index aqi how to read it and w</a> 
+<a href="https://pinasscatter.xyz/what-ai-writing-and-image-tools-can-and-cannot-do/">what ai writing and image tools can and cannot do</a> 
 <a href="https://pinasscatter.xyz/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
 <a href="https://pinasscatter.xyz/what-makes-a-baby-name-feel-timeless/">what makes a baby name feel timeless</a> 
 <a href="https://pinasscatter.xyz/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
@@ -564,6 +570,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-camo-crypt-roundup-guide-118-3/">marketing seo growth a practical camo crypt roundup guide 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-fact-checked-playbook-118-3/">marketing seo growth a practical fact checked playbook 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-market-intelligence-roundup-118-3/">marketing seo growth a practical market intelligence roundup</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-playbook-for-newzcryptos-118-3/">marketing seo growth a practical playbook for newzcryptos 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-reader-s-map-of-the-web-118-8/">marketing seo growth a practical reader s map of the web 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-resource-roundup-118-8/">marketing seo growth a practical resource roundup 118 8</a> 
@@ -575,7 +582,9 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-reader-s-map-to-useful-online-resourc-118-8/">marketing seo growth a reader s map to useful online resourc</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-roundup-of-useful-content-guides-118-8/">marketing seo growth a roundup of useful content guides 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-focused-content-roundup-118-8/">marketing seo growth a trust focused content roundup 118 8</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-netflix-s-biggest-moves-118-3/">marketing seo growth lessons from netflix s biggest moves 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-products-people-use-118-3/">marketing seo growth lessons from products people use 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-netflix-crypto-and-reader-tips-118-3/">marketing seo growth netflix crypto and reader tips 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-guides-for-better-results-118-8/">marketing seo growth practical guides for better results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-ideas-for-lasting-results-118-8/">marketing seo growth practical ideas for lasting results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-tools-and-ad-buying-guide-118-8/">marketing seo growth practical tools and ad buying guide 118</a> 
@@ -793,12 +802,3 @@
 <a href="https://polovnakola.com/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
 <a href="https://polovnakola.com/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
 <a href="https://polovnakola.com/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://polovnakola.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://polovnakola.com/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
-<a href="https://polovnakola.com/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
-<a href="https://polovnakola.com/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
-<a href="https://polovnakola.com/air-quality-in-delhi-what-drives-the-city-s-pollution-and-ho/">air quality in delhi what drives the city s pollution and ho</a> 
-<a href="https://polovnakola.com/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
-<a href="https://polovnakola.com/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
-<a href="https://polovnakola.com/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
-<a href="https://polovnakola.com/bitcoin-and-blockchain-guide-a-beginner-s-guide-to-crypto-fi-119-8/">bitcoin and blockchain guide a beginner s guide to crypto fi</a> 

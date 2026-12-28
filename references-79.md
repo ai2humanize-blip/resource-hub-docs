@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://polovnakola.com/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://polovnakola.com/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
+<a href="https://polovnakola.com/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
+<a href="https://polovnakola.com/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
+<a href="https://polovnakola.com/air-quality-in-delhi-what-drives-the-city-s-pollution-and-ho/">air quality in delhi what drives the city s pollution and ho</a> 
+<a href="https://polovnakola.com/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
+<a href="https://polovnakola.com/arcenturf-co-resource-2/">arcenturf co resource 2</a> 
+<a href="https://polovnakola.com/bettingagescom-net-resource-2/">bettingagescom net resource 2</a> 
+<a href="https://polovnakola.com/bitcoin-and-blockchain-guide-a-beginner-s-guide-to-crypto-fi-119-8/">bitcoin and blockchain guide a beginner s guide to crypto fi</a> 
 <a href="https://polovnakola.com/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://polovnakola.com/boosting-your-business-and-personal-finances-with-strategic/">boosting your business and personal finances with strategic</a> 
 <a href="https://polovnakola.com/boosting-your-business-with-strategic-personal-finance-and-m/">boosting your business with strategic personal finance and m</a> 
@@ -47,6 +56,7 @@
 <a href="https://polovnakola.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic-3/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
 <a href="https://polovnakola.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://polovnakola.com/digital-tools-and-online-resources-a-smarter-web-guide-119-4/">digital tools and online resources a smarter web guide 119 4</a> 
+<a href="https://polovnakola.com/digital-tools-and-online-resources-how-to-judge-what-you-fin-119-4/">digital tools and online resources how to judge what you fin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-2/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-4/">digital tools online resources 50 resources worth bookmarkin</a> 
@@ -56,10 +66,12 @@
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-research-guide-119-4-2/">digital tools online resources a practical research guide 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-research-guide-119-4/">digital tools online resources a practical research guide 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-roundup-119-9/">digital tools online resources a practical roundup 119 9</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-a-smart-reader-s-guide-119-4/">digital tools online resources a smart reader s guide 119 4</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-smarter-research-guide-119-4/">digital tools online resources a smarter research guide 119 </a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-ai-apps-and-sports-analytics-119-9/">digital tools online resources ai apps and sports analytics </a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-crypto-bitcoin-blockchain-119-9/">digital tools online resources crypto bitcoin blockchain 119</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-a-smarter-digital-life-119-9/">digital tools online resources for a smarter digital life 11</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-for-better-research-119-4/">digital tools online resources for better research 119 4</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-news-and-finance-119-9/">digital tools online resources for news and finance 119 9</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-safer-gambling-news-119-9/">digital tools online resources for safer gambling news 119 9</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-daily-life-119-9/">digital tools online resources for smarter daily life 119 9</a> 
@@ -790,15 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-a-comprehensive-guid-35-2-45/">mastering business finance productivity a comprehensive guid</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-a-comprehensive-read-35-2/">mastering business finance productivity a comprehensive read</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-essential-habits-and-35-2/">mastering business finance productivity essential habits and</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-essential-online-rea-35-2-2/">mastering business finance productivity essential online rea</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-essential-reading-an-35-2-2/">mastering business finance productivity essential reading an</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-essential-skills-for-35-2-5/">mastering business finance productivity essential skills for</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/11/mastering-business-finance-productivity-in-the-digital-age-a-35-2-4/">mastering business finance productivity in the digital age a</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/14/boosting-business-finance-productivity-a-comprehensive-round-35-2/">boosting business finance productivity a comprehensive round</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/14/mastering-business-finance-productivity-essential-tech-tips-35-2/">mastering business finance productivity essential tech tips </a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/14/maximizing-business-finance-productivity-a-comprehensive-tec-35-2/">maximizing business finance productivity a comprehensive tec</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/14/what-to-do-after-a-data-breach/">what to do after a data breach</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/15/elevate-your-business-finance-and-productivity-with-the-best-35-2/">elevate your business finance and productivity with the best</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/15/essential-guide-to-business-finance-and-productivity-in-sout-35-2/">essential guide to business finance and productivity in sout</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/15/essential-guide-to-managing-business-finance-and-productivit-35-2/">essential guide to managing business finance and productivit</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/15/mastering-business-finance-and-productivity-in-book-publishi-35-2/">mastering business finance and productivity in book publishi</a> 
