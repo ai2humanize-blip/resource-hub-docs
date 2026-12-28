@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-77.md) · [‹ prev](references-75.md)
 
+<a href="https://oceaniccleaningservice.com/how-crypto-cards-work-spending-digital-assets-in-everyday-li/">how crypto cards work spending digital assets in everyday li</a> 
+<a href="https://oceaniccleaningservice.com/how-daily-prayer-times-are-calculated/">how daily prayer times are calculated</a> 
+<a href="https://oceaniccleaningservice.com/how-daily-result-updates-work-and-where-to-check-them-online/">how daily result updates work and where to check them online</a> 
+<a href="https://oceaniccleaningservice.com/how-football-league-projections-and-season-simulations-work/">how football league projections and season simulations work</a> 
+<a href="https://oceaniccleaningservice.com/how-live-cryptocurrency-prices-are-tracked-and-reported/">how live cryptocurrency prices are tracked and reported</a> 
+<a href="https://oceaniccleaningservice.com/how-lottery-style-result-charts-are-organized-and-read/">how lottery style result charts are organized and read</a> 
 <a href="https://oceaniccleaningservice.com/how-online-urdu-english-dictionaries-and-translation-tools-w/">how online urdu english dictionaries and translation tools w</a> 
 <a href="https://oceaniccleaningservice.com/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
 <a href="https://oceaniccleaningservice.com/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
@@ -346,11 +352,14 @@
 <a href="https://oceaniccleaningservice.com/web-tech-content-50-resources-worth-bookmarking-116-8/">web tech content 50 resources worth bookmarking 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-clearer-crypto-and-tech-roundup-116-3/">web tech content a clearer crypto and tech roundup 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-decision-making-guide-116-3/">web tech content a practical decision making guide 116 3</a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-better-digital-work-116-3-2/">web tech content a practical guide to better digital work 11</a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-better-digital-work-116-3/">web tech content a practical guide to better digital work 11</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-better-polls-116-8/">web tech content a practical guide to better polls 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-crypto-decisions-116-3/">web tech content a practical guide to crypto decisions 116 3</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-linux-systems-116-8/">web tech content a practical guide to linux systems 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-guide-to-travel-and-money-116-8/">web tech content a practical guide to travel and money 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-personal-finance-roundup-116-3/">web tech content a practical personal finance roundup 116 3</a> 
+<a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-roundup-for-modern-readers-116-3/">web tech content a practical roundup for modern readers 116 </a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-roundup-for-readers-116-8/">web tech content a practical roundup for readers 116 8</a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-a-practical-tour-of-linux-and-security-116-3/">web tech content a practical tour of linux and security 116 </a> 
 <a href="https://oceaniccleaningservice.com/web-tech-content-ai-crypto-hbar-ondo-and-gme-outlook-116-3/">web tech content ai crypto hbar ondo and gme outlook 116 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://ph444casino.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://ph444casino.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://ph444casino.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://ph777login.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://ph777login.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://ph777login.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://ph777login.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://ph777login.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://ph777login.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://ph777login.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://ph777login.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://ph777login.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 

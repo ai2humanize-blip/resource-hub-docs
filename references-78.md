@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/arcenturf-co-resource-1/">arcenturf co resource 1</a> 
+<a href="https://pixect.xyz/bettingagescom-net-resource-1/">bettingagescom net resource 1</a> 
+<a href="https://pixect.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://pixect.xyz/building-a-healthy-daily-reading-habit-and-why-it-matters/">building a healthy daily reading habit and why it matters</a> 
+<a href="https://pixect.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://pixect.xyz/check-matric-results-by-sms-2/">check matric results by sms 2</a> 
+<a href="https://pixect.xyz/contributing-to-specialist-publications-what-to-know/">contributing to specialist publications what to know</a> 
+<a href="https://pixect.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://pixect.xyz/everyday-consumer-technology-explained-simply/">everyday consumer technology explained simply</a> 
 <a href="https://pixect.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
 <a href="https://pixect.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://pixect.xyz/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
@@ -152,6 +161,8 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-3/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-4/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-5/">business finance productivity 50 resources worth bookmarking</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4-6/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-4/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-2/">business finance productivity 50 resources worth bookmarking</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-50-resources-worth-bookmarking-118-9-3/">business finance productivity 50 resources worth bookmarking</a> 
@@ -163,6 +174,7 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-guide-for-teams-118-4/">business finance productivity a practical guide for teams 11</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-janibd-roundup-118-4/">business finance productivity a practical janibd roundup 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-planning-guide-118-4/">business finance productivity a practical planning guide 118</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-professional-guide-118-4/">business finance productivity a practical professional guide</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-resource-roundup-118-4-2/">business finance productivity a practical resource roundup 1</a> 
@@ -790,15 +802,3 @@
 <a href="https://polovnakola.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-roundup-119-9/">digital tools online resources a practical roundup 119 9</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-ai-apps-and-sports-analytics-119-9/">digital tools online resources ai apps and sports analytics </a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-crypto-bitcoin-blockchain-119-9/">digital tools online resources crypto bitcoin blockchain 119</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-for-a-smarter-digital-life-119-9/">digital tools online resources for a smarter digital life 11</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-for-news-and-finance-119-9/">digital tools online resources for news and finance 119 9</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-for-safer-gambling-news-119-9/">digital tools online resources for safer gambling news 119 9</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-daily-life-119-9/">digital tools online resources for smarter daily life 119 9</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-news-consumption-119-9/">digital tools online resources for smarter news consumption </a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-news-ai-evs-trade-119-9/">digital tools online resources news ai evs trade 119 9</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-online-casino-gambling-news-119-9/">digital tools online resources online casino gambling news 1</a> 
-<a href="https://polovnakola.com/discover-the-best-online-marketplaces-for-buying-and-selling/">discover the best online marketplaces for buying and selling</a> 
-<a href="https://polovnakola.com/discovering-the-best-link-building-strategies-for-2023/">discovering the best link building strategies for 2023</a> 
-<a href="https://polovnakola.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
