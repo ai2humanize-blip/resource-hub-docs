@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/why-context-matters-when-reading-online-a-quick-guide/">why context matters when reading online a quick guide</a> 
+<a href="https://pinasscatter.xyz/why-niche-blogs-still-matter-explained-simply/">why niche blogs still matter explained simply</a> 
+<a href="https://pinasscatter.xyz/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
+<a href="https://pixect.xyz/a-beginner-s-guide-to-popular-card-games/">a beginner s guide to popular card games</a> 
+<a href="https://pixect.xyz/a-closer-look-at-how-to-choose-the-perfect-baby-name/">a closer look at how to choose the perfect baby name</a> 
+<a href="https://pixect.xyz/a-closer-look-at-how-to-find-reliable-how-to-guides-2/">a closer look at how to find reliable how to guides 2</a> 
 <a href="https://pixect.xyz/a-closer-look-at-how-to-find-reliable-how-to-guides/">a closer look at how to find reliable how to guides</a> 
 <a href="https://pixect.xyz/a-closer-look-at-how-to-organize-the-information-you-find-on/">a closer look at how to organize the information you find on</a> 
 <a href="https://pixect.xyz/a-closer-look-at-how-to-organize-the-information-you-find-online/">a closer look at how to organize the information you find on</a> 
@@ -537,11 +543,13 @@
 <a href="https://playboicartinetworth.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
 <a href="https://playboicartinetworth.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://playboicartinetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-2/">marketing seo growth 50 resources worth bookmarking 118 3 2</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3/">marketing seo growth 50 resources worth bookmarking 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-8/">marketing seo growth 50 resources worth bookmarking 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-118-8/">marketing seo growth a bookmark worthy reader s map 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-web-roundup-118-8/">marketing seo growth a bookmark worthy web roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-camo-crypt-roundup-guide-118-3/">marketing seo growth a practical camo crypt roundup guide 11</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-reader-s-map-of-the-web-118-8/">marketing seo growth a practical reader s map of the web 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-resource-roundup-118-8/">marketing seo growth a practical resource roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roundup-guide-118-3/">marketing seo growth a practical roundup guide 118 3</a> 
@@ -550,6 +558,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-reader-s-map-to-useful-online-resourc-118-8/">marketing seo growth a reader s map to useful online resourc</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-roundup-of-useful-content-guides-118-8/">marketing seo growth a roundup of useful content guides 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-focused-content-roundup-118-8/">marketing seo growth a trust focused content roundup 118 8</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-products-people-use-118-3/">marketing seo growth lessons from products people use 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-guides-for-better-results-118-8/">marketing seo growth practical guides for better results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-ideas-for-lasting-results-118-8/">marketing seo growth practical ideas for lasting results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-tools-and-ad-buying-guide-118-8/">marketing seo growth practical tools and ad buying guide 118</a> 
@@ -793,12 +802,3 @@
 <a href="https://polovnakola.com/business-finance-productivity-a-useful-wix-roundup-119-8/">business finance productivity a useful wix roundup 119 8</a> 
 <a href="https://polovnakola.com/business-finance-productivity-a-worldwide-resource-roundup-119-8/">business finance productivity a worldwide resource roundup 1</a> 
 <a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-119-8/">business finance productivity bitcoin and blockchain 119 8</a> 
-<a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-guide-119-8-2/">business finance productivity bitcoin and blockchain guide 1</a> 
-<a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-guide-119-8-3/">business finance productivity bitcoin and blockchain guide 1</a> 
-<a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-guide-119-8-4/">business finance productivity bitcoin and blockchain guide 1</a> 
-<a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-guide-119-8-5/">business finance productivity bitcoin and blockchain guide 1</a> 
-<a href="https://polovnakola.com/business-finance-productivity-bitcoin-and-blockchain-guide-119-8/">business finance productivity bitcoin and blockchain guide 1</a> 
-<a href="https://polovnakola.com/business-finance-productivity-crypto-bitcoin-blockchain-119-8/">business finance productivity crypto bitcoin blockchain 119 </a> 
-<a href="https://polovnakola.com/business-finance-productivity-crypto-blockchain-and-ai-apps-119-8/">business finance productivity crypto blockchain and ai apps </a> 
-<a href="https://polovnakola.com/business-finance-productivity-crypto-guide-for-beginners-119-8/">business finance productivity crypto guide for beginners 119</a> 
-<a href="https://polovnakola.com/business-finance-productivity-essential-resource-roundup-119-8/">business finance productivity essential resource roundup 119</a> 
