@@ -2,6 +2,13 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pixect.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://pixect.xyz/a-practical-guide-to-indonesian-government-documents-ktp-npw/">a practical guide to indonesian government documents ktp npw</a> 
+<a href="https://pixect.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://pixect.xyz/a-readers-guide-to-advertising-and-editorial-standards/">a readers guide to advertising and editorial standards</a> 
+<a href="https://pixect.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://pixect.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://pixect.xyz/arcenturf-co-resource-1-2/">arcenturf co resource 1 2</a> 
 <a href="https://pixect.xyz/arcenturf-co-resource-1/">arcenturf co resource 1</a> 
 <a href="https://pixect.xyz/bettingagescom-net-resource-1/">bettingagescom net resource 1</a> 
 <a href="https://pixect.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
@@ -174,6 +181,7 @@
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-guide-for-teams-118-4/">business finance productivity a practical guide for teams 11</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-janibd-roundup-118-4/">business finance productivity a practical janibd roundup 118</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-planning-guide-118-4/">business finance productivity a practical planning guide 118</a> 
+<a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-professional-guide-118-4-2/">business finance productivity a practical professional guide</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-professional-guide-118-4/">business finance productivity a practical professional guide</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-roundup-118-4/">business finance productivity a practical reader s roundup 1</a> 
 <a href="https://playboicartinetworth.com/business-finance-productivity-a-practical-reader-s-web-guide-118-9/">business finance productivity a practical reader s web guide</a> 
@@ -523,11 +531,13 @@
 <a href="https://playboicartinetworth.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
 <a href="https://playboicartinetworth.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://playboicartinetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3/">marketing seo growth 50 resources worth bookmarking 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-8/">marketing seo growth 50 resources worth bookmarking 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-118-8/">marketing seo growth a bookmark worthy reader s map 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-web-roundup-118-8/">marketing seo growth a bookmark worthy web roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-reader-s-map-of-the-web-118-8/">marketing seo growth a practical reader s map of the web 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-resource-roundup-118-8/">marketing seo growth a practical resource roundup 118 8</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roundup-guide-118-3/">marketing seo growth a practical roundup guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-reader-s-map-to-useful-online-resourc-118-8/">marketing seo growth a reader s map to useful online resourc</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-roundup-of-useful-content-guides-118-8/">marketing seo growth a roundup of useful content guides 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-focused-content-roundup-118-8/">marketing seo growth a trust focused content roundup 118 8</a> 
@@ -792,13 +802,3 @@
 <a href="https://polovnakola.com/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
 <a href="https://polovnakola.com/common-home-repairs-you-can-safely-do-yourself/">common home repairs you can safely do yourself</a> 
 <a href="https://polovnakola.com/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://polovnakola.com/comprendre-les-paris-hippiques-les-bases/">comprendre les paris hippiques les bases</a> 
-<a href="https://polovnakola.com/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://polovnakola.com/criptano-com/">criptano com</a> 
-<a href="https://polovnakola.com/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
-<a href="https://polovnakola.com/daily-satta-results/">daily satta results</a> 
-<a href="https://polovnakola.com/decoding-today-s-news-in-depth-analysis-and-expert-insights/">decoding today s news in depth analysis and expert insights</a> 
-<a href="https://polovnakola.com/demystifying-cryptocurrency-bitcoin-and-blockchain-a-practic-3/">demystifying cryptocurrency bitcoin and blockchain a practic</a> 
-<a href="https://polovnakola.com/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-9/">digital tools online resources 50 resources worth bookmarkin</a> 
-<a href="https://polovnakola.com/digital-tools-online-resources-a-practical-roundup-119-9/">digital tools online resources a practical roundup 119 9</a> 

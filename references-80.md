@@ -2,6 +2,19 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/creating-online-polls-and-surveys-and-reading-results-what-t/">creating online polls and surveys and reading results what t</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/free-online-developer-tools-and-utilities-what-to-know/">free online developer tools and utilities what to know</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/how-to-guides-for-bangladeshi-government-services-and-docume/">how to guides for bangladeshi government services and docume</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/how-to-guides-for-nigerian-government-services-ids-and-permi/">how to guides for nigerian government services ids and permi</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/how-to-guides-for-philippine-government-ids-and-public-servi/">how to guides for philippine government ids and public servi</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/how-to-guides-for-south-african-ids-grants-and-services-what/">how to guides for south african ids grants and services what</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/23/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/23/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/23/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/23/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
@@ -789,16 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/staycluedup.html">staycluedup</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/staying-informed-how-to-navigate-today-s-news-landscape-for-.html">staying informed how to navigate today s news landscape for</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/staying-safe-and-informed-the-latest-online-casino-and-gambl.html">staying safe and informed the latest online casino and gambl</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/staying-safe-and-responsible-the-latest-online-casino-and-ga.html">staying safe and responsible the latest online casino and ga</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/stealthgram.html">stealthgram</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/superlot2-com.html">superlot2 com</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/tashbazzi.html">tashbazzi</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/tbnexpress-com.html">tbnexpress com</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/techquillercom.html">techquillercom</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/term-of-service.html">term of service</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-basics-of-staying-safe-while-browsing-and-why-it-matters.html">the basics of staying safe while browsing and why it matters</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-basics-of-staying-safe-while-browsing-the-basics.html">the basics of staying safe while browsing the basics</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-basics-of-staying-safe-while-browsing.html">the basics of staying safe while browsing</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-difference-between-skimming-and-deep-reading-online-a-pr.html">the difference between skimming and deep reading online a pr</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-dm-serif-display-and-dm-sans-pairing.html">the dm serif display and dm sans pairing</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/the-future-of-app-development-navigating-trends-and-innovati.html">the future of app development navigating trends and innovati</a> 
