@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://playful-cheesecake-d8002a.netlify.app/urducentral.html">urducentral</a> 
+<a href="https://playful-ganache-b03956.netlify.app/how-to-choose-a-virtual-seo-expert-in-2026.html">how to choose a virtual seo expert in 2026</a> 
+<a href="https://playful-panda-fbd78a.netlify.app/the-value-of-slow-careful-reading.html">the value of slow careful reading</a> 
+<a href="https://pldt777.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://pldt777.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://pldt777.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://pldt777.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://pldt777.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://pldt777.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://pldt777.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://pldt777.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
 <a href="https://pldt777.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
@@ -97,6 +106,7 @@
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-3/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-5/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4-6/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-guide-119-4/">digital tools online resources a practical guide 119 4</a> 
@@ -124,6 +134,8 @@
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-reading-119-4-2/">digital tools online resources for smarter online reading 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-reading-119-4/">digital tools online resources for smarter online reading 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4-2/">digital tools online resources for smarter online research 1</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4-3/">digital tools online resources for smarter online research 1</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4-4/">digital tools online resources for smarter online research 1</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4/">digital tools online resources for smarter online research 1</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-reading-119-4/">digital tools online resources for smarter reading 119 4</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-research-119-4-2/">digital tools online resources for smarter research 119 4 2</a> 
@@ -790,15 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-2/">mastering business finance productivity in the digital age 3</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-3/">mastering business finance productivity in the digital age 3</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-4/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-5/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-6/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-35-2-7/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-in-the-digital-age-a-35-2/">mastering business finance productivity in the digital age a</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/recognizing-credible-experts-online-and-why-it-matters/">recognizing credible experts online and why it matters</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-11/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-12/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-13/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-14/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-15/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-16/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-17/">mastering business finance productivity a comprehensive guid</a> 

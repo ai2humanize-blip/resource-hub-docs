@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/xqhz8PPB">xqhz8PPB</a> 
+<a href="https://pastebin.com/zA7AADTi">zA7AADTi</a> 
+<a href="https://pastebin.com/zSHaRgwz">zSHaRgwz</a> 
+<a href="https://pastebin.com/zUwVesK5">zUwVesK5</a> 
+<a href="https://pastebin.com/zZ1Vi8yG">zZ1Vi8yG</a> 
+<a href="https://pastelink.net/1yws1ra5">1yws1ra5</a> 
 <a href="https://pastelink.net/pnwwj2rh">pnwwj2rh</a> 
 <a href="https://pastelink.net/tz25k7oh">tz25k7oh</a> 
 <a href="https://pastelink.net/wxjb1l63">wxjb1l63</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics-2/">how to tell if a website is trustworthy the basics 2</a> 
 <a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
 <a href="https://pinasscatter.xyz/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
-<a href="https://pinasscatter.xyz/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
-<a href="https://pinasscatter.xyz/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
-<a href="https://pinasscatter.xyz/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
-<a href="https://pinasscatter.xyz/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
-<a href="https://pinasscatter.xyz/ivanaturf-cc/">ivanaturf cc</a> 
-<a href="https://pinasscatter.xyz/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
