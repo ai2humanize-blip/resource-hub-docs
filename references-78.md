@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://pinasscatter.xyz/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://pinasscatter.xyz/how-to-build-a-weekly-cleaning-routine-that-actually-sticks/">how to build a weekly cleaning routine that actually sticks</a> 
+<a href="https://pinasscatter.xyz/how-to-choose-a-baby-name-meaning-origin-and-sound/">how to choose a baby name meaning origin and sound</a> 
+<a href="https://pinasscatter.xyz/how-to-find-balanced-coverage-of-a-topic-a-quick-guide/">how to find balanced coverage of a topic a quick guide</a> 
+<a href="https://pinasscatter.xyz/how-to-find-balanced-coverage-of-a-topic-the-basics/">how to find balanced coverage of a topic the basics</a> 
 <a href="https://pinasscatter.xyz/how-to-find-out-when-a-movie-or-show-releases-and-where-to-s/">how to find out when a movie or show releases and where to s</a> 
 <a href="https://pinasscatter.xyz/how-to-find-reliable-how-to-guides-a-practical-guide/">how to find reliable how to guides a practical guide</a> 
 <a href="https://pinasscatter.xyz/how-to-find-reliable-how-to-guides-a-quick-guide/">how to find reliable how to guides a quick guide</a> 
@@ -610,6 +616,7 @@
 <a href="https://playboicartinetworth.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://playboicartinetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-10/">marketing seo growth 50 resources worth bookmarking 118 3 10</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-11/">marketing seo growth 50 resources worth bookmarking 118 3 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-2/">marketing seo growth 50 resources worth bookmarking 118 3 2</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-3/">marketing seo growth 50 resources worth bookmarking 118 3 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-4/">marketing seo growth 50 resources worth bookmarking 118 3 4</a> 
@@ -648,9 +655,11 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-reader-s-map-to-useful-online-resourc-118-8/">marketing seo growth a reader s map to useful online resourc</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-roundup-of-useful-content-guides-118-8/">marketing seo growth a roundup of useful content guides 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-smarter-content-roundup-118-3/">marketing seo growth a smarter content roundup 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-smarter-travel-content-playbook-118-3/">marketing seo growth a smarter travel content playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-focused-content-roundup-118-8/">marketing seo growth a trust focused content roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-betting-ages-disclosure-and-ai-118-3/">marketing seo growth betting ages disclosure and ai 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-news-and-market-signals-118-3/">marketing seo growth crypto news and market signals 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-trends-and-content-strategy-118-3/">marketing seo growth crypto trends and content strategy 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-linux-software-118-3/">marketing seo growth lessons from linux software 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-netflix-s-biggest-moves-118-3/">marketing seo growth lessons from netflix s biggest moves 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-products-people-use-118-3/">marketing seo growth lessons from products people use 118 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://playboicartinetworth.com/web-tech-content-ayat-al-kursi-duas-and-zakat-guide-118-6/">web tech content ayat al kursi duas and zakat guide 118 6</a> 
 <a href="https://playboicartinetworth.com/web-tech-content-rare-boy-names-zakat-shab-e-qadr-kalma-118-6/">web tech content rare boy names zakat shab e qadr kalma 118 </a> 
 <a href="https://playboicartinetworth.com/web-tech-content-rare-dutch-names-and-their-meanings-118-6/">web tech content rare dutch names and their meanings 118 6</a> 
-<a href="https://playboicartinetworth.com/web-tech-content-roundup-news-urdu-and-translation-118-6/">web tech content roundup news urdu and translation 118 6</a> 
-<a href="https://playboicartinetworth.com/web-tech-content-tracking-streaming-releases-and-dates-118-6/">web tech content tracking streaming releases and dates 118 6</a> 
-<a href="https://playboicartinetworth.com/web-tech-content-urdu-tools-poetry-and-web-stats-118-6/">web tech content urdu tools poetry and web stats 118 6</a> 
-<a href="https://playboicartinetworth.com/web-tech-content-zakat-laylat-al-qadr-and-worship-guide-118-6/">web tech content zakat laylat al qadr and worship guide 118 </a> 
-<a href="https://playboicartinetworth.com/what-a-blockchain-actually-is-and-how-it-works/">what a blockchain actually is and how it works</a> 
-<a href="https://playboicartinetworth.com/what-going-wide-in-distribution-gets-you/">what going wide in distribution gets you</a> 
-<a href="https://playboicartinetworth.com/what-is-a-panchang-tithi-nakshatra-yoga-and-karana-explained/">what is a panchang tithi nakshatra yoga and karana explained</a> 
-<a href="https://playboicartinetworth.com/what-is-zakat-and-how-the-nisab-threshold-is-determined/">what is zakat and how the nisab threshold is determined</a> 
-<a href="https://playboicartinetworth.com/what-makes-an-explainer-article-genuinely-useful-a-practical-guide/">what makes an explainer article genuinely useful a practical</a> 
