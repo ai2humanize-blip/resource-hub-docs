@@ -2,6 +2,24 @@
 
 [index](README.md) · [next ›](references-84.md) · [‹ prev](references-82.md)
 
+<a href="https://royalkesarcompany.com/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
+<a href="https://royalkesarcompany.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://royalkesarcompany.com/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
+<a href="https://royalkesarcompany.com/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
+<a href="https://royalkesarcompany.com/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
+<a href="https://royalkesarcompany.com/get-a-birth-certificate-in-south-africa/">get a birth certificate in south africa</a> 
+<a href="https://royalkesarcompany.com/getting-building-a-healthy-daily-reading-habit-right-2/">getting building a healthy daily reading habit right 2</a> 
+<a href="https://royalkesarcompany.com/getting-building-a-healthy-daily-reading-habit-right-3/">getting building a healthy daily reading habit right 3</a> 
+<a href="https://royalkesarcompany.com/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-avoid-misinformation-and-hype-right-2/">getting how to avoid misinformation and hype right 2</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-find-reliable-how-to-guides-right-2/">getting how to find reliable how to guides right 2</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-get-the-most-out-of-online-guides-right/">getting how to get the most out of online guides right</a> 
+<a href="https://royalkesarcompany.com/getting-how-to-organize-the-information-you-find-online-righ/">getting how to organize the information you find online righ</a> 
+<a href="https://royalkesarcompany.com/getting-making-sense-of-complex-topics-online-right-2/">getting making sense of complex topics online right 2</a> 
+<a href="https://royalkesarcompany.com/getting-making-sense-of-complex-topics-online-right/">getting making sense of complex topics online right</a> 
+<a href="https://royalkesarcompany.com/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
 <a href="https://royalkesarcompany.com/getting-the-value-of-slow-careful-reading-right/">getting the value of slow careful reading right</a> 
 <a href="https://royalkesarcompany.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://royalkesarcompany.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
@@ -784,21 +802,3 @@
 <a href="https://serpinsightlinkinsertion.in.net/blog/understanding-free-to-play-online-card-games/">understanding free to play online card games</a> 
 <a href="https://serpinsightlinkinsertion.in.net/blog/understanding-odds-probability-and-responsible-play-in-numbe/">understanding odds probability and responsible play in numbe</a> 
 <a href="https://serpinsightlinkinsertion.in.net/blog/understanding-taxable-events-in-cryptocurrency/">understanding taxable events in cryptocurrency</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/using-a-crypto-card-for-travel-fees-fx-and-what-to-check/">using a crypto card for travel fees fx and what to check</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/water-stuck-in-your-phone-speaker-what-actually-helps/">water stuck in your phone speaker what actually helps</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-makes-an-explainer-article-genuinely-useful/">what makes an explainer article genuinely useful</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-know-about-how-to-avoid-misinformation-and-hype/">what to know about how to avoid misinformation and hype</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-know-about-how-to-find-reliable-how-to-guides/">what to know about how to find reliable how to guides</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-know-about-how-to-get-the-most-out-of-online-guides/">what to know about how to get the most out of online guides</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-know-about-how-to-spot-low-quality-content-online/">what to know about how to spot low quality content online</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-look-for-in-a-good-news-website-a-quick-guide/">what to look for in a good news website a quick guide</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/what-to-look-for-in-a-good-news-website-the-basics/">what to look for in a good news website the basics</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-niche-blogs-still-matter-and-why-it-matters/">why niche blogs still matter and why it matters</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-primary-sources-matter-and-how-to-find-them-a-quick-guid/">why primary sources matter and how to find them a quick guid</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-release-dates-change-and-how-to-stay-updated/">why release dates change and how to stay updated</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/why-you-have-gnats-indoors-and-how-to-identify-the-source/">why you have gnats indoors and how to identify the source</a> 
-<a href="https://serpinsightlinkinsertion.in.net/blog/zakat-al-fitr-and-the-lunar-calendar-a-practical-overview-2/">zakat al fitr and the lunar calendar a practical overview 2</a> 

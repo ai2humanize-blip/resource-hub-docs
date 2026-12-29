@@ -259,7 +259,7 @@ A directory of trusted resources and references across news, cryptocurrency, tec
 - [Reference set 94](references-94.md)
 - [Reference set 95](references-95.md)
 
-_75,394 curated references across 95 sets._
+_75,424 curated references across 95 sets._
 
 ### New & recently launched sites
 [New resources →](new-sites.md)
