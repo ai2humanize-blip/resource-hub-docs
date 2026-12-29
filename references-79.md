@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://playboicartinetworth.com/what-to-know-about-the-difference-between-skimming-and-deep/">what to know about the difference between skimming and deep</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
+<a href="https://playboicartinetworth.com/what-to-look-for-in-a-good-news-website-2/">what to look for in a good news website 2</a> 
+<a href="https://playboicartinetworth.com/what-to-look-for-in-a-good-news-website-the-basics/">what to look for in a good news website the basics</a> 
+<a href="https://playboicartinetworth.com/what-to-look-for-in-a-good-news-website/">what to look for in a good news website</a> 
+<a href="https://playboicartinetworth.com/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
+<a href="https://playboicartinetworth.com/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
+<a href="https://playboicartinetworth.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
+<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-2/">why niche blogs still matter 2</a> 
 <a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-3/">why niche blogs still matter 3</a> 
 <a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-4/">why niche blogs still matter 4</a> 
 <a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
@@ -793,12 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3-2/">mastering digital tools online resources a comprehensive gui</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3/">mastering digital tools online resources a comprehensive gui</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-online-information-guides-reviews-how-tos-for-smar-35-10/">mastering online information guides reviews how tos for smar</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/essential-strategies-for-business-finance-productivity-in-th-35-2/">essential strategies for business finance productivity in th</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/how-to-fact-check-something-in-five-minutes-explained-simply-2/">how to fact check something in five minutes explained simply</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/master-business-finance-productivity-a-comprehensive-guide-t-35-2/">master business finance productivity a comprehensive guide t</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/master-business-finance-productivity-top-online-resources-st-35-2/">master business finance productivity top online resources st</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-and-productivity-a-guide-to-smart-35-2/">mastering business finance and productivity a guide to smart</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-and-productivity-in-the-digital-a-35-2-2/">mastering business finance and productivity in the digital a</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-a-comprehensive-guid-35-2-10/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/08/mastering-business-finance-productivity-a-comprehensive-guid-35-2-4/">mastering business finance productivity a comprehensive guid</a> 
