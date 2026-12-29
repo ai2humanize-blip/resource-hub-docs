@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://playboicartinetworth.com/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 
+<a href="https://playboicartinetworth.com/what-makes-an-explainer-article-genuinely-useful-explained-s/">what makes an explainer article genuinely useful explained s</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-a-simple-framework-for-researching-any-topic-online/">what to know about a simple framework for researching any to</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-how-to-bookmark-and-revisit-useful-resour/">what to know about how to bookmark and revisit useful resour</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-how-to-evaluate-online-reviews-and-recomm/">what to know about how to evaluate online reviews and recomm</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-how-to-get-the-most-out-of-online-guides/">what to know about how to get the most out of online guides</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-recognizing-credible-experts-online/">what to know about recognizing credible experts online</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
+<a href="https://playboicartinetworth.com/what-to-know-about-the-difference-between-skimming-and-deep-2/">what to know about the difference between skimming and deep </a> 
 <a href="https://playboicartinetworth.com/what-to-know-about-the-difference-between-skimming-and-deep/">what to know about the difference between skimming and deep</a> 
 <a href="https://playboicartinetworth.com/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
 <a href="https://playboicartinetworth.com/what-to-look-for-in-a-good-news-website-2/">what to look for in a good news website 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/06/how-to-bookmark-and-revisit-useful-resources-and-why-it-matt/">how to bookmark and revisit useful resources and why it matt</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/06/how-to-build-a-personal-reading-list-the-basics/">how to build a personal reading list the basics</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/06/how-to-tell-if-a-website-is-trustworthy-a-quick-guide-2/">how to tell if a website is trustworthy a quick guide 2</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/06/the-basics-of-staying-safe-while-browsing-the-basics/">the basics of staying safe while browsing the basics</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/06/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/06/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-essential-skills-for-35-2/">mastering business finance productivity essential skills for</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-essential-web-skills-35-7/">mastering business finance productivity essential web skills</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-in-the-digital-age-35-2/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3-2/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3/">mastering digital tools online resources a comprehensive gui</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-online-information-guides-reviews-how-tos-for-smar-35-10/">mastering online information guides reviews how tos for smar</a> 

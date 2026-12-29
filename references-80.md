@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/06/the-basics-of-staying-safe-while-browsing-the-basics/">the basics of staying safe while browsing the basics</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/06/what-to-know-about-how-to-read-the-news-without-getting-over/">what to know about how to read the news without getting over</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/06/why-context-matters-when-reading-online-the-basics/">why context matters when reading online the basics</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-essential-skills-for-35-2/">mastering business finance productivity essential skills for</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-essential-web-skills-35-7/">mastering business finance productivity essential web skills</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-business-finance-productivity-in-the-digital-age-35-2/">mastering business finance productivity in the digital age 3</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3-2/">mastering digital tools online resources a comprehensive gui</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-digital-tools-online-resources-a-comprehensive-gui-35-3/">mastering digital tools online resources a comprehensive gui</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/07/mastering-online-information-guides-reviews-how-tos-for-smar-35-10/">mastering online information guides reviews how tos for smar</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/essential-strategies-for-business-finance-productivity-in-th-35-2/">essential strategies for business finance productivity in th</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/how-to-fact-check-something-in-five-minutes-explained-simply-2/">how to fact check something in five minutes explained simply</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/08/how-to-fact-check-something-in-five-minutes-the-basics/">how to fact check something in five minutes the basics</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-bookmark-and-revisit-useful-resources-explained-simpl.html">how to bookmark and revisit useful resources explained simpl</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-boost-your-digital-experience-with-the-latest-apps-an.html">how to boost your digital experience with the latest apps an</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-cater-for-dietary-restrictions.html">how to cater for dietary restrictions</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-choose-a-virtual-seo-expert-in-2026.html">how to choose a virtual seo expert in 2026</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-choose-scarf-you-should-know-before.html">how to choose scarf you should know before</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-compare-sources-on-the-same-story.html">how to compare sources on the same story</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-evaluate-a-cryptocurrency-before-you-invest.html">how to evaluate a cryptocurrency before you invest</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-evaluate-online-reviews-and-recommendations-a-practic.html">how to evaluate online reviews and recommendations a practic</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-evaluate-online-reviews-and-recommendations-a-quick-g.html">how to evaluate online reviews and recommendations a quick g</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-fact-check-something-in-five-minutes-and-why-it-matte.html">how to fact check something in five minutes and why it matte</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-fact-check-something-in-five-minutes-explained-simply.html">how to fact check something in five minutes explained simply</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/how-to-fact-check-something-in-five-minutes-the-basics.html">how to fact check something in five minutes the basics</a> 
