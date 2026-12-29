@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://pldt777.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://pldt777.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://pldt777.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://pldt777.xyz/hello-world/">hello world</a> 
+<a href="https://pldt777.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
+<a href="https://pldt777.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
+<a href="https://pldt777.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://pldt777.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
+<a href="https://pldt777.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://pldt777.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://pldt777.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
 <a href="https://poetic-hummingbird-8ff4cf.netlify.app/building-a-daily-reading-habit-with-short-explainers.html">building a daily reading habit with short explainers</a> 
@@ -92,6 +101,7 @@
 <a href="https://polovnakola.com/digital-tools-online-resources-50-resources-worth-bookmarkin-119-9/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-guide-119-4/">digital tools online resources a practical guide 119 4</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-research-guide-119-4-2/">digital tools online resources a practical research guide 11</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-a-practical-research-guide-119-4-3/">digital tools online resources a practical research guide 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-research-guide-119-4/">digital tools online resources a practical research guide 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-roundup-119-9/">digital tools online resources a practical roundup 119 9</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-a-practical-roundup-guide-119-4/">digital tools online resources a practical roundup guide 119</a> 
@@ -111,7 +121,9 @@
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-daily-life-119-9/">digital tools online resources for smarter daily life 119 9</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-news-consumption-119-9/">digital tools online resources for smarter news consumption </a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-news-reading-119-4/">digital tools online resources for smarter news reading 119 </a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-reading-119-4-2/">digital tools online resources for smarter online reading 11</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-reading-119-4/">digital tools online resources for smarter online reading 11</a> 
+<a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4-2/">digital tools online resources for smarter online research 1</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-online-research-119-4/">digital tools online resources for smarter online research 1</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-reading-119-4/">digital tools online resources for smarter reading 119 4</a> 
 <a href="https://polovnakola.com/digital-tools-online-resources-for-smarter-research-119-4-2/">digital tools online resources for smarter research 119 4 2</a> 
@@ -790,15 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-15/">mastering business finance productivity a comprehensive guid</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-16/">mastering business finance productivity a comprehensive guid</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-17/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-18/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-19/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-20/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-21/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-22/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-a-comprehensive-guid-35-2-23/">mastering business finance productivity a comprehensive guid</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-essential-skills-for-35-2-2/">mastering business finance productivity essential skills for</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-essential-skills-for-35-2-3/">mastering business finance productivity essential skills for</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-in-the-digital-age-35-2-10/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-in-the-digital-age-35-2-8/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-in-the-digital-age-35-2-9/">mastering business finance productivity in the digital age 3</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/09/mastering-business-finance-productivity-in-the-digital-age-a-35-2-2/">mastering business finance productivity in the digital age a</a> 

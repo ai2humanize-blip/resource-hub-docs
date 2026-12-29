@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://pinasscatter.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
+<a href="https://pinasscatter.xyz/oxpoll-cc-resource-2-2/">oxpoll cc resource 2 2</a> 
+<a href="https://pinasscatter.xyz/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
+<a href="https://pinasscatter.xyz/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
+<a href="https://pinasscatter.xyz/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
 <a href="https://pinasscatter.xyz/robthecoins-xyz-resource-2/">robthecoins xyz resource 2</a> 
 <a href="https://pinasscatter.xyz/seo-fundamentals-and-ai-search-visibility-what-to-know/">seo fundamentals and ai search visibility what to know</a> 
 <a href="https://pinasscatter.xyz/simple-habits-of-a-smart-internet-reader-a-quick-guide/">simple habits of a smart internet reader a quick guide</a> 
@@ -583,6 +589,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-3/">marketing seo growth 50 resources worth bookmarking 118 3 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-4/">marketing seo growth 50 resources worth bookmarking 118 3 4</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-5/">marketing seo growth 50 resources worth bookmarking 118 3 5</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-6/">marketing seo growth 50 resources worth bookmarking 118 3 6</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3/">marketing seo growth 50 resources worth bookmarking 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-8/">marketing seo growth 50 resources worth bookmarking 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-118-8/">marketing seo growth a bookmark worthy reader s map 118 8</a> 
@@ -590,6 +597,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-camo-crypt-roundup-guide-118-3/">marketing seo growth a practical camo crypt roundup guide 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-casino-content-roundup-118-3-2/">marketing seo growth a practical casino content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-casino-content-roundup-118-3/">marketing seo growth a practical casino content roundup 118 </a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-cross-topic-roundup-118-3/">marketing seo growth a practical cross topic roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-fact-checked-playbook-118-3/">marketing seo growth a practical fact checked playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-linux-software-roundup-118-3/">marketing seo growth a practical linux software roundup 118 </a> 
@@ -616,6 +624,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-ideas-for-lasting-results-118-8/">marketing seo growth practical ideas for lasting results 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-practical-tools-and-ad-buying-guide-118-8/">marketing seo growth practical tools and ad buying guide 118</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-signals-risk-and-digital-assets-118-3/">marketing seo growth signals risk and digital assets 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-topics-readers-trust-search-and-use-118-3/">marketing seo growth topics readers trust search and use 118</a> 
 <a href="https://playboicartinetworth.com/mastering-app-mastery-navigating-the-digital-world-with-conf/">mastering app mastery navigating the digital world with conf</a> 
 <a href="https://playboicartinetworth.com/mastering-business-finance-productivity-essential-resources-118-9/">mastering business finance productivity essential resources </a> 
 <a href="https://playboicartinetworth.com/mastering-local-seo-a-comprehensive-guide-for-small-business/">mastering local seo a comprehensive guide for small business</a> 
@@ -793,12 +802,3 @@
 <a href="https://pldt777.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://pldt777.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://pldt777.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://pldt777.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://pldt777.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://pldt777.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://pldt777.xyz/hello-world/">hello world</a> 
-<a href="https://pldt777.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://pldt777.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://pldt777.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://pldt777.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://pldt777.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
