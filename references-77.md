@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/utU4gxe8">utU4gxe8</a> 
+<a href="https://pastebin.com/vLd3S3VY">vLd3S3VY</a> 
+<a href="https://pastebin.com/vgQBXvEL">vgQBXvEL</a> 
+<a href="https://pastebin.com/wQneH2CF">wQneH2CF</a> 
+<a href="https://pastebin.com/xYYmsSB7">xYYmsSB7</a> 
+<a href="https://pastebin.com/xnrySK8Z">xnrySK8Z</a> 
 <a href="https://pastebin.com/xqhz8PPB">xqhz8PPB</a> 
 <a href="https://pastebin.com/zA7AADTi">zA7AADTi</a> 
 <a href="https://pastebin.com/zSHaRgwz">zSHaRgwz</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/how-to-navigate-indonesian-public-services-online/">how to navigate indonesian public services online</a> 
 <a href="https://pinasscatter.xyz/how-to-organize-the-information-you-find-online-a-quick-guid/">how to organize the information you find online a quick guid</a> 
 <a href="https://pinasscatter.xyz/how-to-read-choghadiya-and-auspicious-daily-timings/">how to read choghadiya and auspicious daily timings</a> 
-<a href="https://pinasscatter.xyz/how-to-read-the-news-without-getting-overwhelmed-a-quick-guide/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://pinasscatter.xyz/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
-<a href="https://pinasscatter.xyz/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
-<a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics-2/">how to tell if a website is trustworthy the basics 2</a> 
-<a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
-<a href="https://pinasscatter.xyz/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 

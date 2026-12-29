@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/how-to-read-the-news-without-getting-overwhelmed-a-quick-guide/">how to read the news without getting overwhelmed a quick gui</a> 
+<a href="https://pinasscatter.xyz/how-to-spot-low-quality-content-online-the-basics/">how to spot low quality content online the basics</a> 
+<a href="https://pinasscatter.xyz/how-to-tell-explainer-journalism-from-opinion/">how to tell explainer journalism from opinion</a> 
+<a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics-2/">how to tell if a website is trustworthy the basics 2</a> 
+<a href="https://pinasscatter.xyz/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
+<a href="https://pinasscatter.xyz/how-travel-esims-work-and-why-travellers-use-them-instead-of/">how travel esims work and why travellers use them instead of</a> 
 <a href="https://pinasscatter.xyz/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
 <a href="https://pinasscatter.xyz/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
 <a href="https://pinasscatter.xyz/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
@@ -597,6 +603,8 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-5/">marketing seo growth 50 resources worth bookmarking 118 3 5</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-6/">marketing seo growth 50 resources worth bookmarking 118 3 6</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-7/">marketing seo growth 50 resources worth bookmarking 118 3 7</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-8/">marketing seo growth 50 resources worth bookmarking 118 3 8</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-9/">marketing seo growth 50 resources worth bookmarking 118 3 9</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3/">marketing seo growth 50 resources worth bookmarking 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-8/">marketing seo growth 50 resources worth bookmarking 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-bookmark-worthy-reader-s-map-118-8/">marketing seo growth a bookmark worthy reader s map 118 8</a> 
@@ -607,6 +615,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-cross-topic-roundup-118-3/">marketing seo growth a practical cross topic roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-fact-checked-playbook-118-3/">marketing seo growth a practical fact checked playbook 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-guide-to-better-polls-118-3/">marketing seo growth a practical guide to better polls 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-linux-software-roundup-118-3/">marketing seo growth a practical linux software roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-market-intelligence-roundup-118-3/">marketing seo growth a practical market intelligence roundup</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-playbook-for-newzcryptos-118-3/">marketing seo growth a practical playbook for newzcryptos 11</a> 
@@ -793,12 +802,3 @@
 <a href="https://playboicartinetworth.com/why-context-matters-when-reading-online-and-why-it-matters/">why context matters when reading online and why it matters</a> 
 <a href="https://playboicartinetworth.com/why-context-matters-when-reading-online/">why context matters when reading online</a> 
 <a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-2/">why niche blogs still matter 2</a> 
-<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-3/">why niche blogs still matter 3</a> 
-<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-4/">why niche blogs still matter 4</a> 
-<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-a-quick-guide/">why niche blogs still matter a quick guide</a> 
-<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter-and-why-it-matters/">why niche blogs still matter and why it matters</a> 
-<a href="https://playboicartinetworth.com/why-niche-blogs-still-matter/">why niche blogs still matter</a> 
-<a href="https://playboicartinetworth.com/why-primary-sources-matter-and-how-to-find-them-and-why-it-m/">why primary sources matter and how to find them and why it m</a> 
-<a href="https://playboicartinetworth.com/why-primary-sources-matter-and-how-to-find-them-explained-si/">why primary sources matter and how to find them explained si</a> 
-<a href="https://playboicartinetworth.com/why-primary-sources-matter-and-how-to-find-them-the-basics/">why primary sources matter and how to find them the basics</a> 
-<a href="https://playful-cajeta-f0fd33.netlify.app/token-times.html">token times</a> 
