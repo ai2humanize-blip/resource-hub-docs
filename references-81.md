@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-82.md) · [‹ prev](references-80.md)
 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/festivals.html">festivals</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/fixer-un-budget-de-jeu.html">fixer un budget de jeu</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/footyntel.html">footyntel</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/garbage-disposal-not-draining.html">garbage disposal not draining</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/gender-neutral-baby-names-explained-a-quick-guide.html">gender neutral baby names explained a quick guide</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getcryptomedia.html">getcryptomedia</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getgabay.html">getgabay</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getjobsnews.html">getjobsnews</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-bookmark-and-revisit-useful-resources-right.html">getting how to bookmark and revisit useful resources right</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-evaluate-online-reviews-and-recommendations-r.html">getting how to evaluate online reviews and recommendations r</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-fact-check-something-in-five-minutes-right.html">getting how to fact check something in five minutes right</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-find-balanced-coverage-of-a-topic-right.html">getting how to find balanced coverage of a topic right</a> 
@@ -793,12 +802,3 @@
 <a href="https://resplendent-jelly-6c7a46.netlify.app/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide.html">how to use the web to learn a new skill a practical guide</a> 
 <a href="https://resplendent-kangaroo-c40ad3.netlify.app/how-to-evaluate-20-minimum-deposit-casinos-before.html">how to evaluate 20 minimum deposit casinos before</a> 
 <a href="https://resplendent-sorbet-528ca4.netlify.app/what-to-know-about-the-basics-of-staying-safe-while-browsing.html">what to know about the basics of staying safe while browsing</a> 
-<a href="https://resplendent-sprinkles-ae2bad.netlify.app/criptano.html">criptano</a> 
-<a href="https://ricegumnetworth.com/a-beginner-s-guide-to-travel-esims-and-staying-connected-abr/">a beginner s guide to travel esims and staying connected abr</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-a-simple-framework-for-researching-any-topi/">a closer look at a simple framework for researching any topi</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-building-a-healthy-daily-reading-habit-2/">a closer look at building a healthy daily reading habit 2</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype-2/">a closer look at how to avoid misinformation and hype 2</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-find-reliable-how-to-guides-2/">a closer look at how to find reliable how to guides 2</a> 

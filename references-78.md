@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://pinasscatter.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://pinasscatter.xyz/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
+<a href="https://pinasscatter.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://pinasscatter.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
+<a href="https://pinasscatter.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
 <a href="https://pinasscatter.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
 <a href="https://pinasscatter.xyz/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
 <a href="https://pinasscatter.xyz/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
@@ -633,6 +639,7 @@
 <a href="https://playboicartinetworth.com/idiominsider-net-resource-1/">idiominsider net resource 1</a> 
 <a href="https://playboicartinetworth.com/making-sense-of-complex-topics-online-and-why-it-matters/">making sense of complex topics online and why it matters</a> 
 <a href="https://playboicartinetworth.com/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-5-topics-that-earn-trust-and-traffic-118-3/">marketing seo growth 5 topics that earn trust and traffic 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-10/">marketing seo growth 50 resources worth bookmarking 118 3 10</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-11/">marketing seo growth 50 resources worth bookmarking 118 3 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-50-resources-worth-bookmarking-118-3-12/">marketing seo growth 50 resources worth bookmarking 118 3 12</a> 
@@ -659,6 +666,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-focused-roundup-118-3/">marketing seo growth a practical crypto focused roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-toolkit-guide-118-3/">marketing seo growth a practical digital toolkit guide 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-everyday-tech-roundup-118-3/">marketing seo growth a practical everyday tech roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-fact-checked-playbook-118-3/">marketing seo growth a practical fact checked playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-games-content-roundup-118-3/">marketing seo growth a practical games content roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-guide-to-better-polls-118-3/">marketing seo growth a practical guide to better polls 118 3</a> 
@@ -687,6 +695,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-betting-ages-disclosure-and-ai-118-3/">marketing seo growth betting ages disclosure and ai 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-news-and-market-signals-118-3/">marketing seo growth crypto news and market signals 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-trends-and-content-strategy-118-3/">marketing seo growth crypto trends and content strategy 118 </a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-crypto-infrastructure-118-3/">marketing seo growth lessons from crypto infrastructure 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-linux-software-118-3/">marketing seo growth lessons from linux software 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-netflix-s-biggest-moves-118-3/">marketing seo growth lessons from netflix s biggest moves 11</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-lessons-from-products-people-use-118-3/">marketing seo growth lessons from products people use 118 3</a> 
@@ -793,12 +802,3 @@
 <a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics-2/">understanding how search engines rank pages the basics 2</a> 
 <a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics/">understanding how search engines rank pages the basics</a> 
 <a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages/">understanding how search engines rank pages</a> 
-<a href="https://playboicartinetworth.com/understanding-janibd-a-practical-guide/">understanding janibd a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-legal-information-and-staying-updated-with-leg/">understanding legal information and staying updated with leg</a> 
-<a href="https://playboicartinetworth.com/understanding-litigationlawyer-a-practical-guide/">understanding litigationlawyer a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-newsrealtors-a-practical-guide/">understanding newsrealtors a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-optimistindia-a-practical-guide/">understanding optimistindia a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-quikconsolecom-a-practical-guide/">understanding quikconsolecom a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-sabiguide-a-practical-guide/">understanding sabiguide a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-serpinsight-a-practical-guide/">understanding serpinsight a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-staycluedup-a-practical-guide/">understanding staycluedup a practical guide</a> 

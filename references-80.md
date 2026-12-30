@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-spot-low-quality-content-online/">how to spot low quality content online</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-tell-explainer-journalism-from-opinion-a-practical-gu/">how to tell explainer journalism from opinion a practical gu</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-tell-if-a-website-is-trustworthy-a-quick-guide/">how to tell if a website is trustworthy a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-use-the-web-to-learn-a-new-skill-2/">how to use the web to learn a new skill 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-use-the-web-to-learn-a-new-skill-the-basics/">how to use the web to learn a new skill the basics</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/mastering-marketing-seo-growth-a-comprehensive-guide-35-6/">mastering marketing seo growth a comprehensive guide 35 6</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/maximizing-business-efficiency-a-comprehensive-guide-to-fina-35-2/">maximizing business efficiency a comprehensive guide to fina</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/the-difference-between-skimming-and-deep-reading-online-expl/">the difference between skimming and deep reading online expl</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-a-practical-guide/">the value of slow careful reading a practical guide</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/exploring-the-best-casino-utan-spelpaus-options-for-swedish-.html">exploring the best casino utan spelpaus options for swedish</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/exploring-the-rise-of-asianpinay-culture-in-india-a-deep-div.html">exploring the rise of asianpinay culture in india a deep div</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/exploring-the-vibrant-world-of-independent-music-culture.html">exploring the vibrant world of independent music culture</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/festivals.html">festivals</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/fixer-un-budget-de-jeu.html">fixer un budget de jeu</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/footyntel.html">footyntel</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/garbage-disposal-not-draining.html">garbage disposal not draining</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/gender-neutral-baby-names-explained-a-quick-guide.html">gender neutral baby names explained a quick guide</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getcryptomedia.html">getcryptomedia</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getgabay.html">getgabay</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getjobsnews.html">getjobsnews</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-bookmark-and-revisit-useful-resources-right.html">getting how to bookmark and revisit useful resources right</a> 
