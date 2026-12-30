@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-82.md) · [‹ prev](references-80.md)
 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-evaluate-online-reviews-and-recommendations-r.html">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-fact-check-something-in-five-minutes-right.html">getting how to fact check something in five minutes right</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-find-balanced-coverage-of-a-topic-right.html">getting how to find balanced coverage of a topic right</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-get-the-most-out-of-online-guides-right.html">getting how to get the most out of online guides right</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-organize-the-information-you-find-online-righ.html">getting how to organize the information you find online righ</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-spot-low-quality-content-online-right.html">getting how to spot low quality content online right</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-the-difference-between-skimming-and-deep-reading-onl.html">getting the difference between skimming and deep reading onl</a> 
+<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-the-value-of-slow-careful-reading-right.html">getting the value of slow careful reading right</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-understanding-digital-literacy-right.html">getting understanding digital literacy right</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-what-makes-an-explainer-article-genuinely-useful-rig.html">getting what makes an explainer article genuinely useful rig</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-what-to-look-for-in-a-good-news-website-right.html">getting what to look for in a good news website right</a> 
@@ -793,12 +802,3 @@
 <a href="https://ricegumnetworth.com/a-closer-look-at-how-to-avoid-misinformation-and-hype/">a closer look at how to avoid misinformation and hype</a> 
 <a href="https://ricegumnetworth.com/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
 <a href="https://ricegumnetworth.com/a-closer-look-at-how-to-find-reliable-how-to-guides-2/">a closer look at how to find reliable how to guides 2</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-find-reliable-how-to-guides/">a closer look at how to find reliable how to guides</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-how-to-tell-explainer-journalism-from-opini/">a closer look at how to tell explainer journalism from opini</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-recognizing-credible-experts-online/">a closer look at recognizing credible experts online</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-simple-habits-of-a-smart-internet-reader-2/">a closer look at simple habits of a smart internet reader 2</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-simple-habits-of-a-smart-internet-reader/">a closer look at simple habits of a smart internet reader</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
-<a href="https://ricegumnetworth.com/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 

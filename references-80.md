@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-difference-between-skimming-and-deep-reading-online-expl/">the difference between skimming and deep reading online expl</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-a-practical-guide/">the value of slow careful reading a practical guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-a-quick-guide/">the value of slow careful reading a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-explained-simply-2/">the value of slow careful reading explained simply 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-explained-simply-3/">the value of slow careful reading explained simply 3</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading-explained-simply/">the value of slow careful reading explained simply</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/the-value-of-slow-careful-reading/">the value of slow careful reading</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/understanding-how-search-engines-rank-pages/">understanding how search engines rank pages</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/what-makes-an-explainer-article-genuinely-useful-a-quick-gui/">what makes an explainer article genuinely useful a quick gui</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/what-makes-an-explainer-article-genuinely-useful-and-why-it-2/">what makes an explainer article genuinely useful and why it </a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/what-makes-an-explainer-article-genuinely-useful-and-why-it/">what makes an explainer article genuinely useful and why it</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getgabay.html">getgabay</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getjobsnews.html">getjobsnews</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-bookmark-and-revisit-useful-resources-right.html">getting how to bookmark and revisit useful resources right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-evaluate-online-reviews-and-recommendations-r.html">getting how to evaluate online reviews and recommendations r</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-fact-check-something-in-five-minutes-right.html">getting how to fact check something in five minutes right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-find-balanced-coverage-of-a-topic-right.html">getting how to find balanced coverage of a topic right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-get-the-most-out-of-online-guides-right.html">getting how to get the most out of online guides right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-organize-the-information-you-find-online-righ.html">getting how to organize the information you find online righ</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-spot-low-quality-content-online-right.html">getting how to spot low quality content online right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-how-to-tell-if-a-website-is-trustworthy-right.html">getting how to tell if a website is trustworthy right</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-the-difference-between-skimming-and-deep-reading-onl.html">getting the difference between skimming and deep reading onl</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/getting-the-value-of-slow-careful-reading-right.html">getting the value of slow careful reading right</a> 

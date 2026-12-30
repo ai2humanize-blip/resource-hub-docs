@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/UcCsTUzD">UcCsTUzD</a> 
+<a href="https://pastebin.com/W5efXimq">W5efXimq</a> 
+<a href="https://pastebin.com/XwYyuZ3C">XwYyuZ3C</a> 
+<a href="https://pastebin.com/YHctkhif">YHctkhif</a> 
+<a href="https://pastebin.com/YM8vbskH">YM8vbskH</a> 
+<a href="https://pastebin.com/YVQi2qG6">YVQi2qG6</a> 
 <a href="https://pastebin.com/Yr1mdeRc">Yr1mdeRc</a> 
 <a href="https://pastebin.com/ZRmYv1ET">ZRmYv1ET</a> 
 <a href="https://pastebin.com/a6SsLNVs">a6SsLNVs</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://pinasscatter.xyz/free-browser-games-you-can-play-without-an-account-what-to-k/">free browser games you can play without an account what to k</a> 
 <a href="https://pinasscatter.xyz/general-daily-news-explainers-what-to-know/">general daily news explainers what to know</a> 
-<a href="https://pinasscatter.xyz/general-interest-explainers-across-many-topics-what-to-know/">general interest explainers across many topics what to know</a> 
-<a href="https://pinasscatter.xyz/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
-<a href="https://pinasscatter.xyz/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
-<a href="https://pinasscatter.xyz/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
-<a href="https://pinasscatter.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
-<a href="https://pinasscatter.xyz/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
