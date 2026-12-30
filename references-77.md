@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/6uV7WhxD">6uV7WhxD</a> 
+<a href="https://pastebin.com/7rCu2j5e">7rCu2j5e</a> 
+<a href="https://pastebin.com/8NjeHQuD">8NjeHQuD</a> 
+<a href="https://pastebin.com/9ckEvWGb">9ckEvWGb</a> 
+<a href="https://pastebin.com/AB00uNUS">AB00uNUS</a> 
+<a href="https://pastebin.com/AXYycESC">AXYycESC</a> 
 <a href="https://pastebin.com/CXqxMV09">CXqxMV09</a> 
 <a href="https://pastebin.com/CiKJWgSR">CiKJWgSR</a> 
 <a href="https://pastebin.com/FC0M9YtL">FC0M9YtL</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
 <a href="https://pinasscatter.xyz/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
 <a href="https://pinasscatter.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
-<a href="https://pinasscatter.xyz/a-french-horse-racing-directory-and-race-information-what-to/">a french horse racing directory and race information what to</a> 
-<a href="https://pinasscatter.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
-<a href="https://pinasscatter.xyz/a-readers-guide-to-advertising-and-editorial-standards/">a readers guide to advertising and editorial standards</a> 
-<a href="https://pinasscatter.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
-<a href="https://pinasscatter.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
-<a href="https://pinasscatter.xyz/a-simple-framework-for-researching-any-topic-online-a-quick/">a simple framework for researching any topic online a quick</a> 

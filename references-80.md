@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/boosting-business-finance-and-productivity-through-smart-int-35-7/">boosting business finance and productivity through smart int</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-a-quick-guide/">building a healthy daily reading habit a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cloud-mining-when-the-maths-works-and-when.html">cloud mining when the maths works and when</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cloudstacklinks.html">cloudstacklinks</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/coinculb.html">coinculb</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/coingsty.html">coingsty</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/coinnews-de-com.html">coinnews de com</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/como-ler-um-grafico-cripto-sem-se-enganar.html">como ler um grafico cripto sem se enganar</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/conisec-com.html">conisec com</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/consensus-mechanisms-compared-proof-of-work-proof.html">consensus mechanisms compared proof of work proof</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/contact-us.html">contact us</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/creative-event-planning-unique-ideas-and-activities-for-ever.html">creative event planning unique ideas and activities for ever</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/credit-score-explained.html">credit score explained</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/criptano.html">criptano</a> 

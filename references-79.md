@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://playboicartinetworth.com/ttweakflight-cc-resource-1/">ttweakflight cc resource 1</a> 
+<a href="https://playboicartinetworth.com/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
+<a href="https://playboicartinetworth.com/understanding-666game-a-practical-guide/">understanding 666game a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-aavotcom-a-practical-guide/">understanding aavotcom a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-artpromptsgenerator-a-practical-guide/">understanding artpromptsgenerator a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-camocryptcom-a-practical-guide/">understanding camocryptcom a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-carmannews-a-practical-guide/">understanding carmannews a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-cplemaire-a-practical-guide/">understanding cplemaire a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn-2/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-beginn/">understanding cryptocurrency bitcoin and blockchain a beginn</a> 
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-12/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-compre-13/">understanding cryptocurrency bitcoin and blockchain a compre</a> 
@@ -793,12 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-simple-habits-of-a-smart-internet-reader/">a closer look at simple habits of a smart internet reader</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/boosting-business-finance-and-productivity-through-smart-int-35-7/">boosting business finance and productivity through smart int</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-a-practical-guide/">building a healthy daily reading habit a practical guide</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-a-quick-guide/">building a healthy daily reading habit a quick guide</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-building-a-healthy-daily-reading-habit-right/">getting building a healthy daily reading habit right</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-find-balanced-coverage-of-a-topic-right/">getting how to find balanced coverage of a topic right</a> 
