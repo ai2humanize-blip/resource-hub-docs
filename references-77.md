@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/Yr1mdeRc">Yr1mdeRc</a> 
+<a href="https://pastebin.com/ZRmYv1ET">ZRmYv1ET</a> 
+<a href="https://pastebin.com/a6SsLNVs">a6SsLNVs</a> 
+<a href="https://pastebin.com/ab5057ME">ab5057ME</a> 
+<a href="https://pastebin.com/bZ5q5y5s">bZ5q5y5s</a> 
+<a href="https://pastebin.com/c2M7Kp5q">c2M7Kp5q</a> 
 <a href="https://pastebin.com/d0zWBftW">d0zWBftW</a> 
 <a href="https://pastebin.com/erTaeaKZ">erTaeaKZ</a> 
 <a href="https://pastebin.com/f35UZPgN">f35UZPgN</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
 <a href="https://pinasscatter.xyz/getting-your-story-to-the-right-audience-online/">getting your story to the right audience online</a> 
 <a href="https://pinasscatter.xyz/home-pest-control-that-actually-works-a-practical-overview/">home pest control that actually works a practical overview</a> 
-<a href="https://pinasscatter.xyz/house-painter/">house painter</a> 
-<a href="https://pinasscatter.xyz/how-air-quality-affects-daily-life-and-simple-ways-to-reduce/">how air quality affects daily life and simple ways to reduce</a> 
-<a href="https://pinasscatter.xyz/how-classic-card-games-are-played/">how classic card games are played</a> 
-<a href="https://pinasscatter.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
-<a href="https://pinasscatter.xyz/how-crypto-debit-cards-work-and-what-the-fees-really-are/">how crypto debit cards work and what the fees really are</a> 
-<a href="https://pinasscatter.xyz/how-daily-result-updates-work-and-where-to-check-them-online/">how daily result updates work and where to check them online</a> 

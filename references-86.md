@@ -2,6 +2,24 @@
 
 [index](README.md) · [next ›](references-87.md) · [‹ prev](references-85.md)
 
+<a href="https://slotgo1.xyz/a-closer-look-at-how-to-tell-if-a-website-is-trustworthy/">a closer look at how to tell if a website is trustworthy</a> 
+<a href="https://slotgo1.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
+<a href="https://slotgo1.xyz/a-guide-to-guest-contributing-and-press-outreach/">a guide to guest contributing and press outreach</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-choosing-everyday-ai-tools/">a practical guide to choosing everyday ai tools</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-following-new-movie-and-series-releases/">a practical guide to following new movie and series releases</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-reading-cryptocurrency-price-informatio/">a practical guide to reading cryptocurrency price informatio</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-reading-football-league-tables-and-stan/">a practical guide to reading football league tables and stan</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-seasonal-style-transitions/">a practical guide to seasonal style transitions</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-understanding-off-page-seo/">a practical guide to understanding off page seo</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-useful-online-resources/">a practical guide to useful online resources</a> 
+<a href="https://slotgo1.xyz/a-practical-guide-to-working-with-independent-publishers/">a practical guide to working with independent publishers</a> 
+<a href="https://slotgo1.xyz/a-practical-introduction-to-travel-insurance-for-internation/">a practical introduction to travel insurance for internation</a> 
+<a href="https://slotgo1.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
+<a href="https://slotgo1.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
+<a href="https://slotgo1.xyz/a-simple-framework-for-researching-any-topic-online-explained-simply/">a simple framework for researching any topic online explaine</a> 
+<a href="https://slotgo1.xyz/arcenturf-co-resource-3-2/">arcenturf co resource 3 2</a> 
+<a href="https://slotgo1.xyz/bettingagescom-net-resource-3/">bettingagescom net resource 3</a> 
+<a href="https://slotgo1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
 <a href="https://slotgo1.xyz/building-a-healthy-daily-reading-habit-explained-simply/">building a healthy daily reading habit explained simply</a> 
 <a href="https://slotgo1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://slotgo1.xyz/common-questions-about-daily-prayer-times-answered/">common questions about daily prayer times answered</a> 
@@ -477,10 +495,13 @@
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-50-resources-worth-bookmarking-124-7-2/">marketing seo growth 50 resources worth bookmarking 124 7 2</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-50-resources-worth-bookmarking-124-7-3/">marketing seo growth 50 resources worth bookmarking 124 7 3</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-50-resources-worth-bookmarking-124-7-4/">marketing seo growth 50 resources worth bookmarking 124 7 4</a> 
+<a href="https://sogutmacimarketi.com/marketing-seo-growth-50-resources-worth-bookmarking-124-7-5/">marketing seo growth 50 resources worth bookmarking 124 7 5</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-50-resources-worth-bookmarking-124-7/">marketing seo growth 50 resources worth bookmarking 124 7</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-guide-to-trusted-online-content-124-7/">marketing seo growth a guide to trusted online content 124 7</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-practical-guide-to-better-content-124-7/">marketing seo growth a practical guide to better content 124</a> 
+<a href="https://sogutmacimarketi.com/marketing-seo-growth-a-practical-guide-to-better-sources-124-7/">marketing seo growth a practical guide to better sources 124</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-practical-guide-to-smart-research-124-7/">marketing seo growth a practical guide to smart research 124</a> 
+<a href="https://sogutmacimarketi.com/marketing-seo-growth-a-reader-s-guide-to-smarter-sources-124-7/">marketing seo growth a reader s guide to smarter sources 124</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-smart-guide-to-online-research-124-7-2/">marketing seo growth a smart guide to online research 124 7 </a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-smart-guide-to-online-research-124-7/">marketing seo growth a smart guide to online research 124 7</a> 
 <a href="https://sogutmacimarketi.com/marketing-seo-growth-a-smarter-guide-to-online-reading-124-7/">marketing seo growth a smarter guide to online reading 124 7</a> 
@@ -762,6 +783,8 @@
 <a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8-4/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8-5/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8-6/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8-7/">digital tools online resources 50 resources worth bookmarkin</a> 
+<a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8-8/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-50-resources-worth-bookmarkin-125-8/">digital tools online resources 50 resources worth bookmarkin</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-a-smart-research-guide-125-8/">digital tools online resources a smart research guide 125 8</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-a-smarter-learning-roundup-125-8/">digital tools online resources a smarter learning roundup 12</a> 
@@ -770,6 +793,7 @@
 <a href="https://stanfordinterview.com/digital-tools-online-resources-a-smarter-reading-guide-125-8/">digital tools online resources a smarter reading guide 125 8</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-for-better-online-learning-125-8/">digital tools online resources for better online learning 12</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-for-better-online-research-125-8/">digital tools online resources for better online research 12</a> 
+<a href="https://stanfordinterview.com/digital-tools-online-resources-for-smarter-online-research-125-8/">digital tools online resources for smarter online research 1</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-for-smarter-reading-125-8/">digital tools online resources for smarter reading 125 8</a> 
 <a href="https://stanfordinterview.com/digital-tools-online-resources-learn-verify-stay-safe-125-8/">digital tools online resources learn verify stay safe 125 8</a> 
 <a href="https://stanfordinterview.com/direct-ad-buys-vs-programmatic-a-practical-comparison/">direct ad buys vs programmatic a practical comparison</a> 
@@ -778,27 +802,3 @@
 <a href="https://stanfordinterview.com/embrace-organic-living-10-health-and-wellness-tips-for-a-bal/">embrace organic living 10 health and wellness tips for a bal</a> 
 <a href="https://stanfordinterview.com/essential-digital-tools-online-resources-for-modern-needs-125-8/">essential digital tools online resources for modern needs 12</a> 
 <a href="https://stanfordinterview.com/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://stanfordinterview.com/exploring-the-best-digital-tools-online-resources-for-modern-125-8/">exploring the best digital tools online resources for modern</a> 
-<a href="https://stanfordinterview.com/exploring-the-vibrant-world-of-independent-music-culture/">exploring the vibrant world of independent music culture</a> 
-<a href="https://stanfordinterview.com/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://stanfordinterview.com/getting-how-to-avoid-misinformation-and-hype-right-2/">getting how to avoid misinformation and hype right 2</a> 
-<a href="https://stanfordinterview.com/getting-how-to-avoid-misinformation-and-hype-right/">getting how to avoid misinformation and hype right</a> 
-<a href="https://stanfordinterview.com/getting-how-to-fact-check-something-in-five-minutes-right-2/">getting how to fact check something in five minutes right 2</a> 
-<a href="https://stanfordinterview.com/getting-how-to-fact-check-something-in-five-minutes-right/">getting how to fact check something in five minutes right</a> 
-<a href="https://stanfordinterview.com/getting-how-to-find-reliable-how-to-guides-right-2/">getting how to find reliable how to guides right 2</a> 
-<a href="https://stanfordinterview.com/getting-how-to-find-reliable-how-to-guides-right-3/">getting how to find reliable how to guides right 3</a> 
-<a href="https://stanfordinterview.com/getting-how-to-find-reliable-how-to-guides-right/">getting how to find reliable how to guides right</a> 
-<a href="https://stanfordinterview.com/getting-the-basics-of-staying-safe-while-browsing-right-2/">getting the basics of staying safe while browsing right 2</a> 
-<a href="https://stanfordinterview.com/getting-the-basics-of-staying-safe-while-browsing-right/">getting the basics of staying safe while browsing right</a> 
-<a href="https://stanfordinterview.com/getting-the-difference-between-skimming-and-deep-reading-onl/">getting the difference between skimming and deep reading onl</a> 
-<a href="https://stanfordinterview.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
-<a href="https://stanfordinterview.com/getting-what-to-look-for-in-a-good-news-website-right/">getting what to look for in a good news website right</a> 
-<a href="https://stanfordinterview.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
-<a href="https://stanfordinterview.com/getting-why-primary-sources-matter-and-how-to-find-them-righ-2/">getting why primary sources matter and how to find them righ</a> 
-<a href="https://stanfordinterview.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-50-resources-worth-bookmarking-125-10-2/">guides reviews how tos 50 resources worth bookmarking 125 10</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-50-resources-worth-bookmarking-125-10/">guides reviews how tos 50 resources worth bookmarking 125 10</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-a-roundup-of-seo-marketing-skills-125-10/">guides reviews how tos a roundup of seo marketing skills 125</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-apps-ai-and-digital-life-125-10/">guides reviews how tos apps ai and digital life 125 10</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-crypto-and-ai-apps-explained-125-10/">guides reviews how tos crypto and ai apps explained 125 10</a> 
-<a href="https://stanfordinterview.com/guides-reviews-how-tos-crypto-and-blockchain-roundup-125-10/">guides reviews how tos crypto and blockchain roundup 125 10</a> 
