@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/d0zWBftW">d0zWBftW</a> 
+<a href="https://pastebin.com/erTaeaKZ">erTaeaKZ</a> 
+<a href="https://pastebin.com/f35UZPgN">f35UZPgN</a> 
+<a href="https://pastebin.com/fC7kbXxA">fC7kbXxA</a> 
+<a href="https://pastebin.com/fwLqQYFh">fwLqQYFh</a> 
+<a href="https://pastebin.com/g0Pv0WDM">g0Pv0WDM</a> 
 <a href="https://pastebin.com/h9YWy3JB">h9YWy3JB</a> 
 <a href="https://pastebin.com/hCSf9v5J">hCSf9v5J</a> 
 <a href="https://pastebin.com/hctzSbDB">hctzSbDB</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/how-common-devices-and-apps-actually-work/">how common devices and apps actually work</a> 
 <a href="https://pinasscatter.xyz/how-crypto-debit-cards-work-and-what-the-fees-really-are/">how crypto debit cards work and what the fees really are</a> 
 <a href="https://pinasscatter.xyz/how-daily-result-updates-work-and-where-to-check-them-online/">how daily result updates work and where to check them online</a> 
-<a href="https://pinasscatter.xyz/how-football-league-projections-and-season-simulations-work/">how football league projections and season simulations work</a> 
-<a href="https://pinasscatter.xyz/how-live-cryptocurrency-prices-are-tracked-and-reported/">how live cryptocurrency prices are tracked and reported</a> 
-<a href="https://pinasscatter.xyz/how-manuscript-revision-works/">how manuscript revision works</a> 
-<a href="https://pinasscatter.xyz/how-online-urdu-english-dictionaries-and-translation-tools-w/">how online urdu english dictionaries and translation tools w</a> 
-<a href="https://pinasscatter.xyz/how-streaming-and-ott-release-dates-are-announced-and-tracke/">how streaming and ott release dates are announced and tracke</a> 
-<a href="https://pinasscatter.xyz/how-streaming-premiere-dates-are-decided/">how streaming premiere dates are decided</a> 
