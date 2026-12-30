@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-explained-simply-2/">how to compare sources on the same story explained simply 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story/">how to compare sources on the same story</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-evaluate-online-reviews-and-recommendations-a-practic/">how to evaluate online reviews and recommendations a practic</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-fact-check-something-in-five-minutes-a-practical-guid/">how to fact check something in five minutes a practical guid</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic-a-practical-guide-2/">how to find balanced coverage of a topic a practical guide 2</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-reliable-how-to-guides-explained-simply/">how to find reliable how to guides explained simply</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/curacao-gaming-authority-new-regime.html">curacao gaming authority new regime</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/currencynews.html">currencynews</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cyberkannadig-explained-kannada-tech-digital-literacy-and-on.html">cyberkannadig explained kannada tech digital literacy and on</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cyberkannadigs.html">cyberkannadigs</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/daily-results-today.html">daily results today</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/discover-the-best-coffee-shops-in-new-york-city-a-local-s-gu.html">discover the best coffee shops in new york city a local s gu</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/discover-the-best-places-to-submit-your-website-for-maximum-.html">discover the best places to submit your website for maximum</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/discover-the-top-5-must-have-productivity-apps-for-2023.html">discover the top 5 must have productivity apps for 2023</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/discovering-asianpinay-a-blend-of-asian-and-filipino-culture.html">discovering asianpinay a blend of asian and filipino culture</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/do-not-sell-my-info.html">do not sell my info</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/dollar-cost-averaging-explained.html">dollar cost averaging explained</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/dua-e-qunoot.html">dua e qunoot</a> 
