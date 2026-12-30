@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/CXqxMV09">CXqxMV09</a> 
+<a href="https://pastebin.com/CiKJWgSR">CiKJWgSR</a> 
+<a href="https://pastebin.com/FC0M9YtL">FC0M9YtL</a> 
+<a href="https://pastebin.com/FhwtzAmN">FhwtzAmN</a> 
+<a href="https://pastebin.com/GJNsr578">GJNsr578</a> 
+<a href="https://pastebin.com/Gnq9zQKk">Gnq9zQKk</a> 
 <a href="https://pastebin.com/Hai0Wm3G">Hai0Wm3G</a> 
 <a href="https://pastebin.com/HeVHsLpN">HeVHsLpN</a> 
 <a href="https://pastebin.com/HwvpufBz">HwvpufBz</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://pinasscatter.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://pinasscatter.xyz/a-simple-framework-for-researching-any-topic-online-a-quick/">a simple framework for researching any topic online a quick</a> 
-<a href="https://pinasscatter.xyz/a-simple-framework-for-researching-any-topic-online-and-why-it-matters/">a simple framework for researching any topic online and why </a> 
-<a href="https://pinasscatter.xyz/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
-<a href="https://pinasscatter.xyz/a-simple-guide-to-the-five-daily-prayers-and-their-timings/">a simple guide to the five daily prayers and their timings</a> 
-<a href="https://pinasscatter.xyz/ai-art-prompt-ideas-and-how-to-write-them-what-to-know/">ai art prompt ideas and how to write them what to know</a> 
-<a href="https://pinasscatter.xyz/android-app-safety-and-everyday-mobile-tips-what-to-know/">android app safety and everyday mobile tips what to know</a> 
-<a href="https://pinasscatter.xyz/arcenturf-co-resource-2-2/">arcenturf co resource 2 2</a> 

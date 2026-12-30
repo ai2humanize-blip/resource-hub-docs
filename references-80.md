@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-read-the-news-without-getting-overwhelmed-rig/">getting how to read the news without getting overwhelmed rig</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-tell-if-a-website-is-trustworthy-right/">getting how to tell if a website is trustworthy right</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/getting-how-to-use-the-web-to-learn-a-new-skill-right/">getting how to use the web to learn a new skill right</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-avoid-misinformation-and-hype-the-basics/">how to avoid misinformation and hype the basics</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-bookmark-and-revisit-useful-resources-a-quick-guide/">how to bookmark and revisit useful resources a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-build-a-personal-reading-list-a-practical-guide/">how to build a personal reading list a practical guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-build-a-personal-reading-list-a-quick-guide/">how to build a personal reading list a quick guide</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-build-a-personal-reading-list-and-why-it-matters/">how to build a personal reading list and why it matters</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-build-a-personal-reading-list/">how to build a personal reading list</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-a-quick-guide/">how to compare sources on the same story a quick guide</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-explained-simply-2/">how to compare sources on the same story explained simply 2</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-compare-sources-on-the-same-story-explained-simply/">how to compare sources on the same story explained simply</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/creative-event-planning-unique-ideas-and-activities-for-ever.html">creative event planning unique ideas and activities for ever</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/credit-score-explained.html">credit score explained</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/criptano.html">criptano</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/crypto-card-hub.html">crypto card hub</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/crypto-cards-brazil.html">crypto cards brazil</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/crypto-crisis-communications-first-24-hours.html">crypto crisis communications first 24 hours</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cryptocomman-com.html">cryptocomman com</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cryptonews-co-bz.html">cryptonews co bz</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cryptorublecoins.html">cryptorublecoins</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/curacao-gaming-authority-new-regime.html">curacao gaming authority new regime</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/currencynews.html">currencynews</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cyberkannadig-explained-kannada-tech-digital-literacy-and-on.html">cyberkannadig explained kannada tech digital literacy and on</a> 
