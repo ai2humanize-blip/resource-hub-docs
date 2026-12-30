@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://pinasscatter.xyz/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
+<a href="https://pinasscatter.xyz/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
+<a href="https://pinasscatter.xyz/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
+<a href="https://pinasscatter.xyz/contributing-to-specialist-publications-what-to-know/">contributing to specialist publications what to know</a> 
+<a href="https://pinasscatter.xyz/criptano/">criptano</a> 
+<a href="https://pinasscatter.xyz/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
 <a href="https://pinasscatter.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
 <a href="https://pinasscatter.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
 <a href="https://pinasscatter.xyz/finding-guest-posting-sites-and-blogger-outreach-what-to-kno/">finding guest posting sites and blogger outreach what to kno</a> 
@@ -662,6 +668,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-casino-content-roundup-118-3-2/">marketing seo growth a practical casino content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-casino-content-roundup-118-3-3/">marketing seo growth a practical casino content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-casino-content-roundup-118-3/">marketing seo growth a practical casino content roundup 118 </a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-content-roundup-118-3/">marketing seo growth a practical content roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-cross-topic-roundup-118-3/">marketing seo growth a practical cross topic roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-focused-roundup-118-3/">marketing seo growth a practical crypto focused roundup 118 </a> 
@@ -677,6 +684,8 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-resource-roundup-118-8/">marketing seo growth a practical resource roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roadmap-for-results-118-3/">marketing seo growth a practical roadmap for results 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roadmap-to-better-results-118-3/">marketing seo growth a practical roadmap to better results 1</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roadmap-to-results-118-3-2/">marketing seo growth a practical roadmap to results 118 3 2</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roadmap-to-results-118-3-3/">marketing seo growth a practical roadmap to results 118 3 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roadmap-to-results-118-3/">marketing seo growth a practical roadmap to results 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roundup-for-better-results-118-3/">marketing seo growth a practical roundup for better results </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-roundup-for-readers-118-3-2/">marketing seo growth a practical roundup for readers 118 3 2</a> 
@@ -793,12 +802,3 @@
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-fresh/">understanding cryptocurrency bitcoin and blockchain a fresh</a> 
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-practi-2/">understanding cryptocurrency bitcoin and blockchain a practi</a> 
 <a href="https://playboicartinetworth.com/understanding-cryptocurrency-bitcoin-and-blockchain-a-practi/">understanding cryptocurrency bitcoin and blockchain a practi</a> 
-<a href="https://playboicartinetworth.com/understanding-digital-literacy-the-basics-2/">understanding digital literacy the basics 2</a> 
-<a href="https://playboicartinetworth.com/understanding-digital-literacy-the-basics/">understanding digital literacy the basics</a> 
-<a href="https://playboicartinetworth.com/understanding-getgabay-a-practical-guide/">understanding getgabay a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-getjobsnews-a-practical-guide/">understanding getjobsnews a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-gpsiteslist-a-practical-guide/">understanding gpsiteslist a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-hogatoga-a-practical-guide/">understanding hogatoga a practical guide</a> 
-<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics-2/">understanding how search engines rank pages the basics 2</a> 
-<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics/">understanding how search engines rank pages the basics</a> 
-<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages/">understanding how search engines rank pages</a> 

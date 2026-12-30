@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-80.md) · [‹ prev](references-78.md)
 
+<a href="https://playboicartinetworth.com/understanding-digital-literacy-the-basics-2/">understanding digital literacy the basics 2</a> 
+<a href="https://playboicartinetworth.com/understanding-digital-literacy-the-basics/">understanding digital literacy the basics</a> 
+<a href="https://playboicartinetworth.com/understanding-getgabay-a-practical-guide/">understanding getgabay a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-getjobsnews-a-practical-guide/">understanding getjobsnews a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-gpsiteslist-a-practical-guide/">understanding gpsiteslist a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-hogatoga-a-practical-guide/">understanding hogatoga a practical guide</a> 
+<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics-2/">understanding how search engines rank pages the basics 2</a> 
+<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages-the-basics/">understanding how search engines rank pages the basics</a> 
+<a href="https://playboicartinetworth.com/understanding-how-search-engines-rank-pages/">understanding how search engines rank pages</a> 
 <a href="https://playboicartinetworth.com/understanding-janibd-a-practical-guide/">understanding janibd a practical guide</a> 
 <a href="https://playboicartinetworth.com/understanding-legal-information-and-staying-updated-with-leg/">understanding legal information and staying updated with leg</a> 
 <a href="https://playboicartinetworth.com/understanding-litigationlawyer-a-practical-guide/">understanding litigationlawyer a practical guide</a> 
@@ -793,12 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-fact-check-something-in-five-minutes-and-why-it-matte/">how to fact check something in five minutes and why it matte</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-fact-check-something-in-five-minutes-explained-simply/">how to fact check something in five minutes explained simply</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic-a-practical-guide-2/">how to find balanced coverage of a topic a practical guide 2</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic-a-practical-guide/">how to find balanced coverage of a topic a practical guide</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-balanced-coverage-of-a-topic/">how to find balanced coverage of a topic</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-find-reliable-how-to-guides-explained-simply/">how to find reliable how to guides explained simply</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-get-the-most-out-of-online-guides-a-practical-guide/">how to get the most out of online guides a practical guide</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-organize-the-information-you-find-online-and-why-it-m/">how to organize the information you find online and why it m</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-read-the-news-without-getting-overwhelmed-a-quick-gui/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-read-the-news-without-getting-overwhelmed-explained-s/">how to read the news without getting overwhelmed explained s</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/09/04/how-to-spot-low-quality-content-online-explained-simply/">how to spot low quality content online explained simply</a> 

@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/MP0XpwMq">MP0XpwMq</a> 
+<a href="https://pastebin.com/MeeiC2GZ">MeeiC2GZ</a> 
+<a href="https://pastebin.com/NXcvQBnV">NXcvQBnV</a> 
+<a href="https://pastebin.com/P1DgHJ8E">P1DgHJ8E</a> 
+<a href="https://pastebin.com/R0Ym3RX4">R0Ym3RX4</a> 
+<a href="https://pastebin.com/RK7kgdJB">RK7kgdJB</a> 
 <a href="https://pastebin.com/RL6vX0Kt">RL6vX0Kt</a> 
 <a href="https://pastebin.com/RUh4yK5r">RUh4yK5r</a> 
 <a href="https://pastebin.com/RePUMCyn">RePUMCyn</a> 
@@ -796,9 +802,3 @@
 <a href="https://pinasscatter.xyz/budget-travel-planning-and-finding-flights-what-to-know/">budget travel planning and finding flights what to know</a> 
 <a href="https://pinasscatter.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
 <a href="https://pinasscatter.xyz/choosing-ai-art-prints-formats-licensing-and-honest-labellin/">choosing ai art prints formats licensing and honest labellin</a> 
-<a href="https://pinasscatter.xyz/clear-explainers-on-everyday-news-topics-what-to-know/">clear explainers on everyday news topics what to know</a> 
-<a href="https://pinasscatter.xyz/comparing-crypto-cards-fees-rewards-and-what-to-check-first/">comparing crypto cards fees rewards and what to check first</a> 
-<a href="https://pinasscatter.xyz/consumer-technology-tips-and-useful-app-guides-what-to-know/">consumer technology tips and useful app guides what to know</a> 
-<a href="https://pinasscatter.xyz/contributing-to-specialist-publications-what-to-know/">contributing to specialist publications what to know</a> 
-<a href="https://pinasscatter.xyz/criptano/">criptano</a> 
-<a href="https://pinasscatter.xyz/cryptocurrency-security-and-staying-safe-online-what-to-know/">cryptocurrency security and staying safe online what to know</a> 
