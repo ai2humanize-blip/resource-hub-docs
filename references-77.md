@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://paper.wf/1mother/useful-independent-sites-tools-and-crypto-resources">useful independent sites tools and crypto resources</a> 
+<a href="https://pastebin.com/0FQdJ0Br">0FQdJ0Br</a> 
+<a href="https://pastebin.com/0PUSy2f3">0PUSy2f3</a> 
+<a href="https://pastebin.com/0QbqeZhW">0QbqeZhW</a> 
+<a href="https://pastebin.com/0QywkJGB">0QywkJGB</a> 
+<a href="https://pastebin.com/0cxSYR0C">0cxSYR0C</a> 
 <a href="https://pastebin.com/18GUjLX1">18GUjLX1</a> 
 <a href="https://pastebin.com/1CgcCPd7">1CgcCPd7</a> 
 <a href="https://pastebin.com/1QWGgGCb">1QWGgGCb</a> 
@@ -796,9 +802,3 @@
 <a href="https://phwin99login.xyz/a-readers-map-to-useful-corners-of-the-web/">a readers map to useful corners of the web</a> 
 <a href="https://phwin99login.xyz/a-roundup-of-practical-online-reads/">a roundup of practical online reads</a> 
 <a href="https://phwin99login.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
-<a href="https://phwin99login.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
-<a href="https://phwin99login.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
-<a href="https://phwin99login.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
-<a href="https://phwin99login.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
-<a href="https://phwin99login.xyz/hello-world/">hello world</a> 
-<a href="https://phwin99login.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
