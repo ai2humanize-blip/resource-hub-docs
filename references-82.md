@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-83.md) · [‹ prev](references-81.md)
 
+<a href="https://resilient-starlight-0dacda.netlify.app/choosing-the-right-elearning-platform-a-comprehensive-guide.html">choosing the right elearning platform a comprehensive guide</a> 
+<a href="https://resonant-bunny-9a9250.netlify.app/tokenspin.html">tokenspin</a> 
+<a href="https://resource-552f1d60.mintlify.site/">resource-552f1d60.mintlify.site</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/2forksevents-com">2forksevents com</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/360sportnews-com">360sportnews com</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/advantagebizmarketing-com">advantagebizmarketing com</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/areyoufashion-com">areyoufashion com</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/artpromptsgenerator-org">artpromptsgenerator org</a> 
+<a href="https://resource-552f1d60.mintlify.site/resources/asianpinay-in-net">asianpinay in net</a> 
 <a href="https://resource-552f1d60.mintlify.site/resources/baginda168-gb-net">baginda168 gb net</a> 
 <a href="https://resource-552f1d60.mintlify.site/resources/bitadvent-com">bitadvent com</a> 
 <a href="https://resource-552f1d60.mintlify.site/resources/bitcoincasinosnews-com">bitcoincasinosnews com</a> 
@@ -467,6 +476,7 @@
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-12/">web tech content 50 resources worth bookmarking 120 4 12</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-13/">web tech content 50 resources worth bookmarking 120 4 13</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-14/">web tech content 50 resources worth bookmarking 120 4 14</a> 
+<a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-15/">web tech content 50 resources worth bookmarking 120 4 15</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-2/">web tech content 50 resources worth bookmarking 120 4 2</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-3/">web tech content 50 resources worth bookmarking 120 4 3</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-50-resources-worth-bookmarking-120-4-4/">web tech content 50 resources worth bookmarking 120 4 4</a> 
@@ -497,8 +507,10 @@
 <a href="https://ricegumnetworth.com/web-tech-content-a-practical-guide-to-smarter-online-learnin-120-4/">web tech content a practical guide to smarter online learnin</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-practical-guide-to-smarter-online-reading-120-4/">web tech content a practical guide to smarter online reading</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-practical-guide-to-smarter-reading-120-4/">web tech content a practical guide to smarter reading 120 4</a> 
+<a href="https://ricegumnetworth.com/web-tech-content-a-practical-roundup-for-modern-readers-120-4/">web tech content a practical roundup for modern readers 120 </a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-practical-roundup-of-15-sites-to-evaluate-120-4/">web tech content a practical roundup of 15 sites to evaluate</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-practical-roundup-of-statscrop-sites-120-4/">web tech content a practical roundup of statscrop sites 120 </a> 
+<a href="https://ricegumnetworth.com/web-tech-content-a-roundup-for-smarter-digital-decisions-120-4-2/">web tech content a roundup for smarter digital decisions 120</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-roundup-for-smarter-digital-decisions-120-4/">web tech content a roundup for smarter digital decisions 120</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-smarter-guide-to-online-research-120-4/">web tech content a smarter guide to online research 120 4</a> 
 <a href="https://ricegumnetworth.com/web-tech-content-a-smarter-guide-to-reading-online-120-4-2/">web tech content a smarter guide to reading online 120 4 2</a> 
@@ -790,15 +802,3 @@
 <a href="https://rommedicalabbreviation.com/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
 <a href="https://rommedicalabbreviation.com/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
 <a href="https://rommedicalabbreviation.com/how-to-tell-if-a-website-is-trustworthy-the-basics/">how to tell if a website is trustworthy the basics</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill-2/">how to use the web to learn a new skill 2</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill-3/">how to use the web to learn a new skill 3</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide-2/">how to use the web to learn a new skill a practical guide 2</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill-a-practical-guide/">how to use the web to learn a new skill a practical guide</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill-and-why-it-matters/">how to use the web to learn a new skill and why it matters</a> 
-<a href="https://rommedicalabbreviation.com/how-to-use-the-web-to-learn-a-new-skill/">how to use the web to learn a new skill</a> 
-<a href="https://rommedicalabbreviation.com/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
-<a href="https://rommedicalabbreviation.com/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
-<a href="https://rommedicalabbreviation.com/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
-<a href="https://rommedicalabbreviation.com/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
-<a href="https://rommedicalabbreviation.com/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
-<a href="https://rommedicalabbreviation.com/kerala-lottery-results-and-how-the-draws-work-what-to-know/">kerala lottery results and how the draws work what to know</a> 

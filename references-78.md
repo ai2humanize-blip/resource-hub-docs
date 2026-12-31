@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://phspin1.xyz/bookmark-worthy-sites-across-topics/">bookmark worthy sites across topics</a> 
+<a href="https://phspin1.xyz/building-a-personal-toolkit-of-web-resources/">building a personal toolkit of web resources</a> 
+<a href="https://phspin1.xyz/digital-literacy-vetting-sources-and-tools/">digital literacy vetting sources and tools</a> 
+<a href="https://phspin1.xyz/everyday-tools-and-guides-worth-knowing/">everyday tools and guides worth knowing</a> 
+<a href="https://phspin1.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
+<a href="https://phspin1.xyz/hello-world/">hello world</a> 
 <a href="https://phspin1.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
 <a href="https://phspin1.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
 <a href="https://phspin1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
@@ -724,6 +730,7 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-content-roundup-118-3/">marketing seo growth a practical content roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-cross-topic-roundup-118-3/">marketing seo growth a practical cross topic roundup 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-2/">marketing seo growth a practical crypto content roundup 118 </a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-3/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-focused-roundup-118-3/">marketing seo growth a practical crypto focused roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-digital-strategy-roundup-118-3/">marketing seo growth a practical digital strategy roundup 11</a> 
@@ -765,12 +772,14 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-reader-s-map-to-useful-online-resourc-118-8/">marketing seo growth a reader s map to useful online resourc</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-roundup-of-useful-content-guides-118-8/">marketing seo growth a roundup of useful content guides 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-smarter-content-roundup-118-3/">marketing seo growth a smarter content roundup 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-a-smarter-crypto-and-stock-guide-118-3/">marketing seo growth a smarter crypto and stock guide 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-smarter-travel-content-playbook-118-3/">marketing seo growth a smarter travel content playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-first-digital-playbook-118-3/">marketing seo growth a trust first digital playbook 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-trust-focused-content-roundup-118-8/">marketing seo growth a trust focused content roundup 118 8</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-android-privacy-and-play-protect-118-3/">marketing seo growth android privacy and play protect 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-betting-ages-disclosure-and-ai-118-3/">marketing seo growth betting ages disclosure and ai 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-build-trust-and-search-reach-118-3/">marketing seo growth build trust and search reach 118 3</a> 
+<a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-and-stock-trends-to-watch-118-3/">marketing seo growth crypto and stock trends to watch 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-news-and-market-signals-118-3/">marketing seo growth crypto news and market signals 118 3</a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-prices-etfs-and-market-insights-118-3/">marketing seo growth crypto prices etfs and market insights </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-crypto-trends-and-content-strategy-118-3/">marketing seo growth crypto trends and content strategy 118 </a> 
@@ -793,12 +802,3 @@
 <a href="https://playboicartinetworth.com/mastering-personal-finance-a-business-and-marketing-perspect/">mastering personal finance a business and marketing perspect</a> 
 <a href="https://playboicartinetworth.com/mastering-personal-finance-a-comprehensive-guide-to-budgetin/">mastering personal finance a comprehensive guide to budgetin</a> 
 <a href="https://playboicartinetworth.com/mastering-the-art-of-effective-email-communication-tips-for/">mastering the art of effective email communication tips for</a> 
-<a href="https://playboicartinetworth.com/mastering-the-art-of-home-composting-a-beginner-s-guide-to-s/">mastering the art of home composting a beginner s guide to s</a> 
-<a href="https://playboicartinetworth.com/mastering-the-art-of-personal-finance-and-business-marketing/">mastering the art of personal finance and business marketing</a> 
-<a href="https://playboicartinetworth.com/mastering-the-art-of-small-business-marketing-on-a-tight-bud/">mastering the art of small business marketing on a tight bud</a> 
-<a href="https://playboicartinetworth.com/navigating-business-finance-and-productivity-a-comprehensive-118-4/">navigating business finance and productivity a comprehensive</a> 
-<a href="https://playboicartinetworth.com/navigating-modern-careers-strategic-job-hunting-and-workplac/">navigating modern careers strategic job hunting and workplac</a> 
-<a href="https://playboicartinetworth.com/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://playboicartinetworth.com/navigating-the-complexities-of-modern-news-consumption-a-com/">navigating the complexities of modern news consumption a com</a> 
-<a href="https://playboicartinetworth.com/navigating-the-cryptocurrency-market-trends-risks-and-opport/">navigating the cryptocurrency market trends risks and opport</a> 
-<a href="https://playboicartinetworth.com/navigating-the-digital-world-how-to-leverage-apps-for-a-smar/">navigating the digital world how to leverage apps for a smar</a> 
