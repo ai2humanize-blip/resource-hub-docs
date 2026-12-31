@@ -2,6 +2,15 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-building-a-healthy-daily-reading-habit/">a closer look at building a healthy daily reading habit</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-how-to-build-a-personal-reading-list/">a closer look at how to build a personal reading list</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-how-to-compare-sources-on-the-same-story-2/">a closer look at how to compare sources on the same story 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-how-to-compare-sources-on-the-same-story/">a closer look at how to compare sources on the same story</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-how-to-fact-check-something-in-five-minutes/">a closer look at how to fact check something in five minutes</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-making-sense-of-complex-topics-online-2/">a closer look at making sense of complex topics online 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-making-sense-of-complex-topics-online/">a closer look at making sense of complex topics online</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-simple-habits-of-a-smart-internet-reader/">a closer look at simple habits of a smart internet reader</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-the-difference-between-skimming-and-deep-re/">a closer look at the difference between skimming and deep re</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-closer-look-at-understanding-digital-literacy/">a closer look at understanding digital literacy</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-and-why/">a simple framework for researching any topic online and why</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/09/04/a-simple-framework-for-researching-any-topic-online-the-basi/">a simple framework for researching any topic online the basi</a> 
@@ -793,12 +802,3 @@
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/carmannews.html">carmannews</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/casino-utan-spelpaus-komplett-guide-f-r-svenska-spelare-2025.html">casino utan spelpaus komplett guide f r svenska spelare 2025</a> 
 <a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/ce-qu-un-abonnement-pronostiqueur-ne-garantit-pas.html">ce qu un abonnement pronostiqueur ne garantit pas</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/changpeng-zhao.html">changpeng zhao</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/check-linux-kernel-version.html">check linux kernel version</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/check-matric-results-by-sms.html">check matric results by sms</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/checking-e-porcha-khatian-online.html">checking e porcha khatian online</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/choosing-the-perfect-watch-a-comprehensive-buying-guide-for-.html">choosing the perfect watch a comprehensive buying guide for</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cloud-backlinks.html">cloud backlinks</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cloud-mining-when-the-maths-works-and-when.html">cloud mining when the maths works and when</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/cloudstacklinks.html">cloudstacklinks</a> 
-<a href="https://pub-2cb84694320f49a6b918422be5bdcb65.r2.dev/coinculb.html">coinculb</a> 

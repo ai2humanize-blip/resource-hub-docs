@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/3uUu7A6k">3uUu7A6k</a> 
+<a href="https://pastebin.com/4Te3LqEq">4Te3LqEq</a> 
+<a href="https://pastebin.com/5CTMAMzV">5CTMAMzV</a> 
+<a href="https://pastebin.com/5vGm8pTb">5vGm8pTb</a> 
+<a href="https://pastebin.com/6KUaC9u2">6KUaC9u2</a> 
+<a href="https://pastebin.com/6cc5NBN2">6cc5NBN2</a> 
 <a href="https://pastebin.com/6uV7WhxD">6uV7WhxD</a> 
 <a href="https://pastebin.com/7rCu2j5e">7rCu2j5e</a> 
 <a href="https://pastebin.com/8NjeHQuD">8NjeHQuD</a> 
@@ -796,9 +802,3 @@
 <a href="https://phwin99login.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://phwin99login.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
 <a href="https://phwin99login.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
-<a href="https://pinasscatter.xyz/a-closer-look-at-how-to-find-reliable-how-to-guides/">a closer look at how to find reliable how to guides</a> 
-<a href="https://pinasscatter.xyz/a-closer-look-at-how-to-get-the-most-out-of-online-guides/">a closer look at how to get the most out of online guides</a> 
-<a href="https://pinasscatter.xyz/a-closer-look-at-how-to-spot-low-quality-content-online/">a closer look at how to spot low quality content online</a> 
-<a href="https://pinasscatter.xyz/a-closer-look-at-understanding-how-search-engines-rank-pages/">a closer look at understanding how search engines rank pages</a> 
-<a href="https://pinasscatter.xyz/a-closer-look-at-why-niche-blogs-still-matter/">a closer look at why niche blogs still matter</a> 
-<a href="https://pinasscatter.xyz/a-curated-look-at-handy-web-services/">a curated look at handy web services</a> 
