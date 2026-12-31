@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://pastebin.com/18GUjLX1">18GUjLX1</a> 
+<a href="https://pastebin.com/1CgcCPd7">1CgcCPd7</a> 
+<a href="https://pastebin.com/1QWGgGCb">1QWGgGCb</a> 
+<a href="https://pastebin.com/25RmgqAd">25RmgqAd</a> 
+<a href="https://pastebin.com/39cUEMGF">39cUEMGF</a> 
+<a href="https://pastebin.com/3crC2VX7">3crC2VX7</a> 
 <a href="https://pastebin.com/3uUu7A6k">3uUu7A6k</a> 
 <a href="https://pastebin.com/4Te3LqEq">4Te3LqEq</a> 
 <a href="https://pastebin.com/5CTMAMzV">5CTMAMzV</a> 
@@ -796,9 +802,3 @@
 <a href="https://phwin99login.xyz/finding-signal-in-a-noisy-internet/">finding signal in a noisy internet</a> 
 <a href="https://phwin99login.xyz/hello-world/">hello world</a> 
 <a href="https://phwin99login.xyz/how-the-independent-web-still-delivers-value/">how the independent web still delivers value</a> 
-<a href="https://phwin99login.xyz/how-to-find-trustworthy-websites-and-tools-online/">how to find trustworthy websites and tools online</a> 
-<a href="https://phwin99login.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
-<a href="https://phwin99login.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://phwin99login.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
-<a href="https://phwin99login.xyz/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
-<a href="https://phwin99login.xyz/where-to-turn-for-reliable-online-information/">where to turn for reliable online information</a> 
