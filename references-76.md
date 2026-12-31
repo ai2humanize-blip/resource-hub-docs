@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-77.md) · [‹ prev](references-75.md)
 
+<a href="https://oceaniccleaningservice.com/getting-gender-neutral-baby-names-explained-right/">getting gender neutral baby names explained right</a> 
+<a href="https://oceaniccleaningservice.com/getting-how-to-build-a-personal-reading-list-right/">getting how to build a personal reading list right</a> 
+<a href="https://oceaniccleaningservice.com/getting-how-to-compare-sources-on-the-same-story-right/">getting how to compare sources on the same story right</a> 
+<a href="https://oceaniccleaningservice.com/getting-how-to-evaluate-online-reviews-and-recommendations-r-2/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://oceaniccleaningservice.com/getting-how-to-evaluate-online-reviews-and-recommendations-r/">getting how to evaluate online reviews and recommendations r</a> 
+<a href="https://oceaniccleaningservice.com/getting-simple-habits-of-a-smart-internet-reader-right/">getting simple habits of a smart internet reader right</a> 
 <a href="https://oceaniccleaningservice.com/getting-understanding-digital-literacy-right/">getting understanding digital literacy right</a> 
 <a href="https://oceaniccleaningservice.com/getting-why-primary-sources-matter-and-how-to-find-them-righ/">getting why primary sources matter and how to find them righ</a> 
 <a href="https://oceaniccleaningservice.com/guides-reviews-amp-how-tos-for-tech-and-card-games-116-9/">guides reviews amp how tos for tech and card games 116 9</a> 
@@ -796,9 +802,3 @@
 <a href="https://palacsintarecept.hu.net/what-to-know-about-making-sense-of-complex-topics-online/">what to know about making sense of complex topics online</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-what-makes-an-explainer-article-genuinely-2/">what to know about what makes an explainer article genuinely</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-why-context-matters-when-reading-online/">what to know about why context matters when reading online</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-why-niche-blogs-still-matter/">what to know about why niche blogs still matter</a> 
-<a href="https://palacsintarecept.hu.net/what-to-know-about-why-primary-sources-matter-and-how-to-fin/">what to know about why primary sources matter and how to fin</a> 
