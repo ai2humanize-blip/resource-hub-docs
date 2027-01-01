@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/satta-record-charts/">satta record charts</a> 
+<a href="https://palacsintarecept.hu.net/sattaresultnow-com/">sattaresultnow com</a> 
+<a href="https://palacsintarecept.hu.net/seo-fundamentals-and-ai-search-visibility-what-to-know/">seo fundamentals and ai search visibility what to know</a> 
 <a href="https://palacsintarecept.hu.net/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 
 <a href="https://palacsintarecept.hu.net/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
 <a href="https://palacsintarecept.hu.net/spending-stablecoins-how-usdt-and-stablecoin-cards-work/">spending stablecoins how usdt and stablecoin cards work</a> 
@@ -799,6 +802,3 @@
 <a href="https://phlwin1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://phlwin1.xyz/media-partnerships-in-the-independent-web/">media partnerships in the independent web</a> 
 <a href="https://phlwin1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
-<a href="https://phlwin1.xyz/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
-<a href="https://phlwin1.xyz/no-kyc-and-prepaid-crypto-cards-what-to-understand-first/">no kyc and prepaid crypto cards what to understand first</a> 
-<a href="https://phlwin1.xyz/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
