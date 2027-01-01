@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill-2/">what to know about how to use the web to learn a new skill 2</a> 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill-3/">what to know about how to use the web to learn a new skill 3</a> 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-how-to-use-the-web-to-learn-a-new-skill/">what to know about how to use the web to learn a new skill</a> 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-making-sense-of-complex-topics-online/">what to know about making sense of complex topics online</a> 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-the-value-of-slow-careful-reading/">what to know about the value of slow careful reading</a> 
+<a href="https://palacsintarecept.hu.net/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-what-makes-an-explainer-article-genuinely-2/">what to know about what makes an explainer article genuinely</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-what-makes-an-explainer-article-genuinely/">what to know about what makes an explainer article genuinely</a> 
 <a href="https://palacsintarecept.hu.net/what-to-know-about-what-to-look-for-in-a-good-news-website/">what to know about what to look for in a good news website</a> 
@@ -796,9 +802,3 @@
 <a href="https://phlwin1.xyz/understanding-the-air-quality-index-aqi-how-to-read-it-and-w/">understanding the air quality index aqi how to read it and w</a> 
 <a href="https://phlwin1.xyz/understanding-visa-and-entry-requirements-before-an-internat/">understanding visa and entry requirements before an internat</a> 
 <a href="https://phlwin1.xyz/web-resources-tools-directory-38/">web resources tools directory 38</a> 
-<a href="https://phlwin1.xyz/web-resources-tools-directory-39/">web resources tools directory 39</a> 
-<a href="https://phlwin1.xyz/web-resources-tools-directory-40/">web resources tools directory 40</a> 
-<a href="https://phlwin1.xyz/what-ai-writing-and-image-tools-can-and-cannot-do/">what ai writing and image tools can and cannot do</a> 
-<a href="https://phlwin1.xyz/what-to-know-about-how-to-get-the-most-out-of-online-guides/">what to know about how to get the most out of online guides</a> 
-<a href="https://phlwin1.xyz/what-to-know-about-the-basics-of-staying-safe-while-browsing/">what to know about the basics of staying safe while browsing</a> 
-<a href="https://phlwin1.xyz/what-to-know-about-understanding-how-search-engines-rank-pag/">what to know about understanding how search engines rank pag</a> 
