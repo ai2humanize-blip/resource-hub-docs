@@ -2,6 +2,11 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/simple-habits-of-a-smart-internet-reader-explained-simply/">simple habits of a smart internet reader explained simply</a> 
+<a href="https://palacsintarecept.hu.net/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
+<a href="https://palacsintarecept.hu.net/spending-stablecoins-how-usdt-and-stablecoin-cards-work/">spending stablecoins how usdt and stablecoin cards work</a> 
+<a href="https://palacsintarecept.hu.net/streaming-release-windows-explained-theaters-digital-and-sub/">streaming release windows explained theaters digital and sub</a> 
+<a href="https://palacsintarecept.hu.net/techvantor-xyz-resource-2/">techvantor xyz resource 2</a> 
 <a href="https://palacsintarecept.hu.net/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
 <a href="https://palacsintarecept.hu.net/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
 <a href="https://palacsintarecept.hu.net/the-playfair-display-and-source-sans-pairing/">the playfair display and source sans pairing</a> 
@@ -797,8 +802,3 @@
 <a href="https://phlwin1.xyz/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
 <a href="https://phlwin1.xyz/no-kyc-and-prepaid-crypto-cards-what-to-understand-first/">no kyc and prepaid crypto cards what to understand first</a> 
 <a href="https://phlwin1.xyz/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
-<a href="https://phlwin1.xyz/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
-<a href="https://phlwin1.xyz/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
-<a href="https://phlwin1.xyz/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
-<a href="https://phlwin1.xyz/recognizing-credible-experts-online-and-why-it-matters/">recognizing credible experts online and why it matters</a> 
-<a href="https://phlwin1.xyz/recognizing-credible-experts-online-explained-simply-2/">recognizing credible experts online explained simply 2</a> 
