@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/the-difference-between-skimming-and-deep-reading-online-the/">the difference between skimming and deep reading online the</a> 
+<a href="https://palacsintarecept.hu.net/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
+<a href="https://palacsintarecept.hu.net/the-playfair-display-and-source-sans-pairing/">the playfair display and source sans pairing</a> 
+<a href="https://palacsintarecept.hu.net/the-value-of-slow-careful-reading-and-why-it-matters/">the value of slow careful reading and why it matters</a> 
+<a href="https://palacsintarecept.hu.net/the-value-of-slow-careful-reading/">the value of slow careful reading</a> 
+<a href="https://palacsintarecept.hu.net/thefontworld-net-resource-2/">thefontworld net resource 2</a> 
 <a href="https://palacsintarecept.hu.net/tlt-ng-resource-2/">tlt ng resource 2</a> 
 <a href="https://palacsintarecept.hu.net/todaykeralalotteryresult-net-resource-2/">todaykeralalotteryresult net resource 2</a> 
 <a href="https://palacsintarecept.hu.net/ttweakflight-cc-resource-2/">ttweakflight cc resource 2</a> 
@@ -796,9 +802,3 @@
 <a href="https://phlwin1.xyz/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
 <a href="https://phlwin1.xyz/recognizing-credible-experts-online-and-why-it-matters/">recognizing credible experts online and why it matters</a> 
 <a href="https://phlwin1.xyz/recognizing-credible-experts-online-explained-simply-2/">recognizing credible experts online explained simply 2</a> 
-<a href="https://phlwin1.xyz/recognizing-credible-experts-online-explained-simply/">recognizing credible experts online explained simply</a> 
-<a href="https://phlwin1.xyz/robthecoins-xyz-resource-2/">robthecoins xyz resource 2</a> 
-<a href="https://phlwin1.xyz/seo-fundamentals-and-ai-search-visibility-what-to-know/">seo fundamentals and ai search visibility what to know</a> 
-<a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader-a-quick-guide/">simple habits of a smart internet reader a quick guide</a> 
-<a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
-<a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
