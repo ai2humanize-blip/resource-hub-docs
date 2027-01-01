@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/tlt-ng-resource-2/">tlt ng resource 2</a> 
+<a href="https://palacsintarecept.hu.net/todaykeralalotteryresult-net-resource-2/">todaykeralalotteryresult net resource 2</a> 
+<a href="https://palacsintarecept.hu.net/ttweakflight-cc-resource-2/">ttweakflight cc resource 2</a> 
+<a href="https://palacsintarecept.hu.net/turos-palacsinta-recept/">turos palacsinta recept</a> 
+<a href="https://palacsintarecept.hu.net/under-the-radar-web-resources-worth-bookmarking/">under the radar web resources worth bookmarking</a> 
+<a href="https://palacsintarecept.hu.net/understanding-baby-name-origins-across-cultures-and-language/">understanding baby name origins across cultures and language</a> 
 <a href="https://palacsintarecept.hu.net/understanding-cpm-viewability-and-ad-fraud-in-display-advert/">understanding cpm viewability and ad fraud in display advert</a> 
 <a href="https://palacsintarecept.hu.net/understanding-crypto-market-data-price-volume-and-market-cap/">understanding crypto market data price volume and market cap</a> 
 <a href="https://palacsintarecept.hu.net/understanding-digital-literacy-a-practical-guide/">understanding digital literacy a practical guide</a> 
@@ -796,9 +802,3 @@
 <a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader-a-quick-guide/">simple habits of a smart internet reader a quick guide</a> 
 <a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader-and-why-it-matters/">simple habits of a smart internet reader and why it matters</a> 
 <a href="https://phlwin1.xyz/simple-habits-of-a-smart-internet-reader/">simple habits of a smart internet reader</a> 
-<a href="https://phlwin1.xyz/smart-ways-to-learn-and-research-on-the-web/">smart ways to learn and research on the web</a> 
-<a href="https://phlwin1.xyz/streaming-release-windows-explained-theaters-digital-and-sub/">streaming release windows explained theaters digital and sub</a> 
-<a href="https://phlwin1.xyz/techvantor-xyz-resource-2/">techvantor xyz resource 2</a> 
-<a href="https://phlwin1.xyz/the-difference-between-skimming-and-deep-reading-online-expl/">the difference between skimming and deep reading online expl</a> 
-<a href="https://phlwin1.xyz/the-history-and-cultural-context-of-number-games-in-india/">the history and cultural context of number games in india</a> 
-<a href="https://phlwin1.xyz/thefontworld-net-resource-2/">thefontworld net resource 2</a> 
