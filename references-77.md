@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
+<a href="https://palacsintarecept.hu.net/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://palacsintarecept.hu.net/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
 <a href="https://palacsintarecept.hu.net/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
 <a href="https://palacsintarecept.hu.net/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
 <a href="https://palacsintarecept.hu.net/phonespeakerclean-com-resource-2/">phonespeakerclean com resource 2</a> 
@@ -799,6 +802,3 @@
 <a href="https://phlwin1.xyz/how-to-read-choghadiya-and-auspicious-daily-timings/">how to read choghadiya and auspicious daily timings</a> 
 <a href="https://phlwin1.xyz/how-to-read-the-news-without-getting-overwhelmed-a-quick-guide/">how to read the news without getting overwhelmed a quick gui</a> 
 <a href="https://phlwin1.xyz/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
-<a href="https://phlwin1.xyz/how-to-tell-if-a-website-is-trustworthy-a-practical-guide/">how to tell if a website is trustworthy a practical guide</a> 
-<a href="https://phlwin1.xyz/how-to-tell-if-a-website-is-trustworthy-and-why-it-matters/">how to tell if a website is trustworthy and why it matters</a> 
-<a href="https://phlwin1.xyz/how-zakat-on-gold-cash-and-savings-is-commonly-calculated/">how zakat on gold cash and savings is commonly calculated</a> 
