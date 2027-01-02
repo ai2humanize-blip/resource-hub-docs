@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-79.md) · [‹ prev](references-77.md)
 
+<a href="https://phlwin1.xyz/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
+<a href="https://phlwin1.xyz/media-partnerships-in-the-independent-web/">media partnerships in the independent web</a> 
+<a href="https://phlwin1.xyz/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
 <a href="https://phlwin1.xyz/new-movies-and-shows-how-to-keep-track-of-what-s-coming/">new movies and shows how to keep track of what s coming</a> 
 <a href="https://phlwin1.xyz/no-kyc-and-prepaid-crypto-cards-what-to-understand-first/">no kyc and prepaid crypto cards what to understand first</a> 
 <a href="https://phlwin1.xyz/oxpoll-cc-resource-2/">oxpoll cc resource 2</a> 
@@ -646,6 +649,7 @@
 <a href="https://playboicartinetworth.com/getting-why-niche-blogs-still-matter-right-2/">getting why niche blogs still matter right 2</a> 
 <a href="https://playboicartinetworth.com/getting-why-niche-blogs-still-matter-right/">getting why niche blogs still matter right</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-amp-how-tos-for-tech-and-card-games-118-7/">guides reviews amp how tos for tech and card games 118 7</a> 
+<a href="https://playboicartinetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-118-2-2/">guides reviews how tos 50 resources worth bookmarking 118 2 </a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-118-2/">guides reviews how tos 50 resources worth bookmarking 118 2</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-118-7-2/">guides reviews how tos 50 resources worth bookmarking 118 7 </a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-118-7-3/">guides reviews how tos 50 resources worth bookmarking 118 7 </a> 
@@ -653,8 +657,10 @@
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-50-resources-worth-bookmarking-118-7/">guides reviews how tos 50 resources worth bookmarking 118 7</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-practical-browser-game-roundup-118-7/">guides reviews how tos a practical browser game roundup 118 </a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-practical-carmannews-roundup-118-7/">guides reviews how tos a practical carmannews roundup 118 7</a> 
+<a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-practical-roundup-for-readers-118-2/">guides reviews how tos a practical roundup for readers 118 2</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-practical-roundup-for-readers-118-7/">guides reviews how tos a practical roundup for readers 118 7</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-roundup-of-crypto-learning-sites-118-7/">guides reviews how tos a roundup of crypto learning sites 11</a> 
+<a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-smarter-decision-making-roundup-118-2/">guides reviews how tos a smarter decision making roundup 118</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-a-tour-of-the-arcenturf-resource-libr-118-7/">guides reviews how tos a tour of the arcenturf resource libr</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-for-bitcoin-xrp-and-live-prices-118-2/">guides reviews how tos for bitcoin xrp and live prices 118 2</a> 
 <a href="https://playboicartinetworth.com/guides-reviews-how-tos-for-choosing-everyday-ai-tools-118-7/">guides reviews how tos for choosing everyday ai tools 118 7</a> 
@@ -796,9 +802,3 @@
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-3/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-4/">marketing seo growth a practical crypto content roundup 118 </a> 
 <a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-5/">marketing seo growth a practical crypto content roundup 118 </a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3-6/">marketing seo growth a practical crypto content roundup 118 </a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-content-roundup-118-3/">marketing seo growth a practical crypto content roundup 118 </a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-focused-roundup-118-3/">marketing seo growth a practical crypto focused roundup 118 </a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-market-guide-118-3-2/">marketing seo growth a practical crypto market guide 118 3 2</a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-market-guide-118-3/">marketing seo growth a practical crypto market guide 118 3</a> 
-<a href="https://playboicartinetworth.com/marketing-seo-growth-a-practical-crypto-news-roundup-118-3/">marketing seo growth a practical crypto news roundup 118 3</a> 
