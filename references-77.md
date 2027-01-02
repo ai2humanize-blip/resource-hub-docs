@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
+<a href="https://palacsintarecept.hu.net/making-sense-of-complex-topics-online-2/">making sense of complex topics online 2</a> 
+<a href="https://palacsintarecept.hu.net/making-sense-of-complex-topics-online-a-practical-guide/">making sense of complex topics online a practical guide</a> 
 <a href="https://palacsintarecept.hu.net/making-sense-of-complex-topics-online/">making sense of complex topics online</a> 
 <a href="https://palacsintarecept.hu.net/making-the-most-of-independent-online-publishers/">making the most of independent online publishers</a> 
 <a href="https://palacsintarecept.hu.net/navigating-niche-websites-a-readers-guide/">navigating niche websites a readers guide</a> 
@@ -799,6 +802,3 @@
 <a href="https://phlwin1.xyz/how-to-guides-for-south-african-ids-grants-and-services-what/">how to guides for south african ids grants and services what</a> 
 <a href="https://phlwin1.xyz/how-to-navigate-indonesian-public-services-online/">how to navigate indonesian public services online</a> 
 <a href="https://phlwin1.xyz/how-to-organize-the-information-you-find-online-explained-si/">how to organize the information you find online explained si</a> 
-<a href="https://phlwin1.xyz/how-to-read-choghadiya-and-auspicious-daily-timings/">how to read choghadiya and auspicious daily timings</a> 
-<a href="https://phlwin1.xyz/how-to-read-the-news-without-getting-overwhelmed-a-quick-guide/">how to read the news without getting overwhelmed a quick gui</a> 
-<a href="https://phlwin1.xyz/how-to-spot-low-quality-content-online-a-quick-guide/">how to spot low quality content online a quick guide</a> 
