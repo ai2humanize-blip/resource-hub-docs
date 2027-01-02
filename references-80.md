@@ -2,6 +2,12 @@
 
 [index](README.md) · [next ›](references-81.md) · [‹ prev](references-79.md)
 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/how-ai-powered-apps-are-transforming-daily-life-and-work-2/">how ai powered apps are transforming daily life and work 2</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/mastering-personal-finance-a-strategic-approach-to-business-2/">mastering personal finance a strategic approach to business </a> 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/mastering-personal-finance-a-strategic-approach-to-business/">mastering personal finance a strategic approach to business</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/mastering-the-art-of-meal-prep-a-comprehensive-guide-to-heal/">mastering the art of meal prep a comprehensive guide to heal</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/navigating-the-crypto-landscape-bitcoin-blockchain-and-beyon/">navigating the crypto landscape bitcoin blockchain and beyon</a> 
+<a href="https://portalnewsletter.co.za/wp/2026/08/14/navigating-the-evolving-landscape-of-news-consumption-trends/">navigating the evolving landscape of news consumption trends</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/08/14/navigating-the-future-of-finance-cryptocurrency-bitcoin-and-2/">navigating the future of finance cryptocurrency bitcoin and </a> 
 <a href="https://portalnewsletter.co.za/wp/2026/08/14/navigating-the-future-of-finance-cryptocurrency-bitcoin-and-3/">navigating the future of finance cryptocurrency bitcoin and </a> 
 <a href="https://portalnewsletter.co.za/wp/2026/08/14/navigating-the-future-of-finance-cryptocurrency-bitcoin-and/">navigating the future of finance cryptocurrency bitcoin and</a> 
@@ -796,9 +802,3 @@
 <a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-35-1-41/">mastering marketing seo growth a comprehensive guide 35 1 41</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-for-suc-35-1-13/">mastering marketing seo growth a comprehensive guide for suc</a> 
 <a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-for-suc-35-1-14/">mastering marketing seo growth a comprehensive guide for suc</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-for-the-35-1/">mastering marketing seo growth a comprehensive guide for the</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-to-navi-35-1-2/">mastering marketing seo growth a comprehensive guide to navi</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-to-navi-35-1/">mastering marketing seo growth a comprehensive guide to navi</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-a-comprehensive-guide-to-thri-35-1-2/">mastering marketing seo growth a comprehensive guide to thri</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-essential-skills-for-the-digi-35-1-2/">mastering marketing seo growth essential skills for the digi</a> 
-<a href="https://portalnewsletter.co.za/wp/2026/10/30/mastering-marketing-seo-growth-essential-skills-for-the-digi-35-1/">mastering marketing seo growth essential skills for the digi</a> 

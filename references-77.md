@@ -2,6 +2,9 @@
 
 [index](README.md) · [next ›](references-78.md) · [‹ prev](references-76.md)
 
+<a href="https://palacsintarecept.hu.net/positive-solutions-focused-news-and-stories-what-to-know/">positive solutions focused news and stories what to know</a> 
+<a href="https://palacsintarecept.hu.net/quikconsolecom-net-resource-2/">quikconsolecom net resource 2</a> 
+<a href="https://palacsintarecept.hu.net/recognizing-credible-experts-online-a-practical-guide/">recognizing credible experts online a practical guide</a> 
 <a href="https://palacsintarecept.hu.net/recognizing-credible-experts-online-the-basics/">recognizing credible experts online the basics</a> 
 <a href="https://palacsintarecept.hu.net/recognizing-credible-experts-online/">recognizing credible experts online</a> 
 <a href="https://palacsintarecept.hu.net/robthecoins-xyz-resource-2/">robthecoins xyz resource 2</a> 
@@ -799,6 +802,3 @@
 <a href="https://phlwin1.xyz/identifying-fonts-and-understanding-font-licensing-what-to-k/">identifying fonts and understanding font licensing what to k</a> 
 <a href="https://phlwin1.xyz/idiominsider-net-resource-2/">idiominsider net resource 2</a> 
 <a href="https://phlwin1.xyz/indian-legal-news-and-plain-language-law-explainers-what-to/">indian legal news and plain language law explainers what to</a> 
-<a href="https://phlwin1.xyz/informational-reference-about-number-games-and-their-history/">informational reference about number games and their history</a> 
-<a href="https://phlwin1.xyz/job-search-and-career-guidance-in-india-what-to-know/">job search and career guidance in india what to know</a> 
-<a href="https://phlwin1.xyz/making-sense-of-complex-topics-online-explained-simply/">making sense of complex topics online explained simply</a> 
